@@ -1,0 +1,165 @@
+{
+ "outcome": "y_any",
+ "prior": "default",
+ "split": "full",
+ "covariates": [
+  "rec_before_design",
+  "rec_before_other",
+  "rec_after_only",
+  "log_n_pred",
+  "log_pred_age",
+  "cross_strict",
+  "split_proxy",
+  "root_pma",
+  "clinical_any",
+  "additive_any",
+  "porous_any",
+  "special",
+  "log_firm_exp"
+ ],
+ "n_rows": 39711,
+ "events": 289,
+ "diagnostics": {
+  "max_rhat": 1.0031040587568463,
+  "min_ess_bulk": 1595.5357488356815,
+  "divergences": 0,
+  "pass": true
+ },
+ "hazard_ratios": {
+  "rec_before_design": {
+   "hr_unit_median": 2.019,
+   "hr_unit_90": [
+    1.391,
+    2.857
+   ],
+   "p_gt1": 0.999,
+   "p_gt1_5": 0.908,
+   "p_gt2": 0.519
+  },
+  "rec_before_other": {
+   "hr_unit_median": 1.15,
+   "hr_unit_90": [
+    0.957,
+    1.617
+   ],
+   "p_gt1": 0.84,
+   "p_gt1_5": 0.098,
+   "p_gt2": 0.004
+  },
+  "rec_after_only": {
+   "hr_unit_median": 2.293,
+   "hr_unit_90": [
+    1.751,
+    2.963
+   ],
+   "p_gt1": 1.0,
+   "p_gt1_5": 0.995,
+   "p_gt2": 0.8
+  },
+  "log_n_pred": {
+   "hr_unit_median": 0.981,
+   "hr_unit_90": [
+    0.83,
+    1.06
+   ],
+   "p_gt1": 0.322,
+   "p_gt1_5": 0.0,
+   "p_gt2": 0.0
+  },
+  "log_pred_age": {
+   "hr_unit_median": 1.016,
+   "hr_unit_90": [
+    0.929,
+    1.184
+   ],
+   "p_gt1": 0.651,
+   "p_gt1_5": 0.0,
+   "p_gt2": 0.0
+  },
+  "cross_strict": {
+   "hr_unit_median": 1.106,
+   "hr_unit_90": [
+    0.966,
+    1.438
+   ],
+   "p_gt1": 0.85,
+   "p_gt1_5": 0.026,
+   "p_gt2": 0.0
+  },
+  "split_proxy": {
+   "hr_unit_median": 1.022,
+   "hr_unit_90": [
+    0.922,
+    1.24
+   ],
+   "p_gt1": 0.664,
+   "p_gt1_5": 0.002,
+   "p_gt2": 0.0
+  },
+  "root_pma": {
+   "hr_unit_median": 0.989,
+   "hr_unit_90": [
+    0.785,
+    1.134
+   ],
+   "p_gt1": 0.409,
+   "p_gt1_5": 0.0,
+   "p_gt2": 0.0
+  },
+  "clinical_any": {
+   "hr_unit_median": 0.944,
+   "hr_unit_90": [
+    0.518,
+    1.239
+   ],
+   "p_gt1": 0.34,
+   "p_gt1_5": 0.01,
+   "p_gt2": 0.0
+  },
+  "additive_any": {
+   "hr_unit_median": 0.998,
+   "hr_unit_90": [
+    0.733,
+    1.328
+   ],
+   "p_gt1": 0.485,
+   "p_gt1_5": 0.015,
+   "p_gt2": 0.0
+  },
+  "porous_any": {
+   "hr_unit_median": 1.095,
+   "hr_unit_90": [
+    0.89,
+    1.664
+   ],
+   "p_gt1": 0.75,
+   "p_gt1_5": 0.099,
+   "p_gt2": 0.008
+  },
+  "special": {
+   "hr_unit_median": 0.853,
+   "hr_unit_90": [
+    0.652,
+    1.013
+   ],
+   "p_gt1": 0.091,
+   "p_gt1_5": 0.0,
+   "p_gt2": 0.0
+  },
+  "log_firm_exp": {
+   "hr_unit_median": 0.969,
+   "hr_unit_90": [
+    0.873,
+    1.017
+   ],
+   "p_gt1": 0.188,
+   "p_gt1_5": 0.0,
+   "p_gt2": 0.0
+  }
+ },
+ "ratio_design_before_vs_after_only": [
+  0.604,
+  0.881,
+  1.267
+ ]
+}

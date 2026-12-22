@@ -1,0 +1,66 @@
+product_res_number,true_cause,patient_impact,confidence,rationale
+Z-1921-2009,manufacturing,implant_failure,medium,Rust on internal washer of screw seat points to material or process defect in implant component
+Z-1525-2009,labeling,administrative,medium,Staple carries wrong size marking while the device itself is correct
+Z-0359-2014,design,implant_failure,medium,Screw head separates from shaft in reports; the failure mode suggests a joint design weakness
+Z-3127-2017,manufacturing,surgical_hazard,medium,Missing plastic core in instrument could score the screw neck during surgery
+Z-2573-2014,manufacturing,implant_failure,high,Set screw threads fell outside specification
+Z-1697-2021,labeling,administrative,medium,Labels list wrong cage length or height for certain lots
+Z-1605-2024,design,surgical_hazard,high,Thin lead-in thread on screw head risks cross-threading at the locking cap in surgery
+Z-2604-2018,design,surgical_hazard,low,Instrument weld failed under excessive force after a complaint; cause not clearly stated
+Z-1146-2015,manufacturing,implant_failure,high,Set screw was out of specification
+Z-1698-2012,design,surgical_hazard,low,Inserter may break; no cause given so design is a weak inference
+Z-3088-2026,software,surgical_hazard,high,Robot controller software may move the arm unexpectedly during bone preparation
+Z-0570-2021,labeling,implant_failure,medium,IFU contraindication added for direct current stimulation because construct failure is likely
+Z-2603-2018,labeling,administrative,medium,Laser marking and tag state wrong screw diameter though the part is otherwise correct
+Z-0220-2015,design,implant_failure,low,Set screw may become dislodged from plate assembly; cause not stated
+Z-2677-2014,supplier_component,implant_failure,high,Supplier made lock screw post from stainless steel instead of titanium alloy
+Z-1773-2026,labeling,administrative,medium,Wrong part number suggests shorter screw than the actual length
+Z-0037-2013,manufacturing,surgical_hazard,medium,Misplaced gauge lines could underestimate screw length by about one millimeter
+Z-1177-2025,labeling,administrative,high,Implants distributed with an incorrect expiration date
+Z-1065-2025,design,implant_failure,low,Postoperative collapse complaints with no cause stated
+Z-2153-2017,labeling,administrative,medium,Screw engraved with larger size than the actual screw
+Z-0866-2019,manufacturing,implant_failure,high,Shear-off set screw does not thread into the tulip due to a stated manufacturing issue
+Z-0074-2008,design,implant_failure,medium,Cradle can detach from saddle under extreme rod manipulation
+Z-2062-2020,labeling,implant_failure,medium,Swapped caddy markings could lead to wrong screw type and back out
+Z-0580-2026,design,implant_failure,high,Expandable cage may lose height or collapse causing migration and subsidence
+Z-1931-2012,manufacturing,unclear,low,Assay lots had reduced precision; non-spine diagnostic with unclear patient link
+Z-0781-2013,design,surgical_hazard,medium,Drill stop can slip on the bit during use
+Z-0964-2009,design,implant_failure,low,Dimensional specifications incorrect for rod; could be design or production error
+Z-2070-2015,manufacturing,unclear,medium,Shipped before final inspection was complete; no defect described
+Z-1608-2011,design,surgical_hazard,low,Anti-splay caps may not mate with screw body during assembly
+Z-1491-2025,design,surgical_hazard,low,Unlock button on inserter may separate; cause not given
+Z-0986-2009,design,implant_failure,medium,Ball ring can eject from connector body when others are locked
+Z-2859-2026,manufacturing,surgical_hazard,medium,Anti-torque instrument undersized so it cannot engage the tulip and rod
+Z-3156-2024,software,surgical_hazard,high,Navigation software anomalies cause display lag and possible screw information mismatch
+Z-2355-2020,manufacturing,implant_failure,high,Process issue let bone screws seat improperly in the cage
+Z-0092-2019,manufacturing,surgical_hazard,medium,Cage markers placed on opposite sides could mislead orientation on imaging
+Z-2316-2016,software,surgical_hazard,medium,Navigation software affected by scanner compatibility prompting a field action
+Z-1342-2026,design,surgical_hazard,high,Navigation array connection geometry stated as a design problem
+Z-0629-2017,manufacturing,implant_failure,medium,Wrong screw type packed in the variable screw package
+Z-0594-2013,design,implant_failure,medium,Spacer fragments under lateral inserter force with sharp edges risking tissue injury
+Z-1933-2013,design,surgical_hazard,low,Screws hard to remove from caddy; minor effect on surgery
+Z-0625-2016,manufacturing,implant_failure,medium,Set screw staking out of specification interferes with rod insertion
+Z-1616-2016,manufacturing,implant_failure,medium,Handle torque setting incorrect creating risk of implant fracture on rotation
+Z-1190-2016,labeling,sterility,medium,Cleaning and disinfecting instructions updated; reprocessing failure risks infection
+Z-3163-2024,design,surgical_hazard,medium,Trial and inserter interface problem disrupts placement of the fusion device
+Z-1826-2016,sterility_packaging,sterility,high,Weak seal strength could compromise sterile barrier and cause infection
+Z-2616-2014,manufacturing,surgical_hazard,low,Rod holder would not lock on rod; cause not described
+Z-0848-2018,design,surgical_hazard,low,Driver tips may break during surgery; cause not stated
+Z-1681-2014,labeling,surgical_hazard,medium,Trial etched with wrong height could lead to wrong implant size choice
+Z-0967-2011,labeling,administrative,high,Package insert incorrect
+Z-1324-2015,design,surgical_hazard,low,Driver tip sheared in dense bone; may reflect design strength limit
+Z-2100-2018,labeling,sterility,medium,IFU gave an unvalidated automated cleaning process for the tray
+Z-0966-2017,manufacturing,implant_failure,low,Cage lacks its tantalum marker pin; effect on patient limited
+Z-1676-2012,design,surgical_hazard,low,Deployment wrenches twisted or sheared in several complaints
+Z-1403-2023,design,implant_failure,low,Small anti-backout plate screw may break; cause not given
+Z-3034-2011,design,surgical_hazard,medium,Pull pins can disengage so compression is suboptimal risking nonunion
+Z-1217-2014,supplier_component,implant_failure,medium,Springs made of stainless steel rather than specified titanium alloy
+Z-0728-2023,manufacturing,surgical_hazard,high,Torque limiter measured well below specified value in testing
+Z-1670-2009,design,surgical_hazard,low,Driver tip may break in use; cause not stated
+Z-0503-2010,manufacturing,implant_failure,high,Screw body angulation made far below designed range
+Z-0366-2013,design,implant_failure,low,Tulip can disengage from shank after implantation; cause not stated
+Z-1156-2020,design,surgical_hazard,low,Draw rod may separate from inserter knob; cause not stated
+Z-0241-2013,labeling,administrative,high,Patient labels show reference and lot discrepancies
+Z-2279-2025,labeling,administrative,medium,Screws may be incorrectly labeled
+Z-0104-2022,manufacturing,surgical_hazard,medium,Instrument arrives with missing pins that could enter surgical cavity
+Z-2397-2016,design,implant_failure,low,Implant locking mechanism not functioning as intended; cause not stated

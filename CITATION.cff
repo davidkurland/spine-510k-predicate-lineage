@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the archived release."
+title: "Code and derived data for: Does a Recalled Predicate Predict Recall? A Lineage Atlas and Recall Hazard Analysis of 4,708 Spine Implant 510(k) Clearances"
+type: dataset
+version: v1.0.0
+license: CC-BY-4.0
+authors:
+  - family-names: Karayi
+    given-names: Gnaneswari
+    affiliation: "Department of Neurosurgery, Brown University Health and The Warren Alpert Medical School of Brown University, Providence, RI, USA"
+  - family-names: Beller
+    given-names: Nathalia
+    affiliation: "Department of Neurosurgery, Brown University Health and The Warren Alpert Medical School of Brown University, Providence, RI, USA"
+  - family-names: Kurland
+    given-names: David B.
+    affiliation: "Department of Neurosurgery, Brown University Health and The Warren Alpert Medical School of Brown University, Providence, RI, USA"
+    email: dkurland@brownhealth.org
+keywords:
+  - "510(k)"
+  - "predicate device"
+  - "substantial equivalence"
+  - "medical device recall"
+  - "spine surgery"
+  - "interbody cage"
+  - "regulatory science"
+  - "Bayesian analysis"
+  - "recall prediction"
+  - "MAUDE"

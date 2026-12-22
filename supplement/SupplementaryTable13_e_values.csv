@@ -1,0 +1,11 @@
+Specification,Exposure,HR,Lower 90%,"E-value, point","E-value, lower bound"
+"Full adjustment + family, all first recalls",design recall,2.38,1.68,4.2,2.74
+"Same, separate recalls",design recall,1.73,1.19,2.85,1.67
+"Same, horseshoe prior",design recall,1.93,1.31,3.27,1.96
+Strict design codes,strict design recall,2.54,1.79,4.52,2.99
+Main model (main-text Table 2),design recall,2.50,1.76,4.44,2.92
+"Full adjustment + family, all first recalls",recalled only after,2.67,2.07,4.77,3.56
+Recall text confirms design,confirmed design recall,2.50,1.75,4.44,2.89
+"Recall text confirms design, separate recalls",confirmed design recall,1.83,1.24,3.06,1.79
+"Full adjustment, separate recalls, horseshoe prior",design recall,1.26,0.97,1.84,1.0
+Landmark: after year 5 only,recalled in years 0-5 (landmark),0.83,0.35,1.71,1.0

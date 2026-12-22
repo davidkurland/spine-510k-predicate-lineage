@@ -1,0 +1,7 @@
+variant,reports_kept,reports_dropped,k_linked_dropped,dropped_2014_2025
+main,107522.0,0.0,0.0,0.0
+batch,96515.0,11007.0,9703.0,10852.0
+retro,94347.0,13175.0,10131.0,12984.0
+batch: FDA-requested,,10614.0,9399.0,
+batch: manufacturer remediation,,393.0,304.0,
+pull reports not in loader archive,1.0,,,

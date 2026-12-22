@@ -1,0 +1,7 @@
+patient_impact,administrative,implant_failure,sterility,surgical_hazard,unclear,All
+administrative,49,2,0,6,2,59
+implant_failure,0,65,0,0,0,65
+sterility,1,0,16,0,0,17
+surgical_hazard,3,19,0,96,0,118
+unclear,0,0,0,0,1,1
+All,53,86,16,102,3,260

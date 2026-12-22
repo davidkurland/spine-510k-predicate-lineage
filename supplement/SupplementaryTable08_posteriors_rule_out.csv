@@ -1,0 +1,10 @@
+Fit and exposure,Median,90% interval,97.5th percentile,P(HR > 1.25),P(HR > 1.5),P(HR > 2)
+"Any recalled predicate (single indicator), Normal(0, 0.5) prior",1.32,1.04-1.65,1.72,0.640,0.175,0.001
+"Any recalled predicate (single indicator), shrinkage (horseshoe) prior",1.05,0.97-1.37,1.44,0.139,0.012,0.000
+"Any recalled predicate (single indicator), informative prior (train)",1.32,1.03-1.67,1.74,0.638,0.189,0.001
+"Main model, design recall before",2.50,1.76-3.45,3.67,1.000,0.993,0.866
+"Main model, other recall before",1.51,1.11-2.04,2.15,0.842,0.511,0.062
+"Main model, recalled only after",2.70,2.11-3.45,3.61,1.000,1.000,0.978
+"Main model with horseshoe prior, design recall before",2.02,1.39-2.86,3.04,0.981,0.908,0.519
+"Separate recalls, design recall before",1.82,1.27-2.58,2.77,0.958,0.817,0.330
+"Separate recalls, recalled only after",1.31,0.96-1.78,1.88,0.605,0.233,0.011

@@ -1,0 +1,5 @@
+panel,screen,flagged,recalls_caught,clin_caught,risk_ratio
+At clearance,Predicate with a design recall (FDA draft guidance),206 (6.6%),31 (14.2%; 9.3-17.7),23 (15.3%; 10.3-20.2),2.34 (1.50-3.36)
+At clearance,Predicate with any recall,695 (22.3%),61 (28.0%; 18.2-33.9),45 (30.0%; 20.1-36.8),1.35 (0.91-1.65)
+At clearance,"Maker's recall record, same number flagged as the FDA rule",206 (6.6%),31 (14.2%; 5.3-19.1),24 (16.0%; 6.4-20.9),2.34 (0.89-3.08)
+At clearance,FDA rule or maker's recall record,378 (12.1%),53 (24.3%; 14.2-30.4),41 (27.3%; 16.7-33.5),2.33 (1.30-2.95)

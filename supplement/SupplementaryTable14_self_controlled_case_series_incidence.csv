@@ -1,0 +1,16 @@
+Outcome,Window,IRR (95% CI),Events in window
+all recall events,pre-exposure (90 days before),2.23 (1.01-4.89),7
+all recall events,immediate (days 0-29),45.39 (31.43-65.54),64
+all recall events,later (days 30-364),1.84 (1.18-2.86),29
+all recall events,age band 1,1.20 (0.87-1.66),78
+all recall events,age band 2,1.11 (0.79-1.56),71
+all recall events,age band 3,0.62 (0.45-0.87),71
+all recall events,age band 4,0.32 (0.22-0.47),49
+all recall events,age band 5,0.08 (0.05-0.13),23
+recall events not shared with a predicate,pre-exposure (90 days before),1.97 (0.89-4.39),7
+recall events not shared with a predicate,later (days 30-364),1.55 (0.98-2.45),29
+recall events not shared with a predicate,age band 1,1.03 (0.73-1.45),66
+recall events not shared with a predicate,age band 2,0.98 (0.69-1.40),59
+recall events not shared with a predicate,age band 3,0.52 (0.36-0.74),59
+recall events not shared with a predicate,age band 4,0.24 (0.16-0.36),37
+recall events not shared with a predicate,age band 5,0.07 (0.04-0.12),22

@@ -1,0 +1,35 @@
+{
+  "title": "Code and derived data for: Does a Recalled Predicate Predict Recall? A Lineage Atlas and Recall Hazard Analysis of 4,708 Spine Implant 510(k) Clearances",
+  "description": "<p>Analysis code and derived data for a lineage atlas of every spine implant and spine navigation 510(k) clearance (4,708 decisions, 1990-2026), Bayesian recall hazard models, a simulation of review triggered along the lineage, and time-respecting prediction of next-year recalls. The deposit contains the 17,034 predicate citations extracted from FDA 510(k) summaries, per-clearance lineage features, recall links, the hazard-model panel, device-year prediction features and outcomes, the blinded validation sample, the readings of recall reasons by language-model readers and by three of the authors, every model summary and table behind the manuscript, the Supplement's tables and figures, and the numbers ledger that ties each reported number to its source.</p><p>All inputs are public FDA and CMS records; raw downloads are fetched again by the included scripts.</p>",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "v1.0.0",
+  "language": "eng",
+  "keywords": [
+    "510(k)",
+    "predicate device",
+    "substantial equivalence",
+    "medical device recall",
+    "spine surgery",
+    "interbody cage",
+    "regulatory science",
+    "Bayesian analysis",
+    "recall prediction",
+    "MAUDE"
+  ],
+  "creators": [
+    {
+      "name": "Karayi, Gnaneswari",
+      "affiliation": "Department of Neurosurgery, Brown University Health and The Warren Alpert Medical School of Brown University, Providence, RI, USA"
+    },
+    {
+      "name": "Beller, Nathalia",
+      "affiliation": "Department of Neurosurgery, Brown University Health and The Warren Alpert Medical School of Brown University, Providence, RI, USA"
+    },
+    {
+      "name": "Kurland, David B.",
+      "affiliation": "Department of Neurosurgery, Brown University Health and The Warren Alpert Medical School of Brown University, Providence, RI, USA"
+    }
+  ]
+}

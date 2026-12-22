@@ -1,0 +1,67 @@
+fit,phase,exposure,outcome,prior,split,adjustment,hr,lo90,hi90
+p3_lineage_y_any_default_full,p3,any recalled predicate (Phase 3),y_any,default,full,Phase 3 covariates,1.051,0.975,1.369
+p3_lineage_y_any_default_train,p3,any recalled predicate (Phase 3),y_any,default,train,Phase 3 covariates,1.014,0.953,1.266
+p3_lineage_y_any_informative_train,p3,any recalled predicate (Phase 3),y_any,informative,train,Phase 3 covariates,1.318,1.029,1.671
+p3_lineage_y_any_normal_full,p3,any recalled predicate (Phase 3),y_any,normal,full,Phase 3 covariates,1.316,1.039,1.654
+p3_lineage_y_any_normal_train,p3,any recalled predicate (Phase 3),y_any,normal,train,Phase 3 covariates,1.261,0.952,1.659
+p3_lineage_y_design_normal_full,p3,any recalled predicate (Phase 3),y_design,normal,full,Phase 3 covariates,1.281,0.829,1.93
+p3_lineage_y_design_normal_train,p3,any recalled predicate (Phase 3),y_design,normal,train,Phase 3 covariates,1.395,0.843,2.218
+p3_lineage_y_label_normal_full,p3,any recalled predicate (Phase 3),y_label,normal,full,Phase 3 covariates,1.124,0.634,1.923
+p3_lineage_y_label_normal_train,p3,any recalled predicate (Phase 3),y_label,normal,train,Phase 3 covariates,1.143,0.584,2.102
+p5_y_any_default_full,p5,design recall,y_any,default,full,Phase 3 covariates,2.019,1.391,2.857
+p5_y_any_default_full,p5,other prior recall,y_any,default,full,Phase 3 covariates,1.15,0.957,1.617
+p5_y_any_default_full,p5,recalled only after,y_any,default,full,Phase 3 covariates,2.293,1.751,2.963
+p5_y_any_normal_full,p5,design recall,y_any,normal,full,Phase 3 covariates,2.503,1.764,3.454
+p5_y_any_normal_full,p5,other prior recall,y_any,normal,full,Phase 3 covariates,1.508,1.113,2.038
+p5_y_any_normal_full,p5,recalled only after,y_any,normal,full,Phase 3 covariates,2.698,2.109,3.45
+p5_y_any_normal_train_rule,p5,design recall,y_any,normal,train,Phase 3 covariates,1.968,1.35,2.778
+p5_y_any_normal_train_rule,p5,other prior recall,y_any,normal,train,Phase 3 covariates,0.922,0.636,1.298
+p5_y_design_normal_full,p5,design recall,y_design,normal,full,Phase 3 covariates,2.217,1.107,4.074
+p5_y_design_normal_full,p5,other prior recall,y_design,normal,full,Phase 3 covariates,1.701,0.961,2.89
+p5_y_design_normal_full,p5,recalled only after,y_design,normal,full,Phase 3 covariates,3.122,2.007,4.866
+p5_y_label_normal_full,p5,design recall,y_label,normal,full,Phase 3 covariates,2.568,1.226,4.95
+p5_y_label_normal_full,p5,other prior recall,y_label,normal,full,Phase 3 covariates,0.653,0.27,1.424
+p5_y_label_normal_full,p5,recalled only after,y_label,normal,full,Phase 3 covariates,1.691,0.897,3.015
+p5_y_nonjoint_default_full,p5,design recall,y_nonjoint,default,full,Phase 3 covariates,1.332,0.986,2.013
+p5_y_nonjoint_default_full,p5,other prior recall,y_nonjoint,default,full,Phase 3 covariates,1.019,0.905,1.285
+p5_y_nonjoint_default_full,p5,recalled only after,y_nonjoint,default,full,Phase 3 covariates,1.031,0.92,1.349
+p5_y_nonjoint_normal_full,p5,design recall,y_nonjoint,normal,full,Phase 3 covariates,1.816,1.272,2.585
+p5_y_nonjoint_normal_full,p5,other prior recall,y_nonjoint,normal,full,Phase 3 covariates,1.251,0.898,1.716
+p5_y_nonjoint_normal_full,p5,recalled only after,y_nonjoint,normal,full,Phase 3 covariates,1.314,0.961,1.776
+p6_adj_y_any_default_full,p6,design recall,y_any,default,full,"+ popularity, catalog, recall habit, family effect",1.932,1.314,2.744
+p6_adj_y_any_default_full,p6,other prior recall,y_any,default,full,"+ popularity, catalog, recall habit, family effect",1.116,0.947,1.544
+p6_adj_y_any_default_full,p6,recalled only after,y_any,default,full,"+ popularity, catalog, recall habit, family effect",2.247,1.723,2.94
+p6_adj_y_any_normal_full,p6,design recall,y_any,normal,full,"+ popularity, catalog, recall habit, family effect",2.384,1.678,3.304
+p6_adj_y_any_normal_full,p6,other prior recall,y_any,normal,full,"+ popularity, catalog, recall habit, family effect",1.423,1.048,1.921
+p6_adj_y_any_normal_full,p6,recalled only after,y_any,normal,full,"+ popularity, catalog, recall habit, family effect",2.665,2.07,3.423
+p6_adj_y_any_normal_train,p6,design recall,y_any,normal,train,"+ popularity, catalog, recall habit, family effect",1.82,1.258,2.596
+p6_adj_y_any_normal_train,p6,other prior recall,y_any,normal,train,"+ popularity, catalog, recall habit, family effect",0.858,0.592,1.212
+p6_adj_y_design_normal_full,p6,design recall,y_design,normal,full,"+ popularity, catalog, recall habit, family effect",1.793,0.884,3.409
+p6_adj_y_design_normal_full,p6,other prior recall,y_design,normal,full,"+ popularity, catalog, recall habit, family effect",1.592,0.892,2.761
+p6_adj_y_design_normal_full,p6,recalled only after,y_design,normal,full,"+ popularity, catalog, recall habit, family effect",3.029,1.932,4.711
+p6_adj_y_label_normal_full,p6,design recall,y_label,normal,full,"+ popularity, catalog, recall habit, family effect",2.451,1.132,4.845
+p6_adj_y_label_normal_full,p6,other prior recall,y_label,normal,full,"+ popularity, catalog, recall habit, family effect",0.618,0.249,1.379
+p6_adj_y_label_normal_full,p6,recalled only after,y_label,normal,full,"+ popularity, catalog, recall habit, family effect",1.657,0.897,2.962
+p6_adj_y_nonjoint_default_full,p6,design recall,y_nonjoint,default,full,"+ popularity, catalog, recall habit, family effect",1.265,0.973,1.914
+p6_adj_y_nonjoint_default_full,p6,other prior recall,y_nonjoint,default,full,"+ popularity, catalog, recall habit, family effect",1.011,0.886,1.254
+p6_adj_y_nonjoint_default_full,p6,recalled only after,y_nonjoint,default,full,"+ popularity, catalog, recall habit, family effect",1.027,0.914,1.31
+p6_adj_y_nonjoint_normal_full,p6,design recall,y_nonjoint,normal,full,"+ popularity, catalog, recall habit, family effect",1.729,1.19,2.466
+p6_adj_y_nonjoint_normal_full,p6,other prior recall,y_nonjoint,normal,full,"+ popularity, catalog, recall habit, family effect",1.171,0.838,1.611
+p6_adj_y_nonjoint_normal_full,p6,recalled only after,y_nonjoint,normal,full,"+ popularity, catalog, recall habit, family effect",1.275,0.936,1.732
+p6_agesplit_y_any_normal_full,p6,other prior recall,y_any,normal,full,"+ popularity, catalog, recall habit, family effect",1.435,1.053,1.947
+p6_agesplit_y_any_normal_full,p6,recalled only after,y_any,normal,full,"+ popularity, catalog, recall habit, family effect",2.676,2.07,3.449
+p6_agesplit_y_nonjoint_normal_full,p6,other prior recall,y_nonjoint,normal,full,"+ popularity, catalog, recall habit, family effect",1.166,0.836,1.605
+p6_agesplit_y_nonjoint_normal_full,p6,recalled only after,y_nonjoint,normal,full,"+ popularity, catalog, recall habit, family effect",1.281,0.932,1.741
+p6_landmark_y_any_normal_full,p6,design recall,y_any,normal,full,"+ popularity, catalog, recall habit, family effect",0.978,0.37,2.245
+p6_landmark_y_any_normal_full,p6,other prior recall,y_any,normal,full,"+ popularity, catalog, recall habit, family effect",1.506,0.788,2.7
+p6_landmark_y_any_normal_full,p6,recalled in years 0-5 (landmark),y_any,normal,full,"+ popularity, catalog, recall habit, family effect",0.829,0.347,1.714
+p6_strict_y_any_normal_full,p6,strict design recall,y_any,normal,full,"+ popularity, catalog, recall habit, family effect",2.541,1.793,3.556
+p6_strict_y_any_normal_full,p6,recalled only after,y_any,normal,full,"+ popularity, catalog, recall habit, family effect",2.665,2.073,3.432
+p6_strict_y_nonjoint_normal_full,p6,strict design recall,y_nonjoint,normal,full,"+ popularity, catalog, recall habit, family effect",1.835,1.257,2.625
+p6_strict_y_nonjoint_normal_full,p6,recalled only after,y_nonjoint,normal,full,"+ popularity, catalog, recall habit, family effect",1.277,0.927,1.746
+p6_verified_y_any_normal_full,p6,confirmed design recall,y_any,normal,full,"+ popularity, catalog, recall habit, family effect",2.503,1.747,3.533
+p6_verified_y_any_normal_full,p6,recalled only after,y_any,normal,full,"+ popularity, catalog, recall habit, family effect",2.669,2.061,3.428
+p6_verified_y_nonjoint_normal_full,p6,confirmed design recall,y_nonjoint,normal,full,"+ popularity, catalog, recall habit, family effect",1.828,1.241,2.628
+p6_verified_y_nonjoint_normal_full,p6,recalled only after,y_nonjoint,normal,full,"+ popularity, catalog, recall habit, family effect",1.276,0.935,1.723
+p6_verifiedhigh_y_any_normal_full,p6,confirmed design recall,y_any,normal,full,"+ popularity, catalog, recall habit, family effect",3.25,1.744,5.522
+p6_verifiedhigh_y_any_normal_full,p6,recalled only after,y_any,normal,full,"+ popularity, catalog, recall habit, family effect",2.666,2.058,3.42

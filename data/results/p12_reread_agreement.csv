@@ -1,0 +1,8 @@
+set,measure,records,agree,agree_pct,kappa,kappa_lo,kappa_hi,first_yes,first_pct,second_yes,second_pct,both_yes,first_only,second_only,neither
+design,"confirmed design (design or software, high or medium confidence)",110,75,68.2,0.36,0.2,0.52,81.0,73.6,56.0,50.9,51.0,30.0,5.0,24.0
+design,"design or software, any confidence",110,77,70.0,0.28,0.1,0.46,86.0,78.2,71.0,64.5,62.0,24.0,9.0,15.0
+design,"cause, seven categories",110,76,69.1,0.52,0.38,0.65,,,,,,,,
+first,"clinically relevant (implant failure, surgical hazard or sterility)",260,248,95.4,0.87,0.79,0.93,200.0,76.9,204.0,78.5,196.0,4.0,8.0,52.0
+first,"patient impact, five categories",260,227,87.3,0.82,0.75,0.87,,,,,,,,
+first,design or software cause,260,208,80.0,0.57,0.46,0.67,74.0,28.5,110.0,42.3,66.0,8.0,44.0,142.0
+first,"cause, seven categories",260,192,73.8,0.66,0.6,0.72,,,,,,,,

@@ -1,0 +1,56 @@
+product_res_number,true_cause,confidence,rationale
+Z-2060-2008,design,high,Conical seat geometry lets the shank displace with the locking nut
+Z-0941-2017,design,medium,Proximal end separates at steep insertion angle so mechanism fails
+Z-0108-2010,unclear,low,Only loss of height is stated with no cause given
+Z-0034-2012,design,medium,Torque output depends on turning speed so the mechanism is flawed
+Z-0074-2008,design,high,Cradle can detach from saddle under rod manipulation
+Z-1871-2013,manufacturing,low,Guides arrived dented or bent which suggests damage or process issue
+Z-0602-2011,unclear,low,Fracture risk stated without any cause
+Z-0478-2008,manufacturing,medium,Laser marking process was not fully qualified
+Z-0040-2018,design,medium,Inner shaft tip broke under an unanticipated insertion technique
+Z-1082-2019,software,high,Navigation software shows the wrong view after restore or workflow switch
+Z-0642-2024,manufacturing,medium,Calibration error in the fixture gives inaccurate navigation
+Z-0418-2023,manufacturing,high,Weld between tulip head parts can separate
+Z-2722-2011,design,medium,Driver hex tip rounds off in use
+Z-0220-2015,design,low,Set screw may dislodge from the plate assembly with no process cause given
+Z-0874-2015,design,high,Sleeves explicitly allow drills to exceed intended depth
+Z-2781-2011,software,high,Software displays the wrong patient or history
+Z-1958-2009,design,high,Design lets screws over angulate without the guide
+Z-2330-2020,design,medium,System may detach from the table due to the mounting mechanism
+Z-1758-2024,unclear,low,Setscrew insertion difficulty reported without a stated cause
+Z-1558-2011,unclear,low,Tracking errors in a sensor unit with no cause stated
+Z-1910-2024,software,high,Application software error when switching applications without restart
+Z-0715-2011,unclear,low,Loss of tracking stated without a cause
+Z-1989-2015,design,high,Inadequate screw to plate interference at larger angles
+Z-1469-2014,software,high,Registration function of navigation software misbehaves
+Z-0982-2015,manufacturing,high,Drill shaft outer diameter is oversized
+Z-3162-2011,design,medium,Torque limiting handle can jam or switch direction at the limit
+Z-1029-2022,software,high,Daylight saving time change causes a system software error
+Z-1007-2024,design,medium,Internal gap hinders cleaning and sterilization of the cannula
+Z-1021-2009,unclear,low,Handpiece keeps running without trigger and no cause is given
+Z-0008-2012,unclear,low,Driver tips broke in surgery with no cause given
+Z-1701-2015,design,medium,Alignment guide spikes can bend or break during use
+Z-0707-2020,design,medium,Pin adapter can rotate after placement so mechanism is deficient
+Z-0891-2017,unclear,low,Awl tip broke after impaction with no cause stated
+Z-2085-2016,design,medium,Seal testing found a leak path into the saw motor
+Z-1037-2012,unclear,low,Cutters may fracture during use with no cause stated
+Z-0177-2018,software,high,Update resolves software bugs and stability problems
+Z-0698-2024,manufacturing,medium,Cross pin in percutaneous pin prevents fit and points to a made defect
+Z-0986-2009,design,medium,Ball ring can eject from the connector body
+Z-2059-2015,manufacturing,high,Screw has the wrong thread form
+Z-1796-2009,design,medium,Complaints of instability and cover plate detachment suggest a design limit
+Z-0932-2012,manufacturing,high,Lots were not made correctly and tips lack durability
+Z-2501-2020,unclear,low,Cage fracture on insertion with no cause stated
+Z-0952-2015,manufacturing,high,Retaining tabs are oversized
+Z-2604-2018,design,low,Weld failed under excessive force so strength may be inadequate
+Z-1234-2020,design,medium,Two instruments are incompatible by specification
+Z-0383-2022,software,high,Biopsy depth gauge loses sync with navigation display
+Z-3163-2024,design,medium,Trial and inserter do not interface properly
+Z-0983-2015,manufacturing,high,Sleeve inner diameter is undersized
+Z-0896-2013,design,medium,Set screw cracks during final tightening in repeated complaints
+Z-0075-2011,unclear,low,Extender sleeve tip fractured with no cause stated
+Z-1666-2023,software,high,Software anomaly shows inaccurate distance to target
+Z-0639-2018,software,medium,Robot arm sent to the wrong position suggests a control fault
+Z-1089-2014,design,medium,Locking mechanism of the plate may fracture
+Z-1052-2023,software,medium,Incorrect security key blocks remote monitoring connection
+Z-0160-2018,supplier_component,low,Force feedback sensor may fail so arm keeps moving

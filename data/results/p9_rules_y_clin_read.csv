@@ -1,0 +1,5 @@
+rule,flagged,flagged_pct,caught,sens_pct,sens_lo,sens_hi,risk_flag_pct,risk_unflag_pct,rr,rr_lo,rr_hi
+FDA draft rule (design-recalled predicate),206,6.6,26.0,15.3,10.6,19.7,12.6,4.9,2.55,1.62,3.72
+"Maker's recalls, prior 3 years (same flag rate)",206,6.6,27.0,15.9,6.1,21.4,13.1,4.9,2.67,1.04,3.59
+"Maker's recalls, ever (same flag rate)",206,6.6,28.0,16.5,5.7,23.8,13.6,4.9,2.79,1.1,4.11
+FDA rule or maker's 3-year recalls (same total rate),286,9.2,37.0,21.8,13.0,27.6,12.9,4.7,2.75,1.6,3.66

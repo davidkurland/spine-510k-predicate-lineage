@@ -1,0 +1,26 @@
+{
+ "base": {
+  "test_auc": 0.703,
+  "expected": 76.4,
+  "observed": 74
+ },
+ "lineage": {
+  "test_auc": 0.7,
+  "expected": 72.5,
+  "observed": 74,
+  "odds_ratio_per_sd": {
+   "pred_recalled_before": 1.1,
+   "pred_recalled_since": 1.04,
+   "log_n_pred": 0.85,
+   "log_pred_age": 0.98,
+   "cross_strict": 1.25,
+   "split_proxy": 1.13,
+   "root_pma": 0.84,
+   "clinical_any": 0.94,
+   "additive_any": 1.03,
+   "porous_any": 0.98,
+   "special": 0.86,
+   "log_firm_exp": 1.01
+  }
+ }
+}

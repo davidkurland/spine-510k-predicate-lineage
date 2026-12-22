@@ -1,0 +1,66 @@
+product_res_number,true_cause,patient_impact,confidence,rationale
+Z-0753-2020,manufacturing,implant_failure,high,Screws marked 45 mm measure 50 mm; wrong length could contact nerves.
+Z-2086-2013,manufacturing,surgical_hazard,medium,Cannulation hole off center; guide wire may not pass the screwdriver.
+Z-1426-2023,design,surgical_hazard,low,"Plate can come apart during preparation or holder removal, delaying surgery."
+Z-2762-2026,manufacturing,implant_failure,high,Polyaxial head can pop off the screw during surgery from a manufacturing error.
+Z-0867-2019,manufacturing,implant_failure,high,Set screw fails to thread into tulip head because of a manufacturing issue.
+Z-1611-2009,design,surgical_hazard,medium,Inserter sphere deforms under force and could detach into the patient.
+Z-2333-2012,manufacturing,implant_failure,high,"Rod channel out of tolerance, so head may not lock to the screw."
+Z-1976-2013,design,implant_failure,medium,Connecting pin fractured after surgery in customer reports; cause not stated.
+Z-2072-2017,design,implant_failure,medium,"Locking screw can unscrew fully, letting the implant come apart."
+Z-2876-2011,labeling,implant_failure,low,Screws longer than the etched size; marking does not match actual length.
+Z-2067-2014,labeling,administrative,medium,Screw size and catalog number mislabeled.
+Z-1749-2015,labeling,administrative,medium,Tip marking shows 50 mm for a 55 mm screw.
+Z-0967-2014,manufacturing,surgical_hazard,medium,Star unit pins made of unsuitable material could corrode and shed particles.
+Z-1698-2024,unclear,surgical_hazard,low,Disposable blade may shear inside the curette shaft; cause not described.
+Z-0400-2014,manufacturing,surgical_hazard,high,Driver tip oversized relative to specification.
+Z-0131-2011,design,implant_failure,medium,"Cross connector end may not fully secure to rod, reducing torsional stability."
+Z-0659-2013,design,surgical_hazard,medium,Release knob hard to turn; inserter was pulled out with implant still attached.
+Z-0978-2015,manufacturing,surgical_hazard,high,"Sleeve inner diameter undersized, causing interference with awl and drill."
+Z-2458-2023,sterility_packaging,sterility,high,Pinhole in inner or outer pouch breaches the sterile barrier.
+Z-3226-2026,manufacturing,implant_failure,high,Thread depth outside design specification on a polyaxial head.
+Z-1796-2009,design,implant_failure,medium,"Complaints of instability and cover plate detachment, notably in poor bone."
+Z-0357-2014,sterility_packaging,sterility,high,Tray bracketing may block steam from sterilizing cannulated ratchet handles.
+Z-2118-2023,manufacturing,implant_failure,high,"Cage widths, lengths, heights or angles may fall outside specification."
+Z-1292-2023,manufacturing,surgical_hazard,medium,Manufacturing error risks mechanical instability of the arm system.
+Z-2300-2009,supplier_component,implant_failure,medium,Raw material lots with inclusions could weaken the screw.
+Z-0101-2024,software,surgical_hazard,low,Software update to robotic guidance system; details not given.
+Z-0168-2013,manufacturing,surgical_hazard,low,"Guide wire did not pass through screw tip, making screws nonfunctional."
+Z-2959-2017,unclear,unclear,low,Devices inconsistent with quality system requirements; no specifics given.
+Z-0797-2016,design,implant_failure,medium,"Handle may deliver low torque after sterilization, risking construct loosening."
+Z-1986-2019,design,implant_failure,low,Polyaxial screw may disassemble during implantation; cause not stated.
+Z-1324-2022,labeling,administrative,high,Outer carton label differs from the other labels.
+Z-0721-2020,manufacturing,surgical_hazard,high,Trackers made out of specification could cause navigation error and nerve injury.
+Z-0827-2020,manufacturing,surgical_hazard,low,K-wire not accepted by screw minimum tolerance axis.
+Z-1916-2015,labeling,administrative,high,Trial color labels on implant lots do not match the size.
+Z-1031-2019,design,surgical_hazard,medium,"Driver ring can separate and lodge in screw head, causing failure on tightening."
+Z-0420-2023,manufacturing,implant_failure,high,"Weld between tulip head parts could separate, detaching head from shank."
+Z-1089-2014,design,implant_failure,medium,Plate locking mechanism may fracture during or after implantation.
+Z-0809-2016,labeling,administrative,medium,Lordotic implants packaged and labeled as parallel ones.
+Z-2457-2023,sterility_packaging,sterility,high,Pinhole in inner or outer pouch breaches the sterile barrier.
+Z-1037-2012,design,surgical_hazard,medium,"Cutters may fracture during disc preparation, causing delay and fragment retrieval."
+Z-1455-2012,design,implant_failure,low,Locking ring can pop out of the screw head with an angled driver.
+Z-1126-2019,unclear,surgical_hazard,low,Handles used past calibration life may give wrong torque; cause not described.
+Z-0846-2024,manufacturing,implant_failure,high,"Wrong shank assembled, so screw is smaller than labeled and may not engage."
+Z-0405-2019,labeling,administrative,medium,Instructions for use contained a cleaning parameter discrepancy.
+Z-1253-2016,labeling,administrative,medium,Spacer lordotic angle labeled 12 degrees but actually 6.
+Z-2759-2015,design,surgical_hazard,low,Instruments shipped before design control activities were completed.
+Z-2103-2013,labeling,administrative,high,Instructions for use held statements that should have been removed.
+Z-1393-2016,manufacturing,surgical_hazard,medium,Lots with reduced mechanical strength risk driver tip fracture.
+Z-3210-2024,labeling,administrative,high,Electronic instructions lost indication language for US and Canada.
+Z-0812-2015,labeling,administrative,medium,Implants mislabeled; text gives no further detail.
+Z-2356-2010,sterility_packaging,sterility,low,Pain pump cap defects include nonsterile units and possible catheter tip breakage.
+Z-0203-2016,labeling,administrative,medium,Packaging labels 4.5 mm screws as 4.0 mm.
+Z-0641-2010,design,surgical_hazard,medium,Activation knob resists turning when releasing the implant.
+Z-0932-2013,labeling,administrative,medium,Laser marking shows 23 mm for 28 mm implants.
+Z-2273-2012,design,surgical_hazard,medium,Alignment tool tip does not fit the plate screw recess.
+Z-0763-2010,design,surgical_hazard,high,"Extractor tip fractures screw heads, hindering removal and damaging hardware."
+Z-2707-2020,manufacturing,surgical_hazard,high,Camera characterization flaw in manufacturing causes about 6 mm navigation error.
+Z-2554-2025,design,surgical_hazard,medium,Inserter may hinder implant release or positioning; UDI marking also wrong.
+Z-0592-2017,design,implant_failure,medium,Trend of set screws disengaging after surgery.
+Z-0874-2015,design,surgical_hazard,high,"Sleeves allow drill and awl to go 1 mm too deep, a stated design deficiency."
+Z-2823-2015,design,surgical_hazard,medium,Driver tip may deform or break in surgery under certain use conditions.
+Z-0459-2012,design,surgical_hazard,low,Gantry can rotate unprompted from a drive line overload.
+Z-1440-2021,labeling,administrative,medium,Small and large device shelf boxes are swapped.
+Z-1811-2021,design,implant_failure,medium,Screw blocking mechanism may dissociate or unlock in or after surgery.
+Z-0967-2009,design,implant_failure,medium,Stated dimensional specifications for the stabilization device are incorrect.

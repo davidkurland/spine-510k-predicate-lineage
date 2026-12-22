@@ -1,0 +1,7 @@
+cls,clearances,edi_median,edi_q1,edi_q3,debt_came_due_pct
+Anterior plates,189,48.9,39.3,61.7,1.1
+Cervical interbody,322,52.5,39.7,62.375,7.5
+Lumbar interbody,651,48.9,36.650000000000006,60.6,10.6
+Posterior fixation,501,50.3,33.7,64.1,7.6
+Robotics and navigation,161,50.3,33.1,62.0,22.4
+Vertebral body replacement,52,56.0,45.8,63.525000000000006,9.6

@@ -1,0 +1,115 @@
+Outcome,Test rows,Model,Information added,Recalls,AUC,Gain (95% interval),Top 10%
+All first recalls,2013-2025,Boosted trees,Base,188,0.779,,41.5%
+All first recalls,2013-2025,Boosted trees,+ lineage,188,0.757,-0.023 (-0.041 to -0.004),39.9%
+All first recalls,2013-2025,Boosted trees,+ review process,188,0.770,-0.009 (-0.024 to 0.000),37.2%
+All first recalls,2013-2025,Boosted trees,+ design and test standards,188,0.766,-0.013 (-0.024 to 0.003),42.0%
+All first recalls,2013-2025,Boosted trees,+ summary text,188,0.776,-0.004 (-0.018 to 0.008),39.9%
+All first recalls,2013-2025,Boosted trees,+ family recalls,188,0.769,-0.010 (-0.022 to 0.009),34.6%
+All first recalls,2013-2025,Boosted trees,+ maker's recall record,188,0.781,+0.001 (-0.015 to 0.015),44.7%
+All first recalls,2013-2025,Boosted trees,+ later modifications,188,0.770,-0.009 (-0.020 to 0.001),41.5%
+All first recalls,2013-2025,Boosted trees,+ complaint reports (annual),188,0.793,+0.014 (0.003 to 0.026),39.9%
+All first recalls,2013-2025,Boosted trees,+ inspections,188,0.760,-0.019 (-0.036 to 0.003),40.4%
+All first recalls,2013-2025,Boosted trees,+ complaint reports,188,0.794,+0.015 (-0.001 to 0.033),36.2%
+All first recalls,2013-2025,Boosted trees,"+ complaints, maker, inspections",188,0.795,+0.016 (-0.011 to 0.043),37.8%
+All first recalls,2013-2025,Logistic,Base,188,0.764,,36.2%
+All first recalls,2013-2025,Logistic,+ lineage,188,0.757,-0.008 (-0.030 to 0.003),33.5%
+All first recalls,2013-2025,Logistic,+ review process,188,0.767,+0.002 (0.000 to 0.005),37.8%
+All first recalls,2013-2025,Logistic,+ design and test standards,188,0.730,-0.034 (-0.053 to -0.019),32.4%
+All first recalls,2013-2025,Logistic,+ summary text,188,0.769,+0.005 (-0.001 to 0.011),37.8%
+All first recalls,2013-2025,Logistic,+ family recalls,188,0.760,-0.005 (-0.015 to -0.001),34.6%
+All first recalls,2013-2025,Logistic,+ maker's recall record,188,0.773,+0.008 (0.003 to 0.012),40.4%
+All first recalls,2013-2025,Logistic,+ later modifications,188,0.769,+0.005 (-0.003 to 0.011),38.3%
+All first recalls,2013-2025,Logistic,+ complaint reports (annual),188,0.763,-0.001 (-0.022 to 0.009),36.7%
+All first recalls,2013-2025,Logistic,+ inspections,188,0.763,-0.002 (-0.011 to 0.005),36.2%
+All first recalls,2013-2025,Logistic,+ complaint reports,188,0.766,+0.002 (-0.025 to 0.014),37.8%
+All first recalls,2013-2025,Logistic,"+ complaints, maker, inspections",188,0.774,+0.010 (-0.022 to 0.025),37.8%
+All first recalls,2020-2025,Boosted trees,Base,69,0.769,,37.7%
+All first recalls,2020-2025,Boosted trees,+ lineage,69,0.738,-0.031 (-0.090 to 0.018),36.2%
+All first recalls,2020-2025,Boosted trees,+ review process,69,0.774,+0.005 (-0.008 to 0.034),39.1%
+All first recalls,2020-2025,Boosted trees,+ design and test standards,69,0.759,-0.010 (-0.039 to 0.015),40.6%
+All first recalls,2020-2025,Boosted trees,+ summary text,69,0.771,+0.002 (-0.028 to 0.019),37.7%
+All first recalls,2020-2025,Boosted trees,+ family recalls,69,0.765,-0.004 (-0.026 to 0.030),36.2%
+All first recalls,2020-2025,Boosted trees,+ maker's recall record,69,0.772,+0.003 (-0.020 to 0.025),44.9%
+All first recalls,2020-2025,Boosted trees,+ later modifications,69,0.766,-0.003 (-0.015 to 0.018),37.7%
+All first recalls,2020-2025,Boosted trees,+ complaint reports (annual),69,0.818,+0.049 (0.027 to 0.090),46.4%
+All first recalls,2020-2025,Boosted trees,+ inspections,69,0.738,-0.031 (-0.069 to 0.030),36.2%
+All first recalls,2020-2025,Boosted trees,+ complaint reports,69,0.820,+0.051 (0.019 to 0.107),46.4%
+All first recalls,2020-2025,Boosted trees,"+ complaints, maker, inspections",69,0.809,+0.040 (-0.014 to 0.102),55.1%
+All first recalls,2020-2025,Logistic,Base,69,0.760,,31.9%
+All first recalls,2020-2025,Logistic,+ lineage,69,0.756,-0.003 (-0.025 to 0.008),34.8%
+All first recalls,2020-2025,Logistic,+ review process,69,0.764,+0.005 (0.001 to 0.016),31.9%
+All first recalls,2020-2025,Logistic,+ design and test standards,69,0.737,-0.022 (-0.054 to -0.002),33.3%
+All first recalls,2020-2025,Logistic,+ summary text,69,0.764,+0.004 (-0.008 to 0.017),34.8%
+All first recalls,2020-2025,Logistic,+ family recalls,69,0.756,-0.004 (-0.011 to 0.001),31.9%
+All first recalls,2020-2025,Logistic,+ maker's recall record,69,0.764,+0.005 (-0.004 to 0.016),36.2%
+All first recalls,2020-2025,Logistic,+ later modifications,69,0.768,+0.008 (-0.011 to 0.017),37.7%
+All first recalls,2020-2025,Logistic,+ complaint reports (annual),69,0.775,+0.016 (0.000 to 0.026),37.7%
+All first recalls,2020-2025,Logistic,+ inspections,69,0.760,+0.001 (-0.008 to 0.018),31.9%
+All first recalls,2020-2025,Logistic,+ complaint reports,69,0.791,+0.031 (0.000 to 0.050),39.1%
+All first recalls,2020-2025,Logistic,"+ complaints, maker, inspections",69,0.798,+0.038 (0.010 to 0.069),49.3%
+All first recalls,age 0-2 years,Boosted trees,Base,73,0.716,,27.4%
+All first recalls,age 0-2 years,Boosted trees,+ lineage,73,0.659,-0.057 (-0.118 to -0.014),19.2%
+All first recalls,age 0-2 years,Boosted trees,+ review process,73,0.686,-0.030 (-0.067 to 0.001),26.0%
+All first recalls,age 0-2 years,Boosted trees,+ design and test standards,73,0.715,-0.001 (-0.038 to 0.038),30.1%
+All first recalls,age 0-2 years,Boosted trees,+ summary text,73,0.699,-0.017 (-0.048 to 0.018),23.3%
+All first recalls,age 0-2 years,Boosted trees,+ family recalls,73,0.667,-0.050 (-0.089 to 0.016),20.5%
+All first recalls,age 0-2 years,Boosted trees,+ maker's recall record,73,0.728,+0.011 (-0.011 to 0.064),24.7%
+All first recalls,age 0-2 years,Boosted trees,+ later modifications,73,0.709,-0.007 (-0.025 to 0.010),21.9%
+All first recalls,age 0-2 years,Boosted trees,+ complaint reports (annual),73,0.691,-0.025 (-0.067 to -0.006),24.7%
+All first recalls,age 0-2 years,Boosted trees,+ inspections,73,0.680,-0.036 (-0.075 to 0.052),24.7%
+All first recalls,age 0-2 years,Boosted trees,+ complaint reports,73,0.683,-0.034 (-0.076 to 0.001),31.5%
+All first recalls,age 0-2 years,Boosted trees,"+ complaints, maker, inspections",73,0.699,-0.017 (-0.058 to 0.060),24.7%
+All first recalls,age 0-2 years,Logistic,Base,73,0.669,,28.8%
+All first recalls,age 0-2 years,Logistic,+ lineage,73,0.657,-0.012 (-0.071 to 0.027),23.3%
+All first recalls,age 0-2 years,Logistic,+ review process,73,0.668,-0.001 (-0.009 to 0.011),28.8%
+All first recalls,age 0-2 years,Logistic,+ design and test standards,73,0.639,-0.030 (-0.092 to 0.012),21.9%
+All first recalls,age 0-2 years,Logistic,+ summary text,73,0.682,+0.014 (-0.002 to 0.021),31.5%
+All first recalls,age 0-2 years,Logistic,+ family recalls,73,0.656,-0.012 (-0.053 to 0.004),26.0%
+All first recalls,age 0-2 years,Logistic,+ maker's recall record,73,0.692,+0.023 (0.011 to 0.040),27.4%
+All first recalls,age 0-2 years,Logistic,+ later modifications,73,0.677,+0.008 (-0.006 to 0.017),30.1%
+All first recalls,age 0-2 years,Logistic,+ complaint reports (annual),73,0.666,-0.003 (-0.019 to 0.010),27.4%
+All first recalls,age 0-2 years,Logistic,+ inspections,73,0.671,+0.002 (-0.017 to 0.050),24.7%
+All first recalls,age 0-2 years,Logistic,+ complaint reports,73,0.662,-0.007 (-0.040 to 0.017),32.9%
+All first recalls,age 0-2 years,Logistic,"+ complaints, maker, inspections",73,0.689,+0.021 (-0.003 to 0.056),30.1%
+Clinically relevant,2013-2025,Boosted trees,Base,142,0.781,,35.2%
+Clinically relevant,2013-2025,Boosted trees,+ lineage,142,0.762,-0.019 (-0.039 to -0.001),40.8%
+Clinically relevant,2013-2025,Boosted trees,+ family recalls,142,0.768,-0.013 (-0.028 to 0.007),36.6%
+Clinically relevant,2013-2025,Boosted trees,+ maker's recall record,142,0.794,+0.013 (-0.006 to 0.026),47.9%
+Clinically relevant,2013-2025,Boosted trees,+ complaint reports (annual),142,0.790,+0.009 (-0.004 to 0.033),33.1%
+Clinically relevant,2013-2025,Boosted trees,+ complaint reports,142,0.798,+0.017 (0.000 to 0.046),36.6%
+Clinically relevant,2013-2025,Boosted trees,"+ complaints, maker, inspections",142,0.805,+0.025 (0.001 to 0.049),45.1%
+Clinically relevant,2013-2025,Logistic,Base,142,0.773,,40.8%
+Clinically relevant,2013-2025,Logistic,+ lineage,142,0.763,-0.010 (-0.035 to 0.004),35.9%
+Clinically relevant,2013-2025,Logistic,+ family recalls,142,0.762,-0.011 (-0.022 to -0.006),38.7%
+Clinically relevant,2013-2025,Logistic,+ maker's recall record,142,0.784,+0.011 (0.004 to 0.016),44.4%
+Clinically relevant,2013-2025,Logistic,+ complaint reports (annual),142,0.766,-0.007 (-0.025 to 0.004),40.1%
+Clinically relevant,2013-2025,Logistic,+ complaint reports,142,0.768,-0.005 (-0.027 to 0.011),42.3%
+Clinically relevant,2013-2025,Logistic,"+ complaints, maker, inspections",142,0.775,+0.002 (-0.020 to 0.019),45.1%
+Clinically relevant,2020-2025,Boosted trees,Base,50,0.770,,40.0%
+Clinically relevant,2020-2025,Boosted trees,+ lineage,50,0.731,-0.039 (-0.065 to 0.006),42.0%
+Clinically relevant,2020-2025,Boosted trees,+ family recalls,50,0.759,-0.011 (-0.038 to 0.012),42.0%
+Clinically relevant,2020-2025,Boosted trees,+ maker's recall record,50,0.775,+0.005 (-0.022 to 0.020),50.0%
+Clinically relevant,2020-2025,Boosted trees,+ complaint reports (annual),50,0.807,+0.037 (0.010 to 0.114),46.0%
+Clinically relevant,2020-2025,Boosted trees,+ complaint reports,50,0.814,+0.044 (0.012 to 0.107),52.0%
+Clinically relevant,2020-2025,Boosted trees,"+ complaints, maker, inspections",50,0.809,+0.039 (0.008 to 0.094),52.0%
+Clinically relevant,2020-2025,Logistic,Base,50,0.767,,38.0%
+Clinically relevant,2020-2025,Logistic,+ lineage,50,0.765,-0.002 (-0.027 to 0.015),40.0%
+Clinically relevant,2020-2025,Logistic,+ family recalls,50,0.763,-0.005 (-0.008 to -0.002),40.0%
+Clinically relevant,2020-2025,Logistic,+ maker's recall record,50,0.779,+0.011 (0.005 to 0.019),46.0%
+Clinically relevant,2020-2025,Logistic,+ complaint reports (annual),50,0.776,+0.009 (-0.006 to 0.024),44.0%
+Clinically relevant,2020-2025,Logistic,+ complaint reports,50,0.785,+0.018 (-0.016 to 0.051),50.0%
+Clinically relevant,2020-2025,Logistic,"+ complaints, maker, inspections",50,0.792,+0.025 (-0.010 to 0.072),52.0%
+Clinically relevant,age 0-2 years,Boosted trees,Base,61,0.682,,29.5%
+Clinically relevant,age 0-2 years,Boosted trees,+ lineage,61,0.645,-0.037 (-0.099 to 0.017),23.0%
+Clinically relevant,age 0-2 years,Boosted trees,+ family recalls,61,0.647,-0.035 (-0.115 to 0.043),21.3%
+Clinically relevant,age 0-2 years,Boosted trees,+ maker's recall record,61,0.745,+0.063 (-0.003 to 0.158),23.0%
+Clinically relevant,age 0-2 years,Boosted trees,+ complaint reports (annual),61,0.672,-0.009 (-0.061 to 0.019),24.6%
+Clinically relevant,age 0-2 years,Boosted trees,+ complaint reports,61,0.672,-0.010 (-0.091 to 0.065),31.1%
+Clinically relevant,age 0-2 years,Boosted trees,"+ complaints, maker, inspections",61,0.743,+0.061 (-0.022 to 0.162),27.9%
+Clinically relevant,age 0-2 years,Logistic,Base,61,0.660,,24.6%
+Clinically relevant,age 0-2 years,Logistic,+ lineage,61,0.630,-0.030 (-0.109 to 0.021),21.3%
+Clinically relevant,age 0-2 years,Logistic,+ family recalls,61,0.628,-0.032 (-0.085 to -0.010),26.2%
+Clinically relevant,age 0-2 years,Logistic,+ maker's recall record,61,0.685,+0.025 (0.008 to 0.044),32.8%
+Clinically relevant,age 0-2 years,Logistic,+ complaint reports (annual),61,0.650,-0.010 (-0.032 to 0.002),29.5%
+Clinically relevant,age 0-2 years,Logistic,+ complaint reports,61,0.644,-0.017 (-0.069 to 0.023),27.9%
+Clinically relevant,age 0-2 years,Logistic,"+ complaints, maker, inspections",61,0.684,+0.024 (-0.015 to 0.078),26.2%

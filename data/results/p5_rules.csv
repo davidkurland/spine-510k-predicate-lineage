@@ -1,0 +1,7 @@
+rule,outcome,clearances,flagged,flag_pct,risk_flagged_pct,risk_flagged_95,risk_unflagged_pct,risk_unflagged_95,risk_ratio,recalls_total,recalls_flagged,sensitivity_pct,flagged_per_extra_recall
+FDA draft rule: predicate with a design recall,any recall,3117,206,6.6,15.0,10.8-20.6,6.4,5.6-7.4,2.34,218,31,14.2,11.6
+FDA draft rule: predicate with a design recall,recall not shared with a predicate,3117,206,6.6,12.1,8.4-17.3,5.4,4.7-6.3,2.24,183,25,13.7,14.9
+Any predicate recall before clearance,any recall,3117,695,22.3,8.8,6.9-11.1,6.5,5.6-7.5,1.35,218,61,28.0,43.6
+Any predicate recall before clearance,recall not shared with a predicate,3117,695,22.3,7.3,5.6-9.5,5.5,4.6-6.4,1.35,183,51,27.9,53.0
+Predicate with a Class I recall,any recall,3117,8,0.3,12.5,2.2-47.1,7.0,6.1-7.9,1.79,218,1,0.5,18.1
+Predicate with a Class I recall,recall not shared with a predicate,3117,8,0.3,12.5,2.2-47.1,5.9,5.1-6.7,2.14,183,1,0.5,15.0

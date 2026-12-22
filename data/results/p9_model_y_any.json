@@ -1,0 +1,66 @@
+{
+ "outcome": "y_any",
+ "best": {
+  "set": "base+mde",
+  "model": "gbm",
+  "n_features": 43,
+  "auc": 0.785,
+  "ap": 0.016,
+  "top10": 0.459,
+  "top20": 0.581,
+  "obs": 74,
+  "exp": 109.844,
+  "n": 20757,
+  "C": NaN,
+  "val_auc": 0.768,
+  "lr": 0.03,
+  "leaves": 7.0,
+  "min_leaf": 80.0,
+  "iters": 91.0,
+  "auc_lo": 0.743,
+  "auc_hi": 0.845,
+  "dauc_lo": -0.01,
+  "dauc_hi": 0.027,
+  "p_gain": 0.939,
+  "dauc": 0.015000000000000013
+ },
+ "block_importance_auc_drop": {
+  "base": [
+   0.2561,
+   0.0322
+  ],
+  "mde": [
+   0.0265,
+   0.005
+  ]
+ },
+ "top_features": {
+  "base_ageb_5": 0.1771,
+  "base_ageb_4": 0.0245,
+  "base_co_Medtronic": 0.0146,
+  "mde_family_prev_yr": 0.0115,
+  "base_cls_Robotics and navigation": 0.0111,
+  "base_co_Globus Medical": 0.0073,
+  "mde_trend": 0.0059,
+  "base_co_Other": 0.0045,
+  "base_co_Life Spine": 0.0031,
+  "base_cls_Vertebral body replacement": 0.0025,
+  "base_co_Highridge (ex-Zimmer Spine)": 0.002,
+  "mde_impl_prev2_yr": 0.0018,
+  "base_ageb_1": 0.0016,
+  "mde_malf_prev_yr": 0.0014,
+  "base_co_Orthofix": 0.0014,
+  "base_cls_Posterior fixation": 0.0007,
+  "base_co_Alphatec": 0.0002,
+  "mde_parent_prev_yr": 0.0002,
+  "base_ageb_2": 0.0001,
+  "base_co_Zimmer Biomet (ROSA)": 0.0,
+  "base_co_Xtant / RTI / Surgalign": 0.0,
+  "base_cal": 0.0,
+  "base_co_eCential Robotics": 0.0,
+  "mde_impl_prev_yr": 0.0,
+  "mde_inj_prev_yr": 0.0
+ },
+ "train_events": 215,
+ "test_events": 74
+}

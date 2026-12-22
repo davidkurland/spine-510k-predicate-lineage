@@ -1,0 +1,84 @@
+res_event_number,product_res_number,event_date_initiated,root_cause,product_code,reason_for_recall,product_description
+54143,Z-0602-2011,2005-12-01,Device Design,KWQ,"The devices may fracture, resulting in surgical delay or the need for intervention to remove fragments from the surgical site.","Spinal Concepts polyaxial screw driver, AO, Manufactured by Spinal Concepts, Austin, TX, REF 775-01."
+44911,Z-0186-2008,2007-07-30,Device Design,MNI,"Screw Shank Failure;  separation of the screw shank portion from the pedicle head portion of the Size 8 Pedicle Screw, when torquing down the single piece locking nut during implantation.","Size 8 Pedicle Screws of the Allez Spine Laguna Pedicle Screw System, Screw Size (diameter x length) 8 x 35, Catalog Number LG-PR0835, Allez Spine, LLC., Irvine, CA"
+46735,Z-1408-2008,2007-11-12,Device Design,NQP,Breaks:  Shear failure of the cable component of the system.,"Medtronic Sofamor Danek USA, CD Horizon Spinal System Agile Dynamic Stabilization Device, REF 7901000, 10mm, 5.5mm dia x 100mm, size: 10mm x 100mm, for spinal fixation."
+50523,Z-0931-2009,2008-11-20,Device Design,MAX,screwdriver tip may break off and lodge in the screw head,"Low Profile U-Joint Driver for the SynFix Mini-Open System, Catalog number 03.802.231.
+
+The Synthes SynFix LR is indicated for use in patients with degenerative disc disease (DDD) at one or two contiguous levels from L2 to S1.  These DDD patients may also have up to Grade I spondylolisthesis at the "
+53509,Z-0108-2010,2009-09-14,Device Design,MQP,loss of device height,"Synthes USA, TI Synex (TM) II Central Body 14mm - 19mm, Catalog number 04.808.001.
+
+Intended for use in the thoracolumbar spine (T1-L5) to replace a collapsed, damaged, or unstable vertebral body due to tumor or trauma.  To be used with Synthes supplemental internal fixation system."
+45513,Z-0478-2008,2006-05-08,Device Design,KWQ,Incomplete Design Validation: the laser marking on the head of the screw lacked complete process qualification,"Hallmark Anterior Cervical Plate System: Primary Bone Screw, Semi Constrained, REF # 62-3140,14mm; Blackstone Medical, 90 Brookdale Drive, Springfield, MA 01104  (The Hallmark Anterior Cervical Plate Systems consists of an assortment of implantable titanium alloy plates and bone screws that are prov"
+52805,Z-0554-2010,2009-08-20,Device Design,NKB,The tip of the instrument may fracture during use.,"Zimmer / Abbott Spine Sequoia dorsal height & revision tool, non-sterile; REF 3367-1.  Surgical instrument for pedicle screw system."
+57696,Z-1558-2011,2010-12-22,Component design/selection,HAW,Position Sensor Unit may generate tracking errors or may stop tracking immediately.,"Polaris Spectra Position Sensor Unit, a component of the StealthStation S7 System, Medtronic Navigation, Louisville, CO 80027.
+
+The Polaris Spectra Position Sensor Unit (PSU) is the component of the StealthStation S7 System which detects optical markers on instruments and reference frames, determine"
+50084,Z-1021-2009,2008-10-10,Component design/selection,KIJ,"The handpieces may continue to run even when the trigger is not depressed, which could result in the unintended cutting of bone or soft tissue damage.","Stryker Cordless Driver 3 Handpiece.  Stryker Instruments, Kalamazoo, MI; REF 4300.  
+
+
+The device is intended for use in surgical procedures involving drilling, reaming, driving wire or pins, and cutting bone and hard tissue."
+62137,Z-1933-2012,2012-06-05,Device Design,NKB,"Complaints have been reported where, during surgery, the surgeon was unable to loosen or
+remove the inserted rod from the rod holder instrument. The complaint investigation showed
+the hex mating feature of the set screw was broken and material missing. There were no
+reports of fragments of the set screw being left in the patient or that there was any patient or
+user injury, but these events we","PathFinder NXT Pivoting Percutaneous Rod Holder
+
+This device is an instrument used during orthopedic surgery. The intended use of the pivoting percutaneous rod holder is to attach to the rod to facilitate rod insertion, positioning, and orientation through the extender sleeves, under the fascia. The"
+64985,Z-1871-2013,2012-11-09,Device Design,FZX,"Prior to use in surgery, the Drill Guides were presenting noticeable degrees of denting and/or bending.  As a result, drills and taps could not be directed down guides during surgery due to mechanical interference.","Drill Guide - Chameleon FacetFuse Fixation System, Model: 11-00028 Rev. A
+
+FacetFuse Drill Guides were designed to provide a concentric pathway for the drills and taps to access the bone while protecting the soft tissue from the cutting geometry of the drills/taps. In addition the drill guide is use"
+62943,Z-0781-2013,2012-08-06,Component design/selection,KWQ,"Although the reported incidence is low, there is the potential for the drill stop to slip on the drill bit resulting in an adverse event.","Synthes(R) Spine Vectra, Vectra-T and Vectra-One Anterior Cervical Plating for Spinal Fusion -  2.5mm Drill Bit, graduated 12mm - 26mm adjustable depth, Part Number 03.613.011.
+
+Synthes Vectra System, Synthes Vectra-One System and Synthes Vectra-T System is intended for anterior plate and screw fixa"
+60525,Z-0459-2012,2011-11-09,Component design/selection,IYE,Reports of gantry rotation without receiving a movement command caused by an overload within the drive signal power line.,"ARTISTE and ONCOR linear accelerators with G31 mother board.
+
+ARTISTE and ONCOR are manufactured by Siemens Medical Solutions, Roentgenstrasse 19-21, Kemnath, Germany.
+
+ARTISTE, ONCOR and PRIMUS family of linear accelerators deliver X-ray photon and electron radiation for therapeutic treatment of ca"
+61117,Z-1037-2012,2012-02-06,Device Design,max,"The 8mm and 10mm Rotating Cutters may fracture during use, specifically during disc space preparation.  If an 8mm or 10mm Rotating Cutter does Fracture during use, it may result in a surgical delay estimated to be 30 minutes or greater due to preparing the disc space using other instruments or methods and/or retrieving the instrument fragment.","Orthofix rotating cutter used in spinal fusion procedures with the FORZA Spacer System.  Catalog Number 89-0452 (8mm Rotating Cutter), 89-0454 (10mm Rotating Cutter), and 89-0030 (FORZA Discectomy Case). Manual surgical instrument comprised of stainless steel and titanium."
+69981,Z-0874-2015,2014-11-11,Device Design,OVE,"A design deficiency was discovered whereby the Drill/Awl Sleeve and Spring-Loaded Drill/Awl Sleeve instruments (the
+Sleeves) allow the mating Drill and Awl instruments to penetrate 1.0 mm beyond their intended depths during screw hole preparation.","Solitaire-C Cervical Spacer System
+
+a) 14-531593 Drill/Awl Sleeve
+b) 14-531594 Spring-Loaded Drill/Awl Sleeve
+
+Intended to stabilize cervical spinal segment to promote fusion in order to restrict motion and decrease pain using bone graft with or without supplemental fixation."
+77662,Z-0099-2018,2013-02-05,Device Design,HAW,Observed instability of the device.,"ROSA Surgical Device 2.5.8 
+ROSA Surgical Device is a computer-controlled electromechanical arm. It is intended to be used in the operating room for the spatial positioning and orientation of an instrument holder or tool guide. Guidance is based on a pre-operative plan developed with three-dimension"
+78362,Z-0184-2018,2014-09-05,Software design,HAW,The software issue described was corrected in the modification to the MXTTOUT controller parameter settings.,"ROSA Surgical Device 2.5.8
+ROSA Surgical Device is a computer-controlled electromechanical arm. It is intended to be used in the operating room for the spatial positioning and orientation of an instrument holder or tool guide. Guidance is based on a pre-operative plan developed with three-dimensiona"
+73179,Z-0852-2016,2015-12-16,Device Design,MAX,There were two potential interference conditions identified with the way the tubing set attaches to the inserter.,"AccuLIF PL Tubing Set and AccuLIF TL Tubing Set
+
+AccuLIF is an interbody device system that uses hydraulic pressure to expand the implant in-situ. The purpose of the AccuLIF PL Tubing Set  (cat#900301) and AccuLIF TL Tubing Set (cat#905103) is to deliver pressurized saline from a syringe to the Accu"
+74275,Z-2085-2016,2016-05-13,Device Design,HBE,Medtronic Powered Surgical Solutions testing of the Sagittal Saw Rocker Arm Seal identified a potential for leakage of fluid into the motor during use.,"Saw Sagittal Catalog Number: ES 300; Saw Sagittal Refurbished Catalog Number: ES300-R; Saw Saggital, Finger Catalog Number: ES310; Saw Saggital, Finger Refurbished Catalog Number: ES310-R; Used to dissect bone in surgical applications."
+75068,Z-0045-2017,2016-08-29,Device Design,LXH,"The ROI-A Anterior Delivery Device T-Handle, part number SI-ROIA-0023 has experienced binding of the rotation of the t-handle.  There have been no reports of patient injury","ROI-A Anterior Delivery Device.  Orthopedic manual surgical instrument. Model number: SI-ROIA-0023
+
+Auxiliary instrument used in the ROI-A-ALIR cage system: Spinal intervertbral body fusion device."
+74715,Z-2316-2016,2016-07-18,Software design,OLO,"Medtronic Navigation, Inc. announces a voluntary field action for the Medtronic Navigation StealthStation Software applications affected by Neurologica BodyTom/CereTom floor-based scanners.","Synergy Spine. The software application is sent in CD format with an IFU, wrapped in plastic with a label for shipping purposes. 
+
+Product Usage:
+The StealthStation System is intended as an aid for precisely locating anatomical structures in either open or percutaneous procedures. The StealthStation"
+78944,Z-0639-2018,2017-05-01,Software design,OLO,Robot arm being sent to the wrong position,"ROSA Spine 1.0.2 Stereotaxic instrument Computer-assisted surgical device.
+
+Intended for the spatial positioning and orientation of instrument holders to be used by surgeons."
+80499,Z-2604-2018,2017-02-13,Device Design,MNI,This is a retrospective recall of an instrument used in spine fusion procedures with Modera Modular Pedicle Screw system implants. The firm received a customer complaint in which excessive forces were applied to the shank insertion instrument and the laser weld failed.,"Modera Modular Pedicle Screw System   Shank Insertion Instrument, 3-107-07"
+77894,Z-3139-2017,2017-06-29,Device Design,OLO,"Potential for Spinal Clamps to be damaged when opened beyond intended limits, either no opening once attached to a patient's spinous process or leaving a component behind in the patient's body following breakage.","Spine Referencing Instrumentation, Spinous Process Clamp, Tall
+When used with a Medtronic StealthStation Navigation System, the Spine Referencing fixation devices are intended to provide rigid attachment between patient and patient reference frame for the duration of the surgery. The devices are int"
+82304,Z-1082-2019,2019-02-27,Software design,HAW,"In certain occurrences, the affected navigation software application might unexpectedly display a navigated instrument in an axial, coronal/sagittal (ACS) view representation with fixed planes in the image reconstruction (the  not-updated ACS view ), instead of displaying the desirable view representation  Inline View , which is commonly used for navigating invasive instruments at the spine. This could lead the surgeon to be unable to determine the position of the navigated instrument. This might occur after a  crash restore  or after changing between different navigation workflows during the same patient treatment.","Spine & Trauma 3D Navigation 1.0 (subpart of the system  Navigation Software Spine & Trauma 3D, Version 3.0 ) 
+
+Intended Use The Spine & Trauma Navigation System is intended as an intraoperative image-guided localization system to enable minimally invasive surgery."
+93647,Z-0642-2024,2023-12-07,Device Design,OLO,"A calibration error associated with the Flat Panel Fluoroscopy Fixture when used with ExcelsiusGPS for fluoroscopy workflow may lead to inaccurate navigation, which may result in device misplacement.","ExcelsiusGPS Flat Panel Fluoroscopy Fixture Kit, Part number 6203.2100"
+93898,Z-1182-2024,2024-01-26,Device Design,OVD,Due to reports of intraoperative graft bolt implantation breakages.,"IdentiTi ALIF Standalone Interbody System:
+Part Number/Description
+132-10-85-250 / IdentiTi ALIF SA Graft Bolt, 08.5 x 25 mm
+132-10-85-300 / IdentiTi ALIF SA Graft Bolt, 08.5 x 30 mm
+132-10-85-350 / IdentiTi ALIF SA Graft Bolt, 08.5 x 35 mm
+132-10-90-250 / IdentiTi ALIF SA Graft Bolt, 09 x 25 mm
+132"
+94473,Z-1910-2024,2024-04-15,Device Design,OLO,"Application software intended to be deployed on Mako 3.0, part number 209999, and Mako 3.1, part number 219999, observed an increase in the Software Error #3 (SE3) error code when a Mako System shutdown or a Mako System restart is not performed prior to
+switching between applications (i.e. TKA to THA), resulting in delay in treatment","Total Knee Arthroplasty (TKA) 2, Total Knee Arthroplasty (TKA) 1, Partial
+Knee Arthroplasty (PKA) 3, Total Hip Arthroplasty (THA) 4.0, 4.1 on Mako 3.0,
+3.1.
+
+Software: TKA 2.0 + TKA 1.0.1 + THA 4.0.0.1 + PKA 3.0.2	
+Application Part Number: 700001590415"

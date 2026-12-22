@@ -1,0 +1,159 @@
+[
+  {
+    "k_number": "K223776",
+    "trade_name": "PEEK Spinal Fusion Cage",
+    "product_codes": ["MAX"],
+    "predicates": [
+      {"number": "K073291", "role": "primary"}
+    ],
+    "predicate_names": [],
+    "materials": ["PEEK (INVIBIO PEEK-OPTIMA LTI)", "tantalum markers"],
+    "clinical_data": "none",
+    "standards": ["ISO 13782:2019", "ASTM F2026-17", "ISO 10993-1:2018", "ISO 10993-3:2014", "ISO 10993-5:2009", "ISO 10993-6:2016", "ISO 10993-10:2010", "ISO 10993-11:2017", "ISO 10993-12:2012", "ISO 10993-13:2010", "ISO 10993-18:2020", "ASTM F2077-18", "ASTM F2267-04(2018)"],
+    "differences": "Sterilization method and bench performance testing (static/dynamic compression, compression-shear, subsidence) differ from predicate; intended use identical",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K223806",
+    "trade_name": "VERTICALE Triangular Fixation System",
+    "product_codes": ["NKB"],
+    "predicates": [
+      {"number": "K171421", "role": "primary"},
+      {"number": "K101433", "role": "reference"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (ASTM F136 / ISO 5832-3)", "UHMWPE (ASTM F648 / ISO 5834-1,-2)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F543", "ASTM F1717"],
+    "differences": "Not explicitly stated; equivalence supported by non-clinical testing and engineering rationale versus primary predicate and knee-system reference device",
+    "confidence": "high",
+    "note": "Reference Device 'Attune Knee System' (DePuy Synthes, K101433) is labeled explicitly as reference, not predicate, in the summary."
+  },
+  {
+    "k_number": "K232619",
+    "trade_name": "MATRIX HA PEEK Cervical IBF System (Matrix HA PEEK Cervical Implant System)",
+    "product_codes": ["ODP"],
+    "predicates": [
+      {"number": "K192316", "role": "primary"}
+    ],
+    "predicate_names": [],
+    "materials": ["HA-filled PEEK (PEEK-OPTIMA HA Enhanced)", "tantalum (ASTM F560)", "titanium (ASTM F136)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F2077-18"],
+    "differences": "Fundamental technological characteristics stated as identical to the previously cleared device; only size/testing extension",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K253249",
+    "trade_name": "TriALTIS Spine System",
+    "product_codes": ["NKB", "KWP", "KWQ", "PML"],
+    "predicates": [
+      {"number": "K231479", "role": "primary"},
+      {"number": "K200245", "role": "additional"},
+      {"number": "K233684", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (ASTM F136)", "Nitinol (ASTM F2063)"],
+    "clinical_data": "none",
+    "standards": [],
+    "differences": "Indications for Use identical to previously cleared TriALTIS Spine System; no specific technological differences stated in this excerpt",
+    "confidence": "high",
+    "note": "Table header explicitly states 'Primary Predicate is listed first'; K200245 covers EXPEDIUM Spine System / EXPEDIUM VERSE Spine System (both under same predicate number)."
+  },
+  {
+    "k_number": "K260216",
+    "trade_name": "CD Horizon ModuLeX Fenestrated Screw Set; CD Horizon ModuLeX Spinal System",
+    "product_codes": ["NKB", "KWP", "KWQ", "PML"],
+    "predicates": [
+      {"number": "K232141", "role": "primary"},
+      {"number": "K223494", "role": "additional"},
+      {"number": "K221244", "role": "additional"},
+      {"number": "K233951", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium", "titanium alloy", "cobalt-chromium-molybdenum alloy", "stainless steel", "PEEK Optima-LT1", "hydroxyapatite coating (optional on some components)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F1798", "ASTM F1717"],
+    "differences": "Expanded size offering and addition of nanoLOCK Surface Technology to the fenestrated screws relative to primary predicate",
+    "confidence": "high",
+    "note": "Submission also references a Predetermined Change Control Plan (PCCP) for future line-extension sizing changes; Vertex Reconstruction System and LigaPASS Spinal System mentioned only as compatible/cross-referenced systems, not as predicates, and have no K numbers in this file's text."
+  },
+  {
+    "k_number": "K930657",
+    "trade_name": "D-C-S System",
+    "product_codes": ["KWP"],
+    "predicates": [],
+    "predicate_names": [
+      {"name": "Halifax Spinal Clamp System", "applicant": ""}
+    ],
+    "materials": ["titanium (ASTM F136)"],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "Same types of components and operating principles as Halifax predicate; no differences stated",
+    "confidence": "high",
+    "note": "Predicate named by trade name only ('Halifax Spinal Clamp System'); no K number given anywhere in this file's text. OCR heavily garbled in the summary section but the predicate sentence itself is intact."
+  },
+  {
+    "k_number": "K964304",
+    "trade_name": "Osteonics Spinal System - Top Loading Transverse Connector Assembly",
+    "product_codes": [],
+    "predicates": [],
+    "predicate_names": [
+      {"name": "Osteonics Spinal System", "applicant": "Osteonics Corporation"},
+      {"name": "TSRH Spinal System", "applicant": "Sofamor Danek"},
+      {"name": "GDLH Posterior Spinal System", "applicant": "Sofamor Danek"},
+      {"name": "ISOLA Spinal System", "applicant": "Acromed"}
+    ],
+    "materials": ["titanium alloy (ASTM F-136 Ti6Al4V)", "stainless steel (ASTM F-138, Type 316 LVM)"],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "Shares same materials, intended uses, and basic design concepts as predicate components; no differences stated",
+    "confidence": "high",
+    "note": "Explicit 'Predicate Device Identification' section names four commercially available spinal systems as predicates but gives no K numbers for any of them; fax header text is garbled but the predicate section itself is legible. Osteonics Spinal System is the subject device's own parent/compatible system (transverse connector add-on) rather than a distinct predicate; treated here as a named predicate per the summary's own list rather than reclassified as history."
+  },
+  {
+    "k_number": "K973425",
+    "trade_name": "Corin Spinal System",
+    "product_codes": ["MNH", "KWP", "KWQ"],
+    "predicates": [],
+    "predicate_names": [],
+    "materials": ["titanium alloy", "stainless steel"],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "not stated in this excerpt",
+    "confidence": "low",
+    "note": "No predicate device name or number appears anywhere in this file's text; only the FDA decision letter boilerplate and Indications for Use are present, and OCR quality is poor (fax scan with many dropped/garbled characters). The summary's predicate section, if any, is not included in this excerpt."
+  },
+  {
+    "k_number": "K984342",
+    "trade_name": "ALINE Anterior Cervical Plating System",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K943523", "role": "history"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (labeled 'Ti-13-13', likely Ti-13Nb-13Zr)"],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "not stated in this excerpt",
+    "confidence": "high",
+    "note": "Listed predicate K943523 has the identical trade name (ALINE Anterior Cervical Plating System) to the subject device, and this submission is labeled 'Special 510(k): K984342/A2', indicating K943523 is an earlier clearance of the same device rather than a distinct competitor predicate; classified as history."
+  },
+  {
+    "k_number": "K990845",
+    "trade_name": "Varigrip System / Varifix System (device components CGT-SL and CGT-SL-15)",
+    "product_codes": ["KWP", "MNH"],
+    "predicates": [
+      {"number": "K954770", "role": "history"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium", "stainless steel alloys"],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "Modification adds device components numbered CGT-SL and CGT-SL-15; specific technological differences not detailed in this excerpt",
+    "confidence": "high",
+    "note": "FDA letter title states 'Modification to K954770 - Varigrip device components numbered CGT-SL and CGT-SL-15', so K954770 is treated as history (earlier clearance of the same device family) rather than a competitor predicate. OCR renders the device name inconsistently as 'Varifix' (letter/IFU heading) and 'Verifix' (IFU device name field) and 'Varigrip' (title); likely all the same product line."
+  }
+]

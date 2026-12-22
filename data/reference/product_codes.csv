@@ -1,0 +1,25 @@
+product_code,label,group
+NKB,Thoracolumbosacral pedicle screw system,Posterior fixation
+MNI,Pedicle fixation orthosis (legacy code),Posterior fixation
+MNH,Spondylolisthesis fixation orthosis,Posterior fixation
+OSH,"Pedicle screw system, adolescent scoliosis",Posterior fixation
+MCV,Pedicle screw fixation system (class III legacy),Posterior fixation
+KWP,"Posterior interlaminal fixation (rods, hooks, plates)",Posterior fixation
+NQP,Posterior metal/polymer fusion system,Posterior fixation
+JDN,Spinal fixation implant (unspecified),Posterior fixation
+NQW,Laminoplasty plate,Posterior fixation
+MRW,Facet screw system,Posterior fixation
+KWQ,Anterior intervertebral body fixation (plates),Anterior plates
+MAX,Lumbar interbody fusion cage,Lumbar and thoracic interbody
+ODP,Cervical interbody fusion cage,Cervical interbody
+PHM,Thoracic interbody fusion cage,Lumbar and thoracic interbody
+OVD,Lumbar cage with integrated fixation,Lumbar and thoracic interbody
+OVE,Cervical cage with integrated fixation,Cervical interbody
+OQB,Interbody graft containment device,Lumbar and thoracic interbody
+MQP,Vertebral body replacement,Vertebral body replacement
+PLR,Cervical vertebral body replacement,Vertebral body replacement
+MJO,Intervertebral disc prosthesis,Disc arthroplasty
+QHP,Vertebral body tethering system,Tethers
+PWG,Spinal fixation system (new code),Posterior fixation
+OLO,"Orthopedic stereotaxic instrument (robots, navigation)",Robotics and navigation
+HAW,Neurological stereotaxic instrument (navigation; spine subset only),Robotics and navigation

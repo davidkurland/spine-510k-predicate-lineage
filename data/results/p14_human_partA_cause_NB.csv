@@ -1,0 +1,7 @@
+cause,first_design,first_labeling,first_manufacturing,first_software,first_sterility_packaging,first_unclear,first_All,second_design,second_labeling,second_manufacturing,second_software,second_sterility_packaging,second_supplier_component,second_unclear,second_All
+design,56,0,1,0,1,14,72,50,0,7,0,1,1,13,72
+labeling,0,1,0,0,0,0,1,0,1,0,0,0,0,0,1
+manufacturing,6,0,5,0,1,0,12,1,0,10,0,0,0,1,12
+software,1,0,0,16,0,0,17,1,0,0,15,0,1,0,17
+unclear,5,0,0,2,0,1,8,2,0,1,2,0,0,3,8
+All,68,1,6,18,2,15,110,54,1,18,17,1,2,17,110

@@ -1,0 +1,170 @@
+[
+  {
+    "k_number": "K190471",
+    "trade_name": "4CIS® Chiron Spinal Fixation System",
+    "product_codes": ["NKB"],
+    "predicates": [
+      {"number": "K111136", "role": "primary"},
+      {"number": "K030383", "role": "reference_predicate"},
+      {"number": "K012871", "role": "reference_predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V ELI, ASTM F136)", "CoCr alloy (ASTM F1537)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F1717"],
+    "differences": "no substantive technological differences stated; system described as same design/material as predicates with equivalent mechanical performance",
+    "confidence": "high",
+    "note": "Predicate list explicitly labels K111136 'Primary Predicate' (covering three trade names: EXPEDIUM SPINE SYSTEM, VIPER SYSTEM, VIPER 2 SYSTEM as one 510(k)) and K030383/K012871 'Reference Predicate.' No clinical-testing statement given; only non-clinical mechanical testing and a literature review are described, so clinical_data recorded as none rather than explicit 'not needed.'"
+  },
+  {
+    "k_number": "K190721",
+    "trade_name": "LongBow Ti (Longbow Ti Expandable Lateral Spacer System)",
+    "product_codes": ["MAX"],
+    "predicates": [
+      {"number": "K133717", "role": "primary"},
+      {"number": "K170919", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V ELI, ASTM F136)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F2077", "ASTM F2267"],
+    "differences": "not explicitly stated; described as substantially equivalent to predicates in design, materials, indications for use, and sizing",
+    "confidence": "high",
+    "note": "Summary explicitly labels 'Primary Predicate: Life Spine LongBow (K133717)' and 'Additional Predicate: Life Spine TiBow (K170919).' No clinical data mentioned; only mechanical/performance testing."
+  },
+  {
+    "k_number": "K191012",
+    "trade_name": "Navigated Pedicle Access Kit (IZI)",
+    "product_codes": ["OLO"],
+    "predicates": [
+      {"number": "K180352", "role": "primary"},
+      {"number": "K182928", "role": "reference"},
+      {"number": "K142344", "role": "reference"},
+      {"number": "K022074", "role": "history", "note": "Spherz retro-reflective Navigation Markers cited as a component fitted to the device handle, not listed among the predicate/reference devices table; treated as a compatible-component reference."}
+    ],
+    "predicate_names": [],
+    "materials": ["stainless steel (patient-contacting cannula/needle)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F2554-10"],
+    "differences": "not explicitly stated; device described as using equivalent technologies and similar physical safety standards to predicate/reference devices",
+    "confidence": "high",
+    "note": "Section 2 'Predicate Devices' explicitly lists 7D Surgical System K180352 as '(Primary Predicate)' and Medtronic HORIZON Spinal System K182928 and IZI Medical Disposable Passive Accessory K142344 under 'Reference Devices:'. Text later refers to the accessory as 'K1423244' (an extra digit, OCR/typo for K142344 already captured); not counted as a separate number. Only non-clinical accuracy/phantom testing described; no clinical data mentioned."
+  },
+  {
+    "k_number": "K191581",
+    "trade_name": "Endoskeleton® TL Interbody Fusion Device / Endoskeleton® TL Hyperlordotic Interbody Fusion Device",
+    "product_codes": ["OVD", "MAX"],
+    "predicates": [
+      {"number": "K163269", "role": "primary"},
+      {"number": "K140055", "role": "additional"},
+      {"number": "K170399", "role": "additional"},
+      {"number": "K080615", "role": "additional"},
+      {"number": "K073109", "role": "additional"},
+      {"number": "K192018", "role": "additional"},
+      {"number": "K183557", "role": "reference_predicate"},
+      {"number": "K173535", "role": "reference_predicate"},
+      {"number": "K142589", "role": "reference_predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V ELI, ASTM F136/ASTM F3001)", "nanoLOCK surface technology (nano-textured titanium surface)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F2077-18", "ASTM F2267-04(R18)", "ASTM F543-17", "ASTM F1877-16"],
+    "differences": "subject submission adds Hyperlordotic (>=16 degree) configuration and an integrated Lateral Plate and Bone Screw requiring posterior supplemental fixation",
+    "confidence": "high",
+    "note": "Predicate section explicitly separates 'Primary Predicate' (K163269), 'Secondary Predicates' (K140055, K170399, K080615, K073109, K192018), and 'Reference Predicates' (K183557, K173535, K142589) as labeled in the summary. Bacterial endotoxin (LAL) testing performed; no clinical testing described."
+  },
+  {
+    "k_number": "K192678",
+    "trade_name": "Genesys Spine Binary® Lumbar Plate System",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K173885", "role": "primary", "note": "Labeled 'Primary Predicate' in the summary, but is the applicant's own prior clearance of the identically-named Binary Lumbar Plate System; this Special 510(k) only adds plate sizes/instrumentation."}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V ELI, ASTM F136)"],
+    "clinical_data": "none",
+    "standards": [],
+    "differences": "Special 510(k) adds additional Lumbar Sacral Plates to the system and revises system instrumentation; no new worst-case created so no new mechanical testing performed",
+    "confidence": "high",
+    "note": "No performance-testing standards cited beyond material spec (ASTM F136); engineering analysis only, explicitly stating additional testing was not required."
+  },
+  {
+    "k_number": "K200592",
+    "trade_name": "GS Medical AnyPlus® PEEK Cage System",
+    "product_codes": ["ODP"],
+    "predicates": [
+      {"number": "K153517", "role": "primary"}
+    ],
+    "predicate_names": [],
+    "materials": ["PEEK (PEEK Optima LT1)", "Tantalum (radio-opaque markers)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F2077", "ASTM F2267", "ASTM F2026:17 (PEEK)", "ASTM F560-17 (tantalum)", "ASTM F899-19 (stainless steel)"],
+    "differences": "not explicitly stated; described as same intended use, technological characteristics, mode of action and materials as the predicate device",
+    "confidence": "high",
+    "note": "Summary explicitly labels 'Primary Predicate Device: K153517 GS Medical AnyPlus® Cervical PEEK Cage.' 'Performance standards' line lists 'ASTM 2077-11' (rendered without leading F; recorded as ASTM F2077). Clinical Testing section explicitly states: 'No clinical testing was performed.'"
+  },
+  {
+    "k_number": "K202552",
+    "trade_name": "Midas Rex™ Attachments and Dissecting Tools (for Mazor)",
+    "product_codes": ["OLO"],
+    "predicates": [
+      {"number": "K183515", "role": "primary"},
+      {"number": "K183644", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": [],
+    "clinical_data": "none",
+    "standards": ["ASTM F2554-18", "ASTM F3107-14", "ISO 11137-1:2006(R)2015", "ISO 11137-2:2013", "ISO 11607-1:2019", "ISO 11607-2:2019", "ISO 10993-1:2018", "IEC 60601-1:2005+A1:2012", "IEC 60601-1-2:2014", "IEC 80601-2-77:2019"],
+    "differences": "subject devices have an integrated optical tracker for real-time navigation (identical function to additional predicate Stealth Midas MR8) and are used with the Mazor X Stealth Edition system for spine-specific procedures, versus broader neurosurgical/ENT/orthopedic indications of the primary predicate drill system",
+    "confidence": "high",
+    "note": "Table VII 'Predicate Devices' explicitly labels K183515 'Primary Predicate' and K183644 'Additional Predicate.' Materials are non-implant surgical tool materials (stainless steel, aluminum, ceramic, titanium nitride coating, etc.), not spinal implant materials, so 'materials' left empty per the implant-material categories requested (PEEK/titanium alloy/CoCr/3D-printed-porous-Ti/HA). Biocompatibility per ISO 10993-1:2018; no clinical testing described."
+  },
+  {
+    "k_number": "K202769",
+    "trade_name": "VELYS™ Robotic-Assisted Solution",
+    "product_codes": ["OLO"],
+    "predicates": [
+      {"number": "K090953", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": [],
+    "clinical_data": "none",
+    "standards": ["ISO 11137-1:2006(R)2015", "ISO 11137-2:2013", "ISO 11607-1:2019", "ISO 11607-2:2019", "ISO 10993-1:2018", "ISO 10993-1:2009", "IEC 60601-1:2005+A1:2012", "IEC 60601-1-2:2014", "IEC 80601-2-77:2019", "ASTM F2554-18", "ASTM F3107-14"],
+    "differences": "subject device holds the saw handpiece directly in the planned resection plane via a robotic arm (a 'virtualized' cutting guide), whereas the predicate positions a physical cutting guide mounted on the femur through which the surgeon inserts the sawblade",
+    "confidence": "high",
+    "note": "Device is a knee-arthroplasty robotic system (not spinal), included in this slice under 'Robotics and navigation.' The 510(k) summary lists K090953 (Total Knee Surgetics Navigation System with iBlock) only as the single 'Legally marketed device(s) to which equivalence is claimed'; no explicit rank word ('primary'/'additional') is used, so role recorded as generic 'predicate.' Explicit statement: 'No clinical tests were conducted to demonstrate substantial equivalence.' No implant material (PEEK/Ti/CoCr) described since this is a navigation/robotic tool, not an implant."
+  },
+  {
+    "k_number": "K203023",
+    "trade_name": "Pisces Spinal System",
+    "product_codes": ["NKB"],
+    "predicates": [
+      {"number": "K131785", "role": "primary"},
+      {"number": "K142146", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium (implantable-grade)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F1717", "ASTM F1798", "ISO 10993-1:2009", "ISO 11137-1:2006/Am1:2013", "ISO 11137-2:2013", "ISO 11607-1:2006", "ISO 11607-2:2006", "ANSI/AAMI ST72:2011"],
+    "differences": "not explicitly stated; described as technologically similar to both predicates in indications for use, material, technological characteristics, mechanical performance, and principle of operation",
+    "confidence": "high",
+    "note": "Device-identification block explicitly lists 'Primary Predicate: Pagoda Pedicle Screw System (K131785)' and 'Secondary Predicate: Ibis Pedicle Screw System (K142146).' Clinical Testing section states: 'None provided for basis of substantial equivalence.'"
+  },
+  {
+    "k_number": "K211205",
+    "trade_name": "Prase-C Anterior Cervical Plate System",
+    "product_codes": ["KWP", "KWQ"],
+    "predicates": [
+      {"number": "K202878", "role": "primary", "note": "Same trade name as the subject device (Prase-C Anterior Cervical Plate System); appears to be the applicant's own earlier clearance of this device, though the summary labels it 'Primary Predicate Device' rather than history."},
+      {"number": "K191584", "role": "additional"},
+      {"number": "K182418", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V ELI, ASTM F136)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F1717"],
+    "differences": "not explicitly stated; predicates described as similar in design, material, scientific technologies and indications for use",
+    "confidence": "high",
+    "note": "FDA decision letter cites Regulation Number 888.3050 (Spinal Interlaminal Fixation Orthosis) with Product Code KWP, while the Indications-for-Use form and 510(k) Summary both cite Regulation 888.3060 (Spinal Intervertebral Body Fixation Orthosis) / Classification Name 'Spinal Intervertebral body fixation orthosis' with Product Code KWQ; both codes recorded due to this internal document discrepancy. Predicate section explicitly labels '1) Primary Predicate Device: K202878' and '2) Additional Predicated(s): K191584, K182418.'"
+  }
+]

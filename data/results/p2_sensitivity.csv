@@ -1,0 +1,5 @@
+measure,main,strict
+clearances with >=1 predicate,4281.0,3825.0
+median predicates,3.0,3.0
+median generations (longest path),12.0,9.0
+% citing a recalled predicate (2005 on),21.5,21.7

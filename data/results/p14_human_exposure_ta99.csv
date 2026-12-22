@@ -1,0 +1,14 @@
+definition,events,confirmed_events,confirmed_pct,design_exposed,confirmed_exposed,first_recalls_in_confirmed_exposed,too_few_events,label,hr_design,hr_design_lo,hr_design_hi,hr_other,hr_other_lo,hr_other_hi,hr_after,hr_after_lo,hr_after_hi,max_rhat,min_ess_bulk,divergences,diagnostics_pass,holds,same_events_as
+gk_first,110,71,64.5,237,168,28,False,prespecified,2.43,1.66,3.48,1.51,1.13,1.99,2.67,2.05,3.44,1.002,1602,0,True,True,
+nb_first,110,85,77.3,237,193,33,False,prespecified,2.64,1.82,3.73,1.42,1.05,1.91,2.68,2.09,3.42,1.002,1607,0,True,True,
+humans_both_first,110,57,51.8,237,144,26,False,prespecified,2.64,1.76,3.81,1.51,1.13,2.02,2.67,2.07,3.44,1.002,1520,0,True,True,
+humans_either_first,110,99,90.0,237,215,35,False,prespecified,2.52,1.76,3.52,1.41,1.03,1.89,2.67,2.08,3.43,1.003,1503,0,True,True,
+consensus,110,87,79.1,237,206,34,False,prespecified,2.56,1.79,3.61,1.42,1.03,1.92,2.68,2.08,3.43,1.004,1524,0,True,True,
+all_four,110,47,42.7,237,96,18,False,prespecified,3.12,1.94,4.87,1.56,1.18,2.05,2.66,2.07,3.4,1.002,1608,0,True,True,
+gk_first_any,110,71,64.5,237,168,28,False,prespecified,2.43,1.66,3.48,1.51,1.13,1.99,2.67,2.05,3.44,1.002,1602,0,True,True,gk_first
+nb_first_any,110,89,80.9,237,205,33,False,prespecified,2.52,1.77,3.52,1.43,1.06,1.93,2.66,2.07,3.41,1.003,1651,0,True,True,
+humans_both_first_any,110,60,54.5,237,146,26,False,prespecified,2.59,1.75,3.77,1.51,1.13,2.01,2.67,2.08,3.43,1.003,1612,0,True,True,
+humans_either_first_any,110,100,90.9,237,225,35,False,prespecified,2.43,1.73,3.38,1.42,1.05,1.93,2.67,2.07,3.42,1.003,1581,0,True,True,
+consensus_any,110,91,82.7,237,217,34,False,prespecified,2.45,1.73,3.45,1.43,1.05,1.93,2.66,2.07,3.44,1.002,1632,0,True,True,
+all_four_any,110,57,51.8,237,111,22,False,prespecified,3.24,2.1,4.81,1.49,1.12,1.97,2.66,2.06,3.44,1.001,1620,0,True,True,
+dbk_first,110,85,77.3,237,198,32,False,post hoc,2.69,1.86,3.84,1.42,1.04,1.91,2.66,2.04,3.45,1.002,1623,0,True,True,

@@ -1,0 +1,180 @@
+[
+  {
+    "k_number": "K091445",
+    "trade_name": "CD HORIZON Spinal System",
+    "product_codes": ["OSH", "KWP", "KWQ", "MNH", "MNI", "NKB"],
+    "predicates": [
+      {"number": "K071668", "role": "predicate"},
+      {"number": "K082572", "role": "predicate"},
+      {"number": "K994121", "role": "predicate"},
+      {"number": "K091974", "role": "history"}
+    ],
+    "predicate_names": [
+      {"name": "Orthobiom Spinal System", "applicant": "Paradigm Spine"},
+      {"name": "Synthes Small Stature USS Spinal System", "applicant": "Synthes"}
+    ],
+    "materials": ["PEEK OPTIMA-LTI", "titanium", "titanium alloy", "stainless steel", "cobalt chromium-molybdenum alloy", "hydroxyapatite coating", "Nitinol (Shape Memory Alloy)"],
+    "clinical_data": "some",
+    "standards": [],
+    "differences": "Expands indication to posterior pedicle screw constructs for pediatric adolescent idiopathic scoliosis; no new implants added.",
+    "confidence": "high",
+    "note": "K071668/K082572/K994121 named explicitly as predicates (Orthobiom and Synthes Small Stature USS systems). K091974 described as an earlier clearance of the CD HORIZON system itself for the pediatric indication ('previously cleared by the FDA'), treated as history/own-prior lineage rather than a distinct predicate device. No digit repairs needed; all numbers printed clearly."
+  },
+  {
+    "k_number": "K102130",
+    "trade_name": "TenZing System",
+    "product_codes": ["HAW", "LLZ"],
+    "predicates": [
+      {"number": "K073467", "role": "predicate"},
+      {"number": "K081672", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": [],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "Combines the SpineAssist stereotaxic system and the C-InSight 2D-to-3D fluoroscopic reconstruction system on one workstation; no new implant materials.",
+    "confidence": "high",
+    "note": "Explicit 'Predicate Devices' section names both Mazor Surgical Technologies SpineAssist (K073467) and C-InSight (K081672); no rank distinction given. Decision letter's product code field reads 'RAW' (likely OCR misread of HAW, which is the code stated in the body text under 21 CFR 882.4560); used HAW."
+  },
+  {
+    "k_number": "K103049",
+    "trade_name": "TSRH Spinal System",
+    "product_codes": ["KWQ", "KWP", "MNI", "MNH", "NKB"],
+    "predicates": [
+      {"number": "K010720", "role": "predicate"},
+      {"number": "K022778", "role": "predicate"},
+      {"number": "K093058", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (ASTM F136)", "cobalt-chromium-molybdenum alloy (ASTM F1537)", "stainless steel", "hydroxyapatite coating"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F2193-02(2007)", "ASTM F1798-97(2008)"],
+    "differences": "Adds single-annealed CoCr (3Dx Chromaloy Plus) pre-cut contoured rods, 30-120mm length, 5.5mm diameter, vs. prior double-annealed CoCr and titanium alloy rods of different length/diameter ranges.",
+    "confidence": "high",
+    "note": "Text prints predicate numbers inconsistently: 'K(010720' and later 'K4010720' both repaired to K010720 (parenthetical/typo OCR artifact); 'K(093058' and 'K4093058' repaired to K093058; K022778 printed clearly."
+  },
+  {
+    "k_number": "K103205",
+    "trade_name": "BridgePoint Spinous Process Clamp - Posterior Fixation System",
+    "product_codes": ["KWP"],
+    "predicates": [
+      {"number": "K073278", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": [],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "No specific technological differences stated beyond claimed identical intended use/function and material composition to other Alphatec Spine products; only generic 'recognized consensus standards' mechanical testing described (static and fatigue) without a specific ASTM number given.",
+    "confidence": "high",
+    "note": "Predicate name/number printed as 'NuVasive Spinous Process Plate System (k<073278)'; repaired stray '<' OCR artifact to read K073278."
+  },
+  {
+    "k_number": "K110632",
+    "trade_name": "Lucent and Lucent Magnum Intervertebral Body Fusion Device",
+    "product_codes": ["MAX"],
+    "predicates": [
+      {"number": "K071724", "role": "history"},
+      {"number": "K073348", "role": "history"},
+      {"number": "K112036", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium (Ti-6Al-4V)", "PEEK-Optima", "plasma-sprayed titanium coating"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F2077", "ASTM F2267", "ASTM F1877", "ASTM F2025-06", "ASTM F1044", "ASTM F1147"],
+    "differences": "Adds a titanium plasma-spray coated PEEK version of the existing Lucent device; no other design change.",
+    "confidence": "high",
+    "note": "K071724 and K073348 are earlier clearances of the same Lucent device family, tagged history/own-prior lineage. X-Spine Calix PC System printed as '(Kl 12036)' repaired (I/l for 1, missing digit) to K112036, tagged predicate as an external device. 'ASTM F1R977' repaired to ASTM F1877 (wear characterization standard); moderate confidence on this specific repair only, not flagged separately."
+  },
+  {
+    "k_number": "K111418",
+    "trade_name": "StaXx XD System",
+    "product_codes": ["MQP"],
+    "predicates": [],
+    "predicate_names": [
+      {"name": "StaXx XD System", "applicant": "Spine Wave, Inc."}
+    ],
+    "materials": ["PEEK-OPTIMA with 6% Barium Sulfate", "tantalum markers"],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "Expands the StaXx XD System offering to include additional sizes; no other design change. Performance data limited to Finite Element Analysis.",
+    "confidence": "low",
+    "note": "Predicate table lists the subject's own device name 'StaXx XD System, Spine Wave, Inc.' twice as its own predicate, with 510(k) number garbled/truncated as 'K128' both times (missing trailing digits, cannot be reconstructed with confidence). Treated as a self-referential prior clearance; number omitted from predicates list per rule against guessing digits, recorded only in predicate_names with this note."
+  },
+  {
+    "k_number": "K113149",
+    "trade_name": "Synthes USS Connectors (Synthes USS Line Extension)",
+    "product_codes": ["NKB", "MNH", "MNI", "KWQ", "KWP"],
+    "predicates": [
+      {"number": "K962608", "role": "predicate"},
+      {"number": "K963045", "role": "predicate"},
+      {"number": "K992739", "role": "predicate"},
+      {"number": "K031175", "role": "predicate"},
+      {"number": "K082572", "role": "predicate"},
+      {"number": "K092929", "role": "predicate"},
+      {"number": "K100634", "role": "predicate"},
+      {"number": "K100952", "role": "predicate"},
+      {"number": "K103287", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (TAN, Ti-6Al-7Nb, ASTM F1295-05)", "cobalt-chromium-molybdenum alloy", "titanium grade 3"],
+    "clinical_data": "none",
+    "standards": ["ASTM F1717-10"],
+    "differences": "New in-line extension connectors allowing connection of Synthes USS spinal rods of the same or different diameters; overall design/function of predicates unaffected.",
+    "confidence": "high",
+    "note": "Explicit 'Predicates:' list, all treated as equal-rank predicates (Synthes USS, Click'X, USS Iliosacral/Polyaxial, Matrix System, and 6.0 CoCr/CP Ti rods). Repairs: 'K031 175' -> K031175 (split digit); 'K(082572' -> K082572; 'K1 00634' -> K100634 (split digit); '100952' printed without K prefix -> K100952. Text says 'Clinical data were not needed for this device.'"
+  },
+  {
+    "k_number": "K113395",
+    "trade_name": "REVERE 4.5 Stabilization System",
+    "product_codes": ["MNH", "MNI", "KWQ", "KWP", "NKB", "OSH"],
+    "predicates": [
+      {"number": "K061202", "role": "predicate"},
+      {"number": "K091782", "role": "predicate"},
+      {"number": "K100788", "role": "predicate"},
+      {"number": "K091445", "role": "predicate"},
+      {"number": "K102807", "role": "predicate"},
+      {"number": "K994121", "role": "predicate"},
+      {"number": "K103287", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy", "commercially pure titanium", "cobalt chromium molybdenum alloy", "stainless steel (ASTM F136, F1295, F1472, F67, F1537, F138)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F1717"],
+    "differences": "Requests clearance of the REVERE 4.5 Stabilization System for skeletally mature and pediatric (adolescent idiopathic scoliosis) indications; substantial equivalence based on dimensional/engineering analysis and preclinical testing, not new clinical data.",
+    "confidence": "high",
+    "note": "Predicate(s) section lists three device groups explicitly as predicates: REVERE Stabilization System (K061202, K091782, K100788 - an earlier/related Globus system), Medtronic CD Horizon Spinal System (K091445, K102807), and Synthes Small Stature USS (K994121, K103287). All numbers printed clearly, no repairs needed."
+  },
+  {
+    "k_number": "K113509",
+    "trade_name": "LEXUS Anterior Cervical Plate System",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K061002", "role": "predicate"},
+      {"number": "K031276", "role": "predicate"},
+      {"number": "K994239", "role": "predicate"},
+      {"number": "K030327", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy Ti-6Al-4V ELI (ASTM F136)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F1717"],
+    "differences": "No specific technological differences stated; described only as sharing similar design, same materials, and same intended use as the predicates.",
+    "confidence": "high",
+    "note": "Section 3 'Identification of Legally Marketed Devices' lists: U&I Corp. Maxima Anterior Cervical Plate System (K061002); Synthes Anterior Cervical Locking Plate/ACLP System, printed 'K03 1276' repaired to K031276 (split digit); Medtronic ZEPHIR Anterior Cervical Plate System, printed 'K99423 9' repaired to K994239 and 'K0303 27' repaired to K030327 (split digits). 'ASTM 1 1717' repaired to ASTM F1717 (missing F)."
+  },
+  {
+    "k_number": "K113518",
+    "trade_name": "Arena-C Cervical Intervertebral Body Fusion System",
+    "product_codes": ["OUP", "ODP"],
+    "predicates": [
+      {"number": "K090064", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["PEEK Optima"],
+    "clinical_data": "none",
+    "standards": ["ASTM F2077-03", "ASTM F2267-04", "ASTM Draft Standard F-04.25.02.02 (Static Expulsion)"],
+    "differences": "No specific technological differences stated beyond a general comparison of indications for use, function, operating principles, and materials to the predicate.",
+    "confidence": "high",
+    "note": "Section 3 'Predicate Devices' names K090064 Eminent Spine Interbody Fusion System as the sole predicate. Product code is given as 'OUP' in the 510(k) summary body but 'ODP' in the FDA decision letter header; both retained since the discrepancy could not be resolved from the text (likely OCR O/D confusion). Text states 'Clinical data was not required for this device.'"
+  }
+]

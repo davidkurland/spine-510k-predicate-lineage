@@ -1,0 +1,201 @@
+[
+  {
+    "k_number": "K120063",
+    "trade_name": "VENUS Lumbar Intervertebral body Fusion Cage System",
+    "product_codes": ["MAX"],
+    "predicates": [
+      {"number": "K110783", "role": "primary"},
+      {"number": "K100516", "role": "additional"},
+      {"number": "K083661", "role": "additional"},
+      {"number": "K090816", "role": "additional"},
+      {"number": "K093704", "role": "additional"},
+      {"number": "K092162", "role": "additional"},
+      {"number": "K081888", "role": "additional"},
+      {"number": "K101720", "role": "additional"},
+      {"number": "K100175", "role": "additional"},
+      {"number": "K112405", "role": "additional"},
+      {"number": "K113528", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["PEEK-OPTIMA LTI", "titanium alloy (Ti-6Al-4V ELI)"],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "Line extension adding VENUS DLIF cages and expanding the size range; same materials and design as predicate devices.",
+    "confidence": "high",
+    "note": "Heavy OCR damage throughout. Repairs: 'KI 10783'->K110783, 'K1005 16'->K100516, 'K092 162'->K092162, 'K 1001 75'->K100175, 'K]12405'->K112405, 'K1 13528'->K113528. Section 5 names K110783 alone as 'the predicate device' (primary); section 7 lists it again plus additional predicates."
+  },
+  {
+    "k_number": "K120469",
+    "trade_name": "CLARIANCE Erisma-LP (Erisma Spinal System)",
+    "product_codes": ["NKB", "MNH", "MNI"],
+    "predicates": [
+      {"number": "K052131", "role": "predicate"},
+      {"number": "K030840", "role": "predicate"},
+      {"number": "K001272", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": [],
+    "clinical_data": "none",
+    "standards": ["ASTM F1717", "ASTM F1798", "ISO 14971"],
+    "differences": "Not explicitly stated; summary describes device design/intended use only, no comparison table of differences.",
+    "confidence": "high",
+    "note": "OCR repair: 'KOO 1272' -> K001272. Three predicates listed under 'Predicate Devices' heading with no rank given."
+  },
+  {
+    "k_number": "K121680",
+    "trade_name": "CD HORIZON Spinal System",
+    "product_codes": ["KWP", "KWQ", "MNH", "MNI", "NKB", "OSH"],
+    "predicates": [
+      {"number": "K113174", "role": "predicate"},
+      {"number": "K091974", "role": "predicate"},
+      {"number": "K102807", "role": "predicate"},
+      {"number": "K052747", "role": "predicate"},
+      {"number": "K042025", "role": "predicate"},
+      {"number": "K113529", "role": "history"}
+    ],
+    "predicate_names": [],
+    "materials": ["PEEK OPTIMA-LTI", "titanium", "titanium alloy", "cobalt-chromium-molybdenum alloy", "stainless steel", "hydroxyapatite coating", "Nitinol (shape memory alloy)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F1798"],
+    "differences": "Added SOLERA LONGITUDE 4.75/5.5/6.0mm rods, a 6.0mm commercially pure titanium rod, and longer CHROMALOY Plus 5.5/6.0mm rods; sizes/materials otherwise identical to predicates.",
+    "confidence": "high",
+    "note": "K113529 is cited only for identical labeling, not equivalence, so tagged history rather than predicate. Five numbered devices explicitly called 'the predicate' rods in 'Identification of Legally Marketed Devices' section."
+  },
+  {
+    "k_number": "K122592",
+    "trade_name": "Zimmer Spine Instinct Java System",
+    "product_codes": ["NKB", "MNI", "MNH"],
+    "predicates": [
+      {"number": "K111301", "role": "predicate"},
+      {"number": "K113270", "role": "predicate"},
+      {"number": "K082032", "role": "predicate"},
+      {"number": "K112473", "role": "predicate"},
+      {"number": "K113174", "role": "predicate"},
+      {"number": "K073510", "role": "predicate"},
+      {"number": "K062505", "role": "history"},
+      {"number": "K060634", "role": "history"},
+      {"number": "K052566", "role": "history"},
+      {"number": "K052247", "role": "history"},
+      {"number": "K031985", "role": "history"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy", "CoCrMo alloy", "commercially pure titanium"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F1717-11a", "ASTM F1798-97(2008)"],
+    "differences": "Add larger polyaxial screws, reduction screws, iliac screws, CoCrMo rods, offset connectors and associated instruments.",
+    "confidence": "high",
+    "note": "OCR repairs: 'K1 11301'->K111301, 'K1 13270'->K113270, 'K1 12473'->K112473, 'K1 13174'->K113174, 'K07351 0'->K073510 (device name garbled as 'Title 2 Potyaxial' for 'Titan 2 Polyaxial'). K062505/K060634/K052566/K052247/K031985 are NexLink connector compatibility references, tagged history."
+  },
+  {
+    "k_number": "K132999",
+    "trade_name": "Cervical Stand Alone System",
+    "product_codes": ["OVE"],
+    "predicates": [
+      {"number": "K101812", "role": "predicate"},
+      {"number": "K091088", "role": "predicate"},
+      {"number": "K083389", "role": "predicate"},
+      {"number": "K102606", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["PEEK", "titanium", "titanium alloy"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F2077-11", "ASTM F2267-04"],
+    "differences": "New product offering; no specific technological differences stated beyond general similarity in design, dimensions, materials and performance to the four predicates.",
+    "confidence": "high",
+    "note": "All four predicates listed together with equal footing (no primary designated); 'Basis of Substantial Equivalence' cites all four collectively."
+  },
+  {
+    "k_number": "K141372",
+    "trade_name": "Mercury Spinal System",
+    "product_codes": ["NKB", "MNI", "MNH", "KWP", "KWQ"],
+    "predicates": [
+      {"number": "K071914", "role": "predicate"},
+      {"number": "K083230", "role": "predicate"},
+      {"number": "K082353", "role": "predicate"},
+      {"number": "K091587", "role": "predicate"},
+      {"number": "K030383", "role": "predicate"},
+      {"number": "K082572", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V)", "cobalt chromium alloy (Co-Cr)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F1798", "ASTM F1717", "ASTM F136", "ISO 5832-3", "ASTM F1472", "ASTM F1537", "ISO 5832-12"],
+    "differences": "Line additions to the Mercury Spinal System; Indications for Use modified.",
+    "confidence": "high",
+    "note": "K071914/K083230/K082353/K091587 are prior clearances of the subject's own Mercury Spinal System, but the summary explicitly lists them as predicate devices in its Substantial Equivalence section, so tagged predicate. 'Depuy Acromed's Mossi Miami Spinal System' (K030383) likely refers to the Moss Miami Spinal System; name kept as printed with note."
+  },
+  {
+    "k_number": "K141494",
+    "trade_name": "CD HORIZON Spinal System (Solera ATS Screw)",
+    "product_codes": ["NKB", "OSH", "MNH", "MNI", "KWP", "KWQ"],
+    "predicates": [
+      {"number": "K091974", "role": "primary"},
+      {"number": "K140276", "role": "reference"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium", "titanium alloy", "cobalt chrome"],
+    "clinical_data": "none",
+    "standards": [],
+    "differences": "Add additional components to the CD HORIZON Spinal System, specifically modified multi-axial screws; new screw diameters fall within the previously cleared predicate's range.",
+    "confidence": "high",
+    "note": "K091974 is explicitly named 'the previously FDA cleared predicate' (singular) -> primary. K140276 is cited only because its indications for use are identical, not as an equivalence predicate -> tagged reference. Summary states 'No clinical testing was performed.'"
+  },
+  {
+    "k_number": "K141897",
+    "trade_name": "Synapse System and OC Fusion System",
+    "product_codes": ["KWP", "MNH", "MNI"],
+    "predicates": [
+      {"number": "K133698", "role": "primary"},
+      {"number": "K091689", "role": "additional"},
+      {"number": "K023675", "role": "additional"},
+      {"number": "K030377", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium aluminum niobium (Ti-6Al-7Nb, TAN)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F2706-08", "ASTM F1295-11"],
+    "differences": "Added additional components to the Synapse and OC Fusion Systems; same intended use, materials, and technological characteristics as previously cleared components.",
+    "confidence": "high",
+    "note": "Predicate Device Name section text was rendered with a consistent -29 ASCII character-code shift (font/CID mapping artifact), e.g. '3ULPDU\\3UHGLFDWH' decodes to 'Primary Predicate' and '$GGLWLRQDO3UHGLFDWHV' decodes to 'Additional Predicates'; decoded and applied roles accordingly. Text: Primary Predicate = Synthes Synapse System (most recently K133698); Additional Predicates = Synthes OC Fusion System (most recently K091689) and Synthes CerviFix/Axon (K023675, most recently K030377 for CerviFix System)."
+  },
+  {
+    "k_number": "K142193",
+    "trade_name": "Cogent Med-LIF XL",
+    "product_codes": ["MAX"],
+    "predicates": [
+      {"number": "K132738", "role": "primary"}
+    ],
+    "predicate_names": [],
+    "materials": ["PEEK", "titanium alloy (Ti-6Al-4V)", "tantalum"],
+    "clinical_data": "none",
+    "standards": ["ASTM F2077"],
+    "differences": "Includes additional sizes to the Cogent Med-LIF system (line extension); otherwise identical indications, technology, method of use, and performance.",
+    "confidence": "high",
+    "note": "Single predicate named explicitly ('the predicate, Cogent Med-LIF System (K132738)'); no rank language beyond that, treated as primary since it is the sole predicate. 'No clinical studies were performed.'"
+  },
+  {
+    "k_number": "K142752",
+    "trade_name": "Zimmer Spine Pedicle Screw-Rod Systems (Minit Posterior Cervical-Thoracic Fixation System, Nex-Link Spinal Fixation System, Nex-Link OCT Cervical Plating System, Sequoia Pedicle Screw System incl. SpeedLink II, ST360 Spinal Fixation System, Title 2 Polyaxial Spinal System)",
+    "product_codes": ["NKB", "KWP", "MNI", "MNH"],
+    "predicates": [
+      {"number": "K133291", "role": "primary"},
+      {"number": "K070282", "role": "additional"},
+      {"number": "K060683", "role": "additional"},
+      {"number": "K062505", "role": "additional"},
+      {"number": "K060634", "role": "additional"},
+      {"number": "K052566", "role": "additional"},
+      {"number": "K052247", "role": "additional"},
+      {"number": "K031985", "role": "additional"},
+      {"number": "K090060", "role": "additional"},
+      {"number": "K131980", "role": "additional"},
+      {"number": "K133086", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V ELI)", "commercially pure titanium"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F2052", "ASTM F2119", "ASTM F2182", "ASTM F2213"],
+    "differences": "Labeling update only, to add MR Conditional language; no changes to implants, instrumentation, or technological characteristics.",
+    "confidence": "high",
+    "note": "Explicit table: 'The primary predicate device for this submission is the currently marketed Zimmer Spine ST360 Spinal Fixation System' (K133291); 'Additional Predicate Devices' table lists the rest (Minit K070282/K060683; NexLink K062505/K060634/K052566/K052247/K031985; NexLink OCT K090060; Sequoia/Speedlink K131980; Title 2/Northstar K133086). Summary states 'There are no reference devices for this submission.' Large portions of the indications-for-use pages are rendered in a shifted/garbled encoding (e.g. '0LQLW' for 'Minit') but the predicate table itself was legible and not affected."
+  }
+]

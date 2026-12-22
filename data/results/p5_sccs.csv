@@ -1,0 +1,16 @@
+outcome,term,irr,lo95,hi95,events_in_window
+all recall events,pre-exposure (90 days before),2.227,1.014,4.892,7
+all recall events,immediate (days 0-29),45.389,31.435,65.538,64
+all recall events,later (days 30-364),1.837,1.179,2.86,29
+all recall events,age band 1,1.201,0.866,1.664,78
+all recall events,age band 2,1.11,0.791,1.557,71
+all recall events,age band 3,0.623,0.445,0.873,71
+all recall events,age band 4,0.324,0.223,0.47,49
+all recall events,age band 5,0.081,0.05,0.133,23
+recall events not shared with a predicate,pre-exposure (90 days before),1.974,0.888,4.388,7
+recall events not shared with a predicate,later (days 30-364),1.55,0.98,2.45,29
+recall events not shared with a predicate,age band 1,1.029,0.731,1.448,66
+recall events not shared with a predicate,age band 2,0.981,0.687,1.401,59
+recall events not shared with a predicate,age band 3,0.519,0.362,0.742,59
+recall events not shared with a predicate,age band 4,0.241,0.16,0.364,37
+recall events not shared with a predicate,age band 5,0.07,0.042,0.115,22

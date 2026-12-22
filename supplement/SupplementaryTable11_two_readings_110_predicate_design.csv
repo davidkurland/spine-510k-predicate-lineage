@@ -1,0 +1,8 @@
+FDA root cause,Events,First reading: design or software,First reading: too sparse to judge,First reading: other cause,Second reading: design or software,Second reading: too sparse to judge,Second reading: other cause
+Component design/selection,15,11,3,1,8,4,3
+Device Design,74,55,12,7,47,12,15
+Process design,4,4,0,0,1,1,2
+Software Design Change,1,1,0,0,1,0,0
+Software design,15,15,0,0,14,0,1
+Software design (manufacturing process),1,0,0,1,0,0,1
+All,110,86,15,9,71,17,22

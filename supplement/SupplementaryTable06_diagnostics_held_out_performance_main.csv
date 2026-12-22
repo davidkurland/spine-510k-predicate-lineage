@@ -1,0 +1,9 @@
+Fit,Events,Max R-hat,Min bulk ESS,Divergences,Held-out AUC,Held-out observed / expected (90% interval)
+"All first recalls, Normal prior",289,1.002,"1,584",0,,
+"All first recalls, horseshoe",289,1.003,"1,596",0,,
+"Separate first recalls, Normal prior",241,1.003,"1,921",0,,
+"Separate first recalls, horseshoe",241,1.002,"2,174",0,,
+Design-caused recalls,88,1.003,"1,421",0,,
+Labeling recalls,49,1.002,"2,384",0,,
+"All first recalls, fit before 2020 (held-out test)",215,1.003,"1,403",0,0.700,74 / 91.5 (60-126)
+"MAUDE malfunction reports, negative binomial","8,309 reports",1.007,412,0,,

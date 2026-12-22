@@ -1,0 +1,97 @@
+outcome,variant,model,budget,year,device_years,recalls,flagged,caught,pooled_cut_flagged_pct,pooled_cut_caught
+y_any,main,base,10,2020,2750,13,275,3,19.2,4
+y_any,main,base,10,2021,2888,11,289,5,10.7,5
+y_any,main,base,10,2022,3029,14,303,4,8.4,3
+y_any,main,base,10,2023,3194,9,319,3,9.9,3
+y_any,main,base,10,2024,3339,12,334,6,6.6,5
+y_any,main,base,10,2025,3398,10,340,6,6.9,6
+y_any,main,base + device complaints,10,2020,2750,13,275,4,19.3,6
+y_any,main,base + device complaints,10,2021,2888,11,289,6,9.4,6
+y_any,main,base + device complaints,10,2022,3029,14,303,5,15.0,6
+y_any,main,base + device complaints,10,2023,3194,9,319,5,7.1,4
+y_any,main,base + device complaints,10,2024,3339,12,334,8,6.3,6
+y_any,main,base + device complaints,10,2025,3398,10,340,7,5.1,4
+y_any,main,base,20,2020,2750,13,550,4,29.6,5
+y_any,main,base,20,2021,2888,11,578,8,25.1,9
+y_any,main,base,20,2022,3029,14,606,6,19.9,6
+y_any,main,base,20,2023,3194,9,639,5,19.6,5
+y_any,main,base,20,2024,3339,12,668,7,15.5,6
+y_any,main,base,20,2025,3398,10,680,7,12.8,6
+y_any,main,base + device complaints,20,2020,2750,13,550,6,25.9,9
+y_any,main,base + device complaints,20,2021,2888,11,578,9,25.1,10
+y_any,main,base + device complaints,20,2022,3029,14,606,8,25.8,9
+y_any,main,base + device complaints,20,2023,3194,9,639,6,18.3,6
+y_any,main,base + device complaints,20,2024,3339,12,668,9,15.5,8
+y_any,main,base + device complaints,20,2025,3398,10,680,8,13.1,8
+y_any,batch,base + device complaints,10,2020,2750,13,275,6,20.1,6
+y_any,batch,base + device complaints,10,2021,2888,11,289,6,9.3,6
+y_any,batch,base + device complaints,10,2022,3029,14,303,5,14.6,6
+y_any,batch,base + device complaints,10,2023,3194,9,319,4,7.5,4
+y_any,batch,base + device complaints,10,2024,3339,12,334,8,6.4,6
+y_any,batch,base + device complaints,10,2025,3398,10,340,5,5.6,4
+y_any,batch,base + device complaints,20,2020,2750,13,550,6,27.1,8
+y_any,batch,base + device complaints,20,2021,2888,11,578,8,25.3,10
+y_any,batch,base + device complaints,20,2022,3029,14,606,7,26.0,8
+y_any,batch,base + device complaints,20,2023,3194,9,639,6,19.4,6
+y_any,batch,base + device complaints,20,2024,3339,12,668,8,12.0,8
+y_any,batch,base + device complaints,20,2025,3398,10,680,8,12.8,6
+y_any,retro,base + device complaints,10,2020,2750,13,275,6,20.9,7
+y_any,retro,base + device complaints,10,2021,2888,11,289,7,9.5,7
+y_any,retro,base + device complaints,10,2022,3029,14,303,5,12.8,5
+y_any,retro,base + device complaints,10,2023,3194,9,319,5,7.6,4
+y_any,retro,base + device complaints,10,2024,3339,12,334,8,7.1,8
+y_any,retro,base + device complaints,10,2025,3398,10,340,6,5.5,4
+y_any,retro,base + device complaints,20,2020,2750,13,550,6,26.5,8
+y_any,retro,base + device complaints,20,2021,2888,11,578,8,24.9,9
+y_any,retro,base + device complaints,20,2022,3029,14,606,7,24.7,8
+y_any,retro,base + device complaints,20,2023,3194,9,639,6,19.0,6
+y_any,retro,base + device complaints,20,2024,3339,12,668,8,12.5,8
+y_any,retro,base + device complaints,20,2025,3398,10,680,9,14.7,6
+y_clin_read,main,base,10,2020,2750,8,275,3,19.5,3
+y_clin_read,main,base,10,2021,2888,6,289,3,6.9,1
+y_clin_read,main,base,10,2022,3029,14,303,4,5.0,3
+y_clin_read,main,base,10,2023,3194,8,319,4,15.1,4
+y_clin_read,main,base,10,2024,3339,9,334,4,8.9,4
+y_clin_read,main,base,10,2025,3398,5,340,5,5.8,5
+y_clin_read,main,base + device complaints,10,2020,2750,8,275,5,16.8,5
+y_clin_read,main,base + device complaints,10,2021,2888,6,289,1,11.4,1
+y_clin_read,main,base + device complaints,10,2022,3029,14,303,5,9.1,5
+y_clin_read,main,base + device complaints,10,2023,3194,8,319,4,11.6,5
+y_clin_read,main,base + device complaints,10,2024,3339,9,334,6,7.2,6
+y_clin_read,main,base + device complaints,10,2025,3398,5,340,5,5.8,4
+y_clin_read,main,base,20,2020,2750,8,550,3,29.5,3
+y_clin_read,main,base,20,2021,2888,6,578,4,18.9,4
+y_clin_read,main,base,20,2022,3029,14,606,7,8.0,3
+y_clin_read,main,base,20,2023,3194,8,639,4,27.0,7
+y_clin_read,main,base,20,2024,3339,9,668,5,22.6,6
+y_clin_read,main,base,20,2025,3398,5,680,5,16.3,5
+y_clin_read,main,base + device complaints,20,2020,2750,8,550,5,26.6,5
+y_clin_read,main,base + device complaints,20,2021,2888,6,578,4,21.1,5
+y_clin_read,main,base + device complaints,20,2022,3029,14,606,7,20.9,9
+y_clin_read,main,base + device complaints,20,2023,3194,8,639,5,20.9,5
+y_clin_read,main,base + device complaints,20,2024,3339,9,668,6,18.4,6
+y_clin_read,main,base + device complaints,20,2025,3398,5,680,5,13.7,5
+y_clin_read,batch,base + device complaints,10,2020,2750,8,275,5,17.2,5
+y_clin_read,batch,base + device complaints,10,2021,2888,6,289,1,11.5,1
+y_clin_read,batch,base + device complaints,10,2022,3029,14,303,6,7.8,6
+y_clin_read,batch,base + device complaints,10,2023,3194,8,319,5,11.2,5
+y_clin_read,batch,base + device complaints,10,2024,3339,9,334,6,7.5,6
+y_clin_read,batch,base + device complaints,10,2025,3398,5,340,5,6.1,4
+y_clin_read,batch,base + device complaints,20,2020,2750,8,550,5,26.3,5
+y_clin_read,batch,base + device complaints,20,2021,2888,6,578,5,22.7,5
+y_clin_read,batch,base + device complaints,20,2022,3029,14,606,8,21.7,8
+y_clin_read,batch,base + device complaints,20,2023,3194,8,639,5,20.6,5
+y_clin_read,batch,base + device complaints,20,2024,3339,9,668,6,16.8,6
+y_clin_read,batch,base + device complaints,20,2025,3398,5,680,5,13.7,5
+y_clin_read,retro,base + device complaints,10,2020,2750,8,275,4,18.3,5
+y_clin_read,retro,base + device complaints,10,2021,2888,6,289,1,11.6,1
+y_clin_read,retro,base + device complaints,10,2022,3029,14,303,6,7.8,5
+y_clin_read,retro,base + device complaints,10,2023,3194,8,319,5,11.0,5
+y_clin_read,retro,base + device complaints,10,2024,3339,9,334,6,7.3,6
+y_clin_read,retro,base + device complaints,10,2025,3398,5,340,5,5.7,4
+y_clin_read,retro,base + device complaints,20,2020,2750,8,550,5,29.5,5
+y_clin_read,retro,base + device complaints,20,2021,2888,6,578,6,21.3,6
+y_clin_read,retro,base + device complaints,20,2022,3029,14,606,8,21.4,8
+y_clin_read,retro,base + device complaints,20,2023,3194,8,639,5,20.2,5
+y_clin_read,retro,base + device complaints,20,2024,3339,9,668,6,16.6,6
+y_clin_read,retro,base + device complaints,20,2025,3398,5,680,5,13.3,5

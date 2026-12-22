@@ -1,0 +1,5 @@
+grp,device_years,first_recalls,clearances,rate_per_1000,crude_rate_ratio,median_predicates,other_company_pct,pma_root_pct,clinical_data_pct,special_510k_pct
+Never recalled,25471.92,129,2464,5.06,1.0,2.0,54.91,49.35,3.61,32.87
+Design recall before clearance,2138.72,36,237,16.83,3.32,4.0,69.62,42.62,2.95,18.99
+Other recall before clearance,5614.84,45,553,8.01,1.58,4.0,72.88,41.41,4.52,20.43
+Recalled only after clearance,4640.46,79,419,17.02,3.36,3.0,68.02,45.11,2.86,28.88

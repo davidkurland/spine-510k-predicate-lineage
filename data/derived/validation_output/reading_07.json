@@ -1,0 +1,198 @@
+[
+  {
+    "k_number": "K142940",
+    "trade_name": "Endoskeleton® TCS System",
+    "product_codes": ["OVE", "ODP"],
+    "predicates": [
+      {"number": "K100889", "role": "primary"},
+      {"number": "K133494", "role": "additional"},
+      {"number": "K072415", "role": "additional"},
+      {"number": "K120819", "role": "additional"},
+      {"number": "K091088", "role": "additional"},
+      {"number": "K113559", "role": "additional"},
+      {"number": "K113252", "role": "additional"},
+      {"number": "K073285", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V-ELI)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F2077", "ASTM F2267"],
+    "differences": "subject allows fixation with integrated screws (stand-alone) and offers additional dimensions vs. predicate Endoskeleton TC and other additional predicates",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K150983",
+    "trade_name": "Pyrenees Cervical Plate System",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K063544", "role": "primary"},
+      {"number": "K042544", "role": "additional"},
+      {"number": "K971883", "role": "additional"},
+      {"number": "K000536", "role": "additional"},
+      {"number": "K060379", "role": "additional"},
+      {"number": "K971730", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (ASTM F1472, F136)", "CP titanium (ASTM F67)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F1717"],
+    "differences": "subject 510(k) adds new plates and screws to the existing system; design, materials, sizes substantially the same as predicates",
+    "confidence": "high",
+    "note": "Synthes CSLP predicate cited with two K numbers (K971883, K000536) for the same device."
+  },
+  {
+    "k_number": "K152632",
+    "trade_name": "XIA® 4.5 Spinal Fixation System / Power Adaptor Instrument Accessory",
+    "product_codes": ["NKB", "OSH", "MNH", "MNI", "KWP", "KWQ"],
+    "predicates": [
+      {"number": "K142381", "role": "primary"},
+      {"number": "K140276", "role": "additional"},
+      {"number": "K133188", "role": "additional"},
+      {"number": "K121342", "role": "additional"},
+      {"number": "K060361", "role": "additional"},
+      {"number": "K020709", "role": "additional"},
+      {"number": "K950697", "role": "additional"},
+      {"number": "K101144", "role": "additional"},
+      {"number": "K120434", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": [],
+    "clinical_data": "none",
+    "standards": ["ASTM F1717-14", "ASTM F2193-14", "ASTM F543-13", "ASTM F1798-13"],
+    "differences": "adds new cannulated/non-cannulated polyaxial screws (additional diameters), dual-lead self-tapping cortical screws, blocker, top-loading rod-to-rod connectors, angled connectors, and transition rod; used in same manner as existing predicate system",
+    "confidence": "high",
+    "note": "Document lists K142381 as the primary predicate (Stryker XIA 4.5 Spinal System) and again cites K142381 for the 'Stryker Spine XIA 3 Spinal System' additional predicate, which appears to be a labeling error/duplicate in the source document rather than an OCR artifact; only cited once in output. A cadaveric power-screw-insertion validation study is mentioned but is non-clinical (cadaver) testing, not human clinical data."
+  },
+  {
+    "k_number": "K153436",
+    "trade_name": "LATERAL Spine Truss System",
+    "product_codes": ["MAX"],
+    "predicates": [
+      {"number": "K112316", "role": "primary"},
+      {"number": "K143258", "role": "additional"},
+      {"number": "K083894", "role": "additional"},
+      {"number": "K132897", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["Ti6Al4V alloy (ASTM F1108)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F2267-04"],
+    "differences": "no specific technological differences stated beyond comparison of indications, materials, function, sizes and mechanical test results (FEA vs. K143258)",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K161363",
+    "trade_name": "Arsenal™ Spinal Fixation System",
+    "product_codes": ["NKB", "OSH", "MNI", "MNH", "KWP"],
+    "predicates": [
+      {"number": "K133221", "role": "primary"},
+      {"number": "K143149", "role": "primary"},
+      {"number": "K152968", "role": "primary"},
+      {"number": "K100685", "role": "additional"},
+      {"number": "K142591", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": [],
+    "clinical_data": "none",
+    "standards": ["ASTM F1717", "ASTM F1798"],
+    "differences": "Special 510(k) adds cannulated implants and MIS rods to the currently marketed Arsenal Spinal Fixation System",
+    "confidence": "high",
+    "note": "Three K numbers (K133221, K143149, K152968) all listed together as '(Primary)' predicates for the subject's own prior-cleared Arsenal system."
+  },
+  {
+    "k_number": "K162194",
+    "trade_name": "MEDICREA INTERNATIONAL Anterior Cervical Locking Plate System",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K133518", "role": "primary"},
+      {"number": "K052763", "role": "additional"},
+      {"number": "K132012", "role": "additional"},
+      {"number": "K030866", "role": "additional"},
+      {"number": "K100070", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V ELI, ASTM F136, ISO 5832-3)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F136", "ISO 5832-3"],
+    "differences": "no specific technological differences stated; components described as technologically similar to predicates in intended use, materials, mechanical safety and performance",
+    "confidence": "moderate",
+    "note": "The Scient'x Stella Cervical Plate is cited with two different K numbers within the same document: K052763 in the narrative predicate list and K132012 in the comparison table for the same device. Both are reported; which is correct cannot be determined from this text alone."
+  },
+  {
+    "k_number": "K170347",
+    "trade_name": "CD HORIZON™ Fenestrated Screw Set",
+    "product_codes": ["NKB"],
+    "predicates": [
+      {"number": "K113174", "role": "predicate"},
+      {"number": "K152604", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": [],
+    "clinical_data": "none",
+    "standards": [],
+    "differences": "no modifications; subject screws identical to predicate screws with respect to indications, design, size, intended use, cannulation, fundamental scientific technology, and materials",
+    "confidence": "moderate",
+    "note": "The document also refers to 'K113164' in one sentence ('non-augmented CD HORIZON Spinal System screws cleared in K113164') which is a one-digit variant of K113174 cited elsewhere (predicate list, conclusion); treated as the same device (K113174) but the discrepancy could not be fully resolved from the text alone. K152604 is labeled 'Secondary Predicate.'"
+  },
+  {
+    "k_number": "K170851",
+    "trade_name": "Anterior Spine Truss System (STS) Interbody Fusion Device",
+    "product_codes": ["MAX"],
+    "predicates": [
+      {"number": "K112316", "role": "primary"},
+      {"number": "K142112", "role": "additional"},
+      {"number": "K150135", "role": "additional"},
+      {"number": "K160924", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["Ti6Al4V alloy"],
+    "clinical_data": "none",
+    "standards": ["ASTM F2077", "ASTM F2267-04", "ASTM F2119", "ASTM F2052", "ASTM F2213", "ASTM F2182"],
+    "differences": "design changes to implants and instruments, updated sterile packaging, added EBM (additive) machining, revised Indications for Use, added MR Conditional labeling",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K171567",
+    "trade_name": "IRIX-A™ Lumbar Integrated Fusion System",
+    "product_codes": ["OVD"],
+    "predicates": [
+      {"number": "K133947", "role": "primary"},
+      {"number": "K152022", "role": "additional"},
+      {"number": "K170592", "role": "reference"},
+      {"number": "K162358", "role": "reference"},
+      {"number": "K162351", "role": "reference"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti6Al4V, ASTM F136)", "PEEK (Invibio PEEK Optima LT1, ASTM F2026)", "CP titanium plasma coating (ASTM F1580)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F2077", "ASTM F2267"],
+    "differences": "adds hyperlordotic angle options and expands Indications for Use to include allograft comprised of cancellous and/or corticancellous bone graft material",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K181111",
+    "trade_name": "Navigated INFINITY™ Instruments",
+    "product_codes": ["OLO"],
+    "predicates": [
+      {"number": "K173338", "role": "primary"},
+      {"number": "K143628", "role": "additional"},
+      {"number": "K163375", "role": "reference"},
+      {"number": "K111520", "role": "reference"},
+      {"number": "K123270", "role": "reference"},
+      {"number": "K050438", "role": "reference"},
+      {"number": "K170011", "role": "reference"},
+      {"number": "K124004", "role": "reference"}
+    ],
+    "predicate_names": [],
+    "materials": ["stainless steel"],
+    "clinical_data": "none",
+    "standards": [],
+    "differences": "subject navigated drill bit is sterile, single-use, while predicate drill bit is non-sterile, single-use",
+    "confidence": "high",
+    "note": ""
+  }
+]

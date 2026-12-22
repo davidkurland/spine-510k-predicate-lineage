@@ -1,0 +1,9 @@
+reader,against,defn,files,links_other,links_reader,agree,precision,recall,files_exact,reader_numbers_written,reader_numbers_repaired,reader_numbers_dropped,rows_no_number
+GK,our extraction,strict,40,121,112,112,0.926,1.0,33,118,2,1,8
+GK,our extraction,lineage,40,122,114,113,0.926,0.991,32,118,2,1,8
+GK,model validation reading,strict,40,112,112,110,0.982,0.982,37,118,2,1,8
+GK,model validation reading,lineage,40,119,114,112,0.941,0.982,35,118,2,1,8
+NB,our extraction,strict,40,121,105,105,0.868,1.0,30,116,0,7,11
+NB,our extraction,lineage,40,122,109,108,0.885,0.991,29,116,0,7,11
+NB,model validation reading,strict,40,112,105,103,0.92,0.981,35,116,0,7,11
+NB,model validation reading,lineage,40,119,109,108,0.908,0.991,34,116,0,7,11

@@ -1,0 +1,13 @@
+{
+ "cases": 290,
+ "cases_with_predicate_recall_window": 138,
+ "all recall events": {
+  "events": 374,
+  "cases": 290
+ },
+ "recall events not shared with a predicate": {
+  "events": 310,
+  "cases": 245
+ },
+ "events_same_day_or_within_30d_after": 64
+}

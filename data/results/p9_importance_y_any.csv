@@ -1,0 +1,41 @@
+,auc_drop
+base_ageb_5,0.1771
+base_ageb_4,0.0245
+base_co_Medtronic,0.0146
+mde_family_prev_yr,0.0115
+base_cls_Robotics and navigation,0.0111
+base_co_Globus Medical,0.0073
+mde_trend,0.0059
+base_co_Other,0.0045
+base_co_Life Spine,0.0031
+base_cls_Vertebral body replacement,0.0025
+base_co_Highridge (ex-Zimmer Spine),0.002
+mde_impl_prev2_yr,0.0018
+base_ageb_1,0.0016
+mde_malf_prev_yr,0.0014
+base_co_Orthofix,0.0014
+base_cls_Posterior fixation,0.0007
+base_co_Alphatec,0.0002
+mde_parent_prev_yr,0.0002
+base_ageb_2,0.0001
+base_co_Zimmer Biomet (ROSA),0.0
+base_co_Xtant / RTI / Surgalign,0.0
+base_cal,0.0
+base_co_eCential Robotics,0.0
+mde_impl_prev_yr,0.0
+mde_inj_prev_yr,0.0
+base_co_Spineology,0.0
+mde_impl_cum,0.0
+base_co_Stryker,0.0
+base_co_L&K Biomed,0.0
+base_co_Spineart,0.0
+base_co_Spine Wave,0.0
+base_co_CoreLink,0.0
+base_co_Brainlab,0.0
+base_co_B. Braun Aesculap,0.0
+mde_any_prior,0.0
+base_cls_Lumbar interbody,-0.0001
+base_log_window,-0.0001
+base_cls_Anterior plates,-0.0003
+base_ageb_0,-0.0005
+base_co_Spinal Elements,-0.0008

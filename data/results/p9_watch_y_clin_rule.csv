@@ -1,0 +1,10 @@
+rule,flagged_pct,caught,recalls,sens_pct,sens_lo,sens_hi,risk_flag_pct,risk_unflag_pct,rr,rr_lo,rr_hi
+>= 1 complaint report(s) in prior 12 months,9.7,18,57,31.6,21.9,50.0,0.99,0.23,4.27,2.79,11.93
+>= 3 complaint report(s) in prior 12 months,4.4,6,57,10.5,5.2,21.7,0.73,0.29,2.56,1.48,7.04
+>= 10 complaint report(s) in prior 12 months,1.7,2,57,3.5,0.0,11.8,0.63,0.3,2.09,0.0,7.52
+"Model top 5%: company, class, age, calendar",5.0,21,57,36.8,26.1,54.2,2.24,0.2,10.99,8.21,22.35
+Model top 5%: + device complaints,5.0,15,57,26.3,17.9,45.5,1.61,0.24,6.78,4.43,21.55
+"Model top 10%: company, class, age, calendar",10.0,23,57,40.4,27.9,63.0,1.24,0.2,6.09,4.17,16.41
+Model top 10%: + device complaints,10.0,26,57,45.6,33.3,66.7,1.39,0.19,7.51,5.39,20.27
+"Model top 20%: company, class, age, calendar",20.0,31,57,54.4,41.3,73.0,0.83,0.17,4.77,3.27,13.87
+Model top 20%: + device complaints,20.0,40,57,70.2,52.2,87.5,1.08,0.11,9.41,5.15,28.97

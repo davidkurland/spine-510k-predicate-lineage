@@ -1,0 +1,10 @@
+Definition,Group,Files,Our links,Reader links,Agree,Precision,Recall
+Strict,All,100,280,264,260,92.9%,98.5%
+Strict,Text layer,70,212,203,199,93.9%,98.0%
+Strict,Recognition needed,30,68,61,61,89.7%,100%
+Lineage,All,100,288,284,273,94.8%,96.1%
+Lineage,1990-2001,19,42,37,37,88.1%,100%
+Lineage,2002-2007,20,36,30,29,80.6%,96.7%
+Lineage,2008-2013,20,61,69,61,100%,88.4%
+Lineage,2014-2019,20,82,82,80,97.6%,97.6%
+Lineage,2020-2026,21,67,66,66,98.5%,100%

@@ -1,0 +1,11 @@
+fit,exposure,hr,lo90,e_point,e_lower
+p6_adj_y_any_normal_full,design recall,2.384,1.678,4.2,2.74
+p6_adj_y_nonjoint_normal_full,design recall,1.729,1.19,2.85,1.67
+p6_adj_y_any_default_full,design recall,1.932,1.314,3.27,1.96
+p6_strict_y_any_normal_full,strict design recall,2.541,1.793,4.52,2.99
+p5_y_any_normal_full,design recall,2.503,1.764,4.44,2.92
+p6_adj_y_any_normal_full,recalled only after,2.665,2.07,4.77,3.56
+p6_verified_y_any_normal_full,confirmed design recall,2.503,1.747,4.44,2.89
+p6_verified_y_nonjoint_normal_full,confirmed design recall,1.828,1.241,3.06,1.79
+p6_adj_y_nonjoint_default_full,design recall,1.265,0.973,1.84,1.0
+p6_landmark_y_any_normal_full,recalled in years 0-5 (landmark),0.829,0.347,1.71,1.0

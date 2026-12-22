@@ -1,0 +1,9 @@
+Check,Exposed clearances,"Rate, design recall before","Rate, no predicate recall"
+all links,237,16.8,5.1
+own-prior links excluded,234,17.2,5.1
+leave out parent #1,147,23.5,5.9
+leave out parent #2,209,15.7,5.3
+leave out parent #3,210,14.4,4.9
+leave out parent #4,219,16.6,5.1
+leave out parent #5,222,16.5,4.8
+leave out parent #6,226,16.9,5.4

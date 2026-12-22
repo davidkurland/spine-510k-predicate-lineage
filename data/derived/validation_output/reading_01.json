@@ -1,0 +1,183 @@
+[
+  {
+    "k_number": "K000009",
+    "trade_name": "Spiral Radius Rodding System",
+    "product_codes": ["KWQ", "KWP", "MNH", "MNI"],
+    "predicates": [
+      {"number": "K992784", "role": "primary"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F136", "ISO 5832/3 (printed as 5835/3)"],
+    "differences": "not stated",
+    "confidence": "high",
+    "note": "Single predicate explicitly labeled 'PREDICATE DEVICES:' (USS's own prior Spiral Radius Rodding System, K992784). No performance/clinical data section present in this excerpt."
+  },
+  {
+    "k_number": "K000486",
+    "trade_name": "ABC Cervical Plating System",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K974706", "role": "primary"},
+      {"number": "K990005", "role": "additional"},
+      {"number": "K993855", "role": "additional"},
+      {"number": "K974885", "role": "additional"},
+      {"number": "K982798", "role": "additional"},
+      {"number": "K992344", "role": "additional"}
+    ],
+    "predicate_names": [
+      {"name": "AcuFix Anterior Cervical Plate System", "applicant": ""},
+      {"name": "ATLANTIS Anterior Cervical Plate System", "applicant": ""},
+      {"name": "Blackstone Anterior Cervical Plate System", "applicant": ""},
+      {"name": "Osteonics ACCP System", "applicant": ""}
+    ],
+    "materials": ["titanium alloy Ti6Al4V (ISO 5832/3)", "instruments: stainless steel (ISO 7153/1)"],
+    "clinical_data": "none",
+    "standards": ["ISO 5832/3", "ISO 7153/1"],
+    "differences": "system modifications and product-line expansion; equivalence claimed with no stated change in intended use, material, or design",
+    "confidence": "high",
+    "note": "K974706 is the applicant's own current ABC system (primary comparator); five additional named competitor systems with K numbers are cited as further predicates for the modifications/expansions. Performance data section describes only bench (ISO/ASTM) testing, no clinical study mentioned."
+  },
+  {
+    "k_number": "K001080",
+    "trade_name": "Spine System Evolution",
+    "product_codes": ["KWP", "MNH", "MNI"],
+    "predicates": [
+      {"number": "K980484", "role": "primary"},
+      {"number": "K982914", "role": "primary"},
+      {"number": "K992738", "role": "additional"},
+      {"number": "K990118", "role": "additional"},
+      {"number": "K990721", "role": "additional"},
+      {"number": "K984350", "role": "additional"},
+      {"number": "K951846", "role": "additional"},
+      {"number": "K992792", "role": "additional"},
+      {"number": "K984251", "role": "additional"}
+    ],
+    "predicate_names": [
+      {"name": "ISOBAR / ISOLOCK Spinal System", "applicant": ""},
+      {"name": "ISOLA / VSP System", "applicant": ""},
+      {"name": "Mirage Spinal System", "applicant": ""},
+      {"name": "Xia T11 Spinal System", "applicant": ""}
+    ],
+    "materials": ["titanium alloy Ti6Al4V (ISO 5832/3)"],
+    "clinical_data": "none",
+    "standards": ["ISO 5832/3"],
+    "differences": "new and modified components expanding the product line; no change to intended use, material composition, or fundamental scientific technology",
+    "confidence": "high",
+    "note": "Applicant's own prior clearances of the same system (K980484, K982914) are the direct SE comparator; four additional named competitor spinal systems (with associated K numbers) are cited as further predicates. Performance data described as bench (ISO/ASTM) testing only."
+  },
+  {
+    "k_number": "K001255",
+    "trade_name": "CD HORIZON Spinal System",
+    "product_codes": ["MNH", "MNI", "KWP", "KWQ"],
+    "predicates": [],
+    "predicate_names": [
+      {"name": "CD HORIZON Spinal System (self)", "applicant": "Medtronic Sofamor Danek"}
+    ],
+    "materials": [],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "not stated",
+    "confidence": "low",
+    "note": "self: text states 'Documentation was provided which demonstrated the CD HORIZON Spinal System to be substantially equivalent to itself.' No numbered predicate device is cited anywhere in this excerpt. Compatible components from other Medtronic Sofamor Danek systems (TSRH, GDLH, LIBERTY, DYNA-LOK, Multi-Axial rods/screws) are listed as usable with the device but are not framed as predicates and have no K numbers in the text, so they are omitted from predicates/predicate_names."
+  },
+  {
+    "k_number": "K001668",
+    "trade_name": "Global Spinal Fixation System (GSFS)",
+    "product_codes": ["MNH", "MNI", "KWP"],
+    "predicates": [
+      {"number": "K992147", "role": "primary"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy Ti6Al4V (ASTM F136)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F136"],
+    "differences": "not stated",
+    "confidence": "high",
+    "note": "Text: 'The Global Spinal Fixation System is substantially equivalent to Advanced Spine Technology's Triple-Fix Spinal Fixation System (K992147).' OCR text shows 'ASTM 136 98' for the material standard, interpreted as ASTM F136-98 but not fully repaired since the leading 'F' is not recoverable with certainty; reported as ASTM F136."
+  },
+  {
+    "k_number": "K002733",
+    "trade_name": "Summit Occipito-Cervico-Thoracic (OCT) Spinal System",
+    "product_codes": ["KWP", "MNI"],
+    "predicates": [
+      {"number": "K965221", "role": "predicate"},
+      {"number": "K982322", "role": "predicate"},
+      {"number": "K984377", "role": "predicate"},
+      {"number": "K990965", "role": "predicate"},
+      {"number": "K991089", "role": "predicate"},
+      {"number": "K994187", "role": "predicate"},
+      {"number": "K001864", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (ASTM F-136)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F-136"],
+    "differences": "not stated",
+    "confidence": "high",
+    "note": "Repaired OCR split digits: 'K965 22 1' -> K965221 (Ransford Cervical Fixation System). Synthes CerviFix System cited with six K numbers (K982322, K984377, K990965, K991089, K994187, K001864), all listed under one 'PREDICATE DEVICES' heading with no rank given, so tagged 'predicate'. Decision-letter product code printed 'NMI' interpreted as MNI (likely OCR N/M confusion); not fully certain, flagged here rather than silently repaired in product_codes without note. Performance data section describes biomechanical (non-clinical) testing only."
+  },
+  {
+    "k_number": "K002824",
+    "trade_name": "macs TL modular anterior construct system",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K983622", "role": "predicate"},
+      {"number": "K994347", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (ASTM F-136)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F-1717", "ASTM F-136", "ISO 5832-3"],
+    "differences": "surgical approach allows open, endoscopic, or mini-surgical technique, versus open or mini-surgical only for the two comparison predicates (per comparison table)",
+    "confidence": "high",
+    "note": "Two named comparison devices, BodyForm Thoraco-Lumbar Fixation System (K983622, Theken Surgical) and Centaur Spinal System (K994347, Howmedica/Osteonics/Stryker), given equal standing in a 'Preamendments Device (legally marketed comparison device)' section and a feature comparison table; no primary/secondary rank stated so both tagged 'predicate'. Own subject K number listed as 'Pending' in the comparison table (own device, correctly excluded from predicates)."
+  },
+  {
+    "k_number": "K003043",
+    "trade_name": "Surgical Titanium Mesh System",
+    "product_codes": ["MQP"],
+    "predicates": [
+      {"number": "K990148", "role": "predicate"},
+      {"number": "K841189", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["commercially pure (CP) titanium", "titanium alloy Ti-6Al-4V"],
+    "clinical_data": "some",
+    "standards": [],
+    "differences": "not stated",
+    "confidence": "high",
+    "note": "Text: 'PREDICATE DEVICE Stackable Cage System K990148 Rezaian Spinal Fixator K841189' (singular header, two devices, no rank given, both tagged 'predicate'). Text explicitly states: 'Clinical data were provided to demonstrate the performance of the device in patients with spine tumors.'"
+  },
+  {
+    "k_number": "K003780",
+    "trade_name": "VERTEX Reconstruction System",
+    "product_codes": ["KWP"],
+    "predicates": [],
+    "predicate_names": [
+      {"name": "other commercially marketed systems (unnamed)", "applicant": ""}
+    ],
+    "materials": ["titanium or titanium alloy (ASTM F67, ASTM F136, ISO 5832-3/5832-2)", "Nitinol (NiTi) shape memory alloy (ASTM F2063) for multi-axial screw retaining ring"],
+    "clinical_data": "none",
+    "standards": ["ASTM F67", "ASTM F136", "ISO 5832-3", "ISO 5832-2", "ASTM F2063"],
+    "differences": "not stated",
+    "confidence": "low",
+    "note": "Text: 'The VERTEX Reconstruction System was claimed to be substantially equivalent to other commercially marketed systems. Mechanical test data was provided in support of this notification.' No specific predicate name or K/P/DEN number appears anywhere in the file, so no numbered predicates are reported and the generic reference is placed in predicate_names."
+  },
+  {
+    "k_number": "K010115",
+    "trade_name": "Reflex Anterior Cervical Plate System",
+    "product_codes": ["KWQ"],
+    "predicates": [],
+    "predicate_names": [
+      {"name": "other currently marketed anterior cervical plate systems (unnamed)", "applicant": ""}
+    ],
+    "materials": ["titanium alloy (ASTM F-136, ISO 5832-3, ASTM F-1813)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F-136", "ISO 5832-3", "ASTM F-1813"],
+    "differences": "not stated",
+    "confidence": "low",
+    "note": "Text: 'Equivalency of this device is based on similarities in intended use, materials, and design to other currently marketed anterior cervical plate systems. Testing has been conducted demonstrating substantial equivalence to a currently marked device.' No specific predicate name or K number appears anywhere in the file, so the generic reference is placed in predicate_names and no numbered predicate is reported."
+  }
+]

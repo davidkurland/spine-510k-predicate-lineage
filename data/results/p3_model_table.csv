@@ -1,0 +1,14 @@
+fit,model,outcome,prior,split,events,max_rhat,min_ess,divergences,passes,test_auc,test_observed,test_expected,test_expected_90,rho
+p3_base_y_any_default_train,base,y_any,default,train,215,1.0039,1235,0,True,0.719,74.0,94.9,"[66, 128]",
+p3_base_y_label_default_train,base,y_label,default,train,38,1.0016,1828,0,True,0.724,11.0,23.4,"[9, 42]",
+p3_lineage_y_any_default_full,lineage,y_any,default,full,289,1.0027,1532,0,True,,,,,
+p3_lineage_y_any_default_train,lineage,y_any,default,train,215,1.0034,1539,0,True,0.72,74.0,94.3,"[63, 129]",
+p3_lineage_y_any_informative_train,lineage,y_any,informative,train,215,1.0018,1751,0,True,0.728,74.0,91.0,"[62, 122]",
+p3_lineage_y_any_normal_full,lineage,y_any,normal,full,289,1.0027,1869,0,True,,,,,
+p3_lineage_y_any_normal_train,lineage,y_any,normal,train,215,1.0017,2107,0,True,0.714,74.0,93.3,"[65, 124]",
+p3_lineage_y_design_normal_full,lineage,y_design,normal,full,88,1.0014,2146,0,True,,,,,
+p3_lineage_y_design_normal_train,lineage,y_design,normal,train,65,1.0015,1989,0,True,0.605,23.0,18.2,"[7, 32]",
+p3_lineage_y_label_normal_full,lineage,y_label,normal,full,49,1.0032,1928,0,True,,,,,
+p3_lineage_y_label_normal_train,lineage,y_label,normal,train,38,1.0026,2375,0,True,0.61,11.0,22.5,"[10, 40]",
+p3_network_y_any_normal_train,network,y_any,normal,train,215,1.0062,403,0,True,0.742,74.0,106.9,"[74, 148]","[0.493, 0.632, 0.759]"
+p3_network_y_any_normal_train_crossedges,network,y_any,normal,train,215,1.0059,558,0,True,0.747,74.0,103.2,"[72, 146]","[0.212, 0.455, 0.708]"

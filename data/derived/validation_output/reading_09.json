@@ -1,0 +1,183 @@
+[
+  {
+    "k_number": "K211606",
+    "trade_name": "Mariner Deformity System",
+    "product_codes": ["NKB", "KWQ", "KWP"],
+    "predicates": [
+      {"number": "K160902", "role": "primary"},
+      {"number": "K191648", "role": "additional"},
+      {"number": "K122571", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V ELI, ASTM F136)", "CoCr (Co-28Cr-6Mo ASTM F1537 / Co-35Ni-20Cr-10Mo ASTM F562)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F1717"],
+    "differences": "Deformity system adds implants/instruments (pre-contoured/constrained rods, uni-planar and fenestrated screws, hooks, lateral connectors, PSO/iliac fixation instruments) expanding the Mariner platform for adult deformity; otherwise identical/similar to cited predicates",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K211903",
+    "trade_name": "Shoreline Threaded TruProfile® Plate",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K202064", "role": "primary"},
+      {"number": "K190885", "role": "additional"},
+      {"number": "K173521", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V ELI, ASTM F136)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F1717"],
+    "differences": "Differ only in design details and not functionality; same conditions treated, precautions, and contraindications",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K213456",
+    "trade_name": "Xenco Medical Multilevel CerviKit",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K160702", "role": "primary"},
+      {"number": "K080646", "role": "additional"},
+      {"number": "K160313", "role": "reference"},
+      {"number": "K191074", "role": "reference"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V ELI, ASTM F136)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F1717"],
+    "differences": "Plate incorporates graft windows on longitudinal centerline for intraoperative visualization and screw fixation of bone graft; otherwise same principles of operation, technology, materials, indications for use",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K213470",
+    "trade_name": "PERLA® TL Posterior Osteosynthesis System",
+    "product_codes": ["NKB", "KWP"],
+    "predicates": [
+      {"number": "K203506", "role": "primary"},
+      {"number": "K203222", "role": "additional"},
+      {"number": "K193396", "role": "additional"},
+      {"number": "K172101", "role": "additional"},
+      {"number": "K130646", "role": "additional"},
+      {"number": "K013823", "role": "additional"},
+      {"number": "K091291", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (ASTM F136)", "CoCr (ASTM F1537)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F1717-18"],
+    "differences": "Product line extension adding cannulated fenestrated sagittal screws in various sizes/designs; not for use with bone cement or in poor bone quality patients",
+    "confidence": "high",
+    "note": "K013823 and K091291 both cited for the same predicate device (XIA 3 Spinal System, Stryker Spine)"
+  },
+  {
+    "k_number": "K213980",
+    "trade_name": "Peridot Spinal Interbody System",
+    "product_codes": ["ODP", "MAX"],
+    "predicates": [
+      {"number": "K192026", "role": "primary"},
+      {"number": "K202872", "role": "additional"},
+      {"number": "K163491", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["PEEK (ASTM F2026)", "Tantalum marker (ASTM F560)", "titanium alloy (cage holders, ASTM F136)"],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "Combines two prior clearances (K192026, K202872) into one system; same design, material, scientific technology and indications for use as predicates; no new performance testing performed",
+    "confidence": "high",
+    "note": "Additional Predicate line lists both K202872 and K163491 together under one heading; performance testing relies entirely on the cited predicates' prior test data"
+  },
+  {
+    "k_number": "K220843",
+    "trade_name": "OAKTREE Anterior Lumbar Plate and Screw System",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K211932", "role": "primary"},
+      {"number": "K192481", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V ELI, ASTM F136)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F1717-18"],
+    "differences": "Same drawings, material, manufacturing process, and manufacturer (L&K BIOMED) as primary predicate K211932; only ownership of drawings and model/part numbers changed",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K221028",
+    "trade_name": "SURGIVISIO Device",
+    "product_codes": ["OLO"],
+    "predicates": [
+      {"number": "K141941", "role": "primary"},
+      {"number": "K182848", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": [],
+    "clinical_data": "none",
+    "standards": ["ISO 10993"],
+    "differences": "No new technological characteristics compared to predicates; freehand navigation feature compared to Stryker SpineMap 3D Navigation System (K141941, primary) and robotic guidance feature compared to ROSA ONE Spine application (K182848)",
+    "confidence": "high",
+    "note": "K182848 is described as the predicate for the robotic guidance feature but is not explicitly labeled primary/additional/secondary in the text; also cites IEC 62304 and IEC 60601-1/60601-1-1, which are outside the standards list requested"
+  },
+  {
+    "k_number": "K221049",
+    "trade_name": "Zavation VariSync Plate System & VariSync Spacer System",
+    "product_codes": ["OVE", "ODP", "KWQ"],
+    "predicates": [
+      {"number": "K202305", "role": "primary"},
+      {"number": "K181244", "role": "primary"},
+      {"number": "K142218", "role": "additional"},
+      {"number": "K190885", "role": "additional"},
+      {"number": "K202398", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["PEEK (Zeniva ZA-500 or Magnolia PEEK, ASTM F2026)", "Tantalum marker (ASTM F560)", "titanium alloy (ASTM F136)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F2077", "ASTM F2267", "ASTM F1717"],
+    "differences": "Same technological characteristics as predicates: similar heights, widths, lengths, fixation method and intended use",
+    "confidence": "high",
+    "note": "'(181244)' printed without K prefix, repaired to K181244 (Zavation Cervical Plate System), listed as a second 'Primary' predicate alongside K202305"
+  },
+  {
+    "k_number": "K222004",
+    "trade_name": "INTEGRATE™-C Interbody Fusion System",
+    "product_codes": ["ODP"],
+    "predicates": [
+      {"number": "K173030", "role": "primary"},
+      {"number": "K133784", "role": "additional"},
+      {"number": "K172484", "role": "additional"},
+      {"number": "K191581", "role": "reference"}
+    ],
+    "predicate_names": [],
+    "materials": ["PEEK (hydroxyapatite impregnated, ASTM F2026 & F1185)", "HA coating (hydroxyapatite impregnated, monolithic porous)", "Tantalum (ASTM F560)"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F2077", "ASTM F2267", "ASTM F1147", "ASTM F1160", "ASTM F1044"],
+    "differences": "Differences in material composition (monolithic HA-impregnated PEEK with porous regions derived directly from implant body, not sintered/additive coating) mitigated by mechanical and biocompatibility testing",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K223412",
+    "trade_name": "LumiVy™ Lumbar IBF System (LumiVy™ NanoVy™ Ti Lumbar IBF System)",
+    "product_codes": ["MAX"],
+    "predicates": [
+      {"number": "K212930", "role": "primary"},
+      {"number": "K200879", "role": "additional"},
+      {"number": "K193636", "role": "additional"},
+      {"number": "K192132", "role": "additional"},
+      {"number": "K181079", "role": "additional"},
+      {"number": "K173606", "role": "additional"},
+      {"number": "K173260", "role": "additional"},
+      {"number": "K142488", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": ["PEEK Optima LT1 / LT1-HA", "Tantalum markers", "titanium alloy (bone screws)", "CP Titanium coating"],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "Subject NanoVy Ti device differs from primary predicate in terms of CP titanium coating; no additional testing performed",
+    "confidence": "high",
+    "note": "Secondary/additional predicate is described as one device family (SeaSpine NanoMetalene Spacer System) cited under seven K numbers (K200879, K193636, K192132, K181079, K173606, K173260, K142488); document calls K212930 'primary' and the NanoMetalene group 'secondary predicate'"
+  }
+]

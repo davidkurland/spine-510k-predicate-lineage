@@ -1,0 +1,23 @@
+outcome,variant,rule,flagged_pct,caught,recalls,sens_pct,sens_lo,sens_hi,rr,rr_lo,rr_hi
+y_any,main,>= 1 complaint report in prior 12 months,9.7,25,69,36.2,29.5,46.7,5.26,4.07,10.0
+y_any,main,Model top 10%: base,10.0,26,69,37.7,29.6,54.6,5.44,4.04,13.68
+y_any,main,Model top 10%: base + device complaints,10.0,32,69,46.4,38.3,55.6,7.75,6.17,13.92
+y_any,main,Model top 20%: base,20.0,37,69,53.6,44.7,67.9,4.62,3.5,11.37
+y_any,main,Model top 20%: base + device complaints,20.2,50,69,72.5,59.1,87.3,10.36,6.13,33.5
+y_any,batch,>= 1 complaint report in prior 12 months,9.7,25,69,36.2,29.5,46.7,5.27,4.08,10.08
+y_any,batch,Model top 10%: base + device complaints,10.3,32,69,46.4,38.3,55.6,7.56,6.05,13.39
+y_any,batch,Model top 20%: base + device complaints,20.0,46,69,66.7,55.6,78.7,8.0,5.59,16.05
+y_any,retro,>= 1 complaint report in prior 12 months,9.7,25,69,36.2,29.5,46.7,5.28,4.09,10.11
+y_any,retro,Model top 10%: base + device complaints,10.2,35,69,50.7,44.7,64.0,9.02,7.05,21.36
+y_any,retro,Model top 20%: base + device complaints,20.0,45,69,65.2,54.7,76.7,7.5,5.47,15.02
+y_clin_read,main,>= 1 complaint report in prior 12 months,9.7,17,50,34.0,23.9,58.1,4.77,3.15,15.87
+y_clin_read,main,Model top 10%: base,10.0,20,50,40.0,27.5,62.5,5.99,3.89,18.28
+y_clin_read,main,Model top 10%: base + device complaints,10.1,26,50,52.0,32.4,78.1,9.68,4.99,37.58
+y_clin_read,main,Model top 20%: base,20.3,28,50,56.0,40.6,75.0,5.01,3.04,14.48
+y_clin_read,main,Model top 20%: base + device complaints,20.0,35,50,70.0,50.0,92.3,9.33,4.75,48.46
+y_clin_read,batch,>= 1 complaint report in prior 12 months,9.7,17,50,34.0,23.9,58.1,4.78,3.16,15.94
+y_clin_read,batch,Model top 10%: base + device complaints,10.0,27,50,54.0,33.6,81.8,10.56,5.35,50.19
+y_clin_read,batch,Model top 20%: base + device complaints,20.0,34,50,68.0,47.2,92.3,8.5,4.09,48.05
+y_clin_read,retro,>= 1 complaint report in prior 12 months,9.7,17,50,34.0,23.9,58.1,4.79,3.17,15.97
+y_clin_read,retro,Model top 10%: base + device complaints,10.0,26,50,52.0,33.6,81.8,9.75,5.31,50.78
+y_clin_read,retro,Model top 20%: base + device complaints,20.0,35,50,70.0,48.3,94.1,9.32,4.24,64.16

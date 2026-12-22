@@ -1,0 +1,161 @@
+[
+  {
+    "k_number": "K040096",
+    "trade_name": "Tandem Spinous Process Plate System",
+    "product_codes": ["KWP"],
+    "predicates": [],
+    "predicate_names": [
+      {"name": "Meurig-Williams Plate", "applicant": ""}
+    ],
+    "materials": [],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "not stated",
+    "confidence": "moderate",
+    "note": "Predicate device section is explicit but names only one device by trade name (Meurig-Williams Plate) with no K number given; no materials or test standards stated in text."
+  },
+  {
+    "k_number": "K040583",
+    "trade_name": "CD HORIZON Spinal System (modification: additional 6.35mm titanium components)",
+    "product_codes": ["MNI", "MNH", "NKB", "KWP", "KWQ"],
+    "predicates": [],
+    "predicate_names": [
+      {"name": "CD HORIZON Spinal System", "applicant": "Medtronic Sofamor Danek, Inc."}
+    ],
+    "materials": ["titanium"],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "Addition of 6.35mm titanium components to the existing CD HORIZON Spinal System",
+    "confidence": "low",
+    "note": "Summary states device documentation 'demonstrated the CD HORIZON Spinal System to be substantially equivalent to itself' (self-equivalence); no predicate K number is cited. Text also lists compatible/history components by name only with no K numbers (TSRH, GDLH, LIBERTY, DYNALOK PLUS, Multi-Axial rods/screws, VERTEX Reconstruction System) - not entered as predicates since no number or explicit predicate role given."
+  },
+  {
+    "k_number": "K041722",
+    "trade_name": "VBR Spinal System",
+    "product_codes": ["MQP"],
+    "predicates": [
+      {"number": "K030833", "role": "predicate"},
+      {"number": "K031635", "role": "predicate"},
+      {"number": "K990148", "role": "predicate"},
+      {"number": "K020522", "role": "predicate"},
+      {"number": "K023835", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["carbon-fiber reinforced polymer"],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "Additional components in various sizes and footprints added to existing VBR Spinal System line; indications for use same as DePuy AcroMed VBR System",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K050861",
+    "trade_name": "PEEK CAS",
+    "product_codes": ["MQP"],
+    "predicates": [
+      {"number": "K040928", "role": "predicate"},
+      {"number": "K040168", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["PEEK"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM E-2026", "ASTM F-560"],
+    "differences": "not stated explicitly; text states equivalence based on same indications, intended use, similarity in materials of construction, and equivalent biomechanical performance",
+    "confidence": "high",
+    "note": "Repaired 'K040 168' (OCR-inserted space) to K040168 for the Interpore Cross NEXUS predicate."
+  },
+  {
+    "k_number": "K051959",
+    "trade_name": "SOLAS Spinal System",
+    "product_codes": ["MNJ", "MNH", "KWQ"],
+    "predicates": [],
+    "predicate_names": [],
+    "materials": ["titanium alloy"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F136"],
+    "differences": "not stated",
+    "confidence": "low",
+    "note": "No predicate device section with names or K numbers appears in this excerpt (text jumps from device description/risks to the FDA decision letter); likely a truncated excerpt missing the predicate list."
+  },
+  {
+    "k_number": "K052546",
+    "trade_name": "AEGIS Anterior Lumbar Plate System",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K972718", "role": "predicate"},
+      {"number": "K013665", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F-136"],
+    "differences": "not stated",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K052552",
+    "trade_name": "Hybrid Anterior Cervical Plate System",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K013877", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F-136"],
+    "differences": "not stated",
+    "confidence": "high",
+    "note": "Repaired 'K01 3877' (OCR-inserted space) to K013877 for the SLIM-LOC Anterior Cervical Plate System predicate."
+  },
+  {
+    "k_number": "K052734",
+    "trade_name": "VERTEX Reconstruction System",
+    "product_codes": ["KWP", "MNI"],
+    "predicates": [
+      {"number": "K052402", "role": "history"},
+      {"number": "K052180", "role": "history"},
+      {"number": "K042498", "role": "history"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy", "Nitinol (shape memory alloy, retaining ring only)"],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "Addition of KEEL Plate to system; expanded use of VERTEX M6 Set Screws to include the occiput; correction of a clerical error related to 4.0mm and 4.5mm cortical screws",
+    "confidence": "high",
+    "note": "K052402, K052180, and K042498 are prior clearances of the same VERTEX system's components, cited as 'previously cleared' - treated as history rather than predicate comparisons; text says risk analysis (not clinical data) supported equivalence."
+  },
+  {
+    "k_number": "K053573",
+    "trade_name": "GSS Pedicle Screw System",
+    "product_codes": ["MNH", "MNI"],
+    "predicates": [
+      {"number": "K001668", "role": "predicate"},
+      {"number": "K031585", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy"],
+    "clinical_data": "unclear",
+    "standards": ["ASTM F1717"],
+    "differences": "not stated",
+    "confidence": "high",
+    "note": "Repaired 'KO01668' (letter O for digit 0) to K001668 (Global Spinal Fixation System); repaired 'K03 1585' (OCR-inserted space) to K031585 (OPTIMA Spinal System)."
+  },
+  {
+    "k_number": "K060442",
+    "trade_name": "Pyrenees Cervical Plate System",
+    "product_codes": ["KWQ"],
+    "predicates": [],
+    "predicate_names": [
+      {"name": "Cervical Spine Locking Plate System", "applicant": "Synthes"},
+      {"name": "Tectonic Cervical Plate System", "applicant": "K2M, LLC"},
+      {"name": "PEAK Anterior Cervical Plate System", "applicant": "DePuy Acromed"}
+    ],
+    "materials": ["titanium (commercially pure titanium and titanium alloy)"],
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "No significant differences stated; device described as substantially equivalent to other listed devices in design, function, material and intended use",
+    "confidence": "moderate",
+    "note": "Explicit predicate section lists three devices by trade name/applicant only; no K numbers given in text for any of them. Text mentions materials conform to 'ASTM and ISO standards' generically without citing specific standard numbers."
+  }
+]

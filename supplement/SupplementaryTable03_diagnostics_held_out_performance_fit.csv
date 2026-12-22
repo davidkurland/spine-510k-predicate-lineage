@@ -1,0 +1,11 @@
+Model,Outcome,Prior,Fit on,Events,Max R-hat,Min bulk ESS,Divergences,Held-out AUC,"Expected held-out recalls (90% interval), observed 74"
+Baseline,All recalls,default,pre-2020,215,1.004,"1,235",0,0.719,94.9 (66-128)
+Lineage,All recalls,Normal,pre-2020,215,1.002,"2,107",0,0.714,93.3 (65-124)
+Lineage,All recalls,Horseshoe,pre-2020,215,1.003,"1,539",0,0.720,94.3 (63-129)
+Lineage,All recalls,Literature,pre-2020,215,1.002,"1,751",0,0.728,91.0 (62-122)
+"Network, all links",All recalls,Normal,pre-2020,215,1.006,403,0,0.742,106.9 (74-148)
+"Network, other-company links",All recalls,Normal,pre-2020,215,1.006,558,0,0.747,103.2 (72-146)
+Lineage,All recalls,Normal,all,289,1.003,"1,869",0,,
+Lineage,All recalls,Horseshoe,all,289,1.003,"1,532",0,,
+Lineage,Design recalls,Normal,all,88,1.001,"2,146",0,,
+Lineage,Labeling recalls,Normal,all,49,1.003,"1,928",0,,

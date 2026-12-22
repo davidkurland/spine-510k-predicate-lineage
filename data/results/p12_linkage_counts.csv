@@ -1,0 +1,6 @@
+step,n
+openFDA device recall records pulled,59222
+recall records listing at least one 510(k) number,38681
+applicant names searched in FDA firm records,670
+matched at high or medium confidence (used),427
+matched at low confidence (not used),243

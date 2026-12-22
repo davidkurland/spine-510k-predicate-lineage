@@ -1,0 +1,7 @@
+rule,clearances,recalls_y1_5,flagged,flagged_pct,caught,sens_pct,sens_lo,sens_hi,risk_flag_pct,risk_unflag_pct,rr,rr_lo,rr_hi,per_extra
+FDA draft rule (design-recalled predicate),1158,45,78,6.7,5,11.1,0.0,28.6,6.4,3.7,1.73,0.0,4.56,36.9
+>=1 complaint report in first year,1158,45,115,9.9,6,13.3,0.0,26.7,5.2,3.7,1.4,0.0,2.8,67.7
+>=3 complaint reports in first year,1158,45,45,3.9,2,4.4,0.0,15.0,4.4,3.9,1.15,0.0,3.91,172.1
+"Maker's 3-year recalls, same flag rate as >=1 complaint",1158,45,115,9.9,13,28.9,12.5,42.9,11.3,3.1,3.68,1.34,6.38,12.1
+FDA rule or >=1 early complaint,1158,45,187,16.1,9,20.0,0.0,35.7,4.8,3.7,1.3,0.0,2.75,90.5
+Maker's record (top 6.6%) or >=1 early complaint,1158,45,177,15.3,14,31.1,0.0,36.4,7.9,3.2,2.5,0.0,3.11,21.1

@@ -1,0 +1,90 @@
+{
+ "model": "base",
+ "outcome": "y_label",
+ "prior": "default",
+ "split": "train",
+ "n_rows": 18954,
+ "events": 38,
+ "diagnostics": {
+  "max_rhat": 1.0015996604507742,
+  "min_ess_bulk": 1827.555148146405,
+  "divergences": 0,
+  "pass": true
+ },
+ "sigma_company": [
+  0.356,
+  0.83,
+  1.481
+ ],
+ "test": {
+  "auc": 0.724,
+  "observed": 11,
+  "expected": 23.4,
+  "expected_90": [
+   9,
+   42
+  ],
+  "deciles": [
+   {
+    "dec": 0,
+    "expected": 0.5,
+    "observed": 0,
+    "n": 2129
+   },
+   {
+    "dec": 1,
+    "expected": 1.0,
+    "observed": 0,
+    "n": 2023
+   },
+   {
+    "dec": 2,
+    "expected": 1.37,
+    "observed": 1,
+    "n": 2076
+   },
+   {
+    "dec": 3,
+    "expected": 1.58,
+    "observed": 0,
+    "n": 2078
+   },
+   {
+    "dec": 4,
+    "expected": 1.85,
+    "observed": 1,
+    "n": 2074
+   },
+   {
+    "dec": 5,
+    "expected": 2.19,
+    "observed": 1,
+    "n": 2074
+   },
+   {
+    "dec": 6,
+    "expected": 2.51,
+    "observed": 1,
+    "n": 2083
+   },
+   {
+    "dec": 7,
+    "expected": 2.82,
+    "observed": 2,
+    "n": 2071
+   },
+   {
+    "dec": 8,
+    "expected": 3.65,
+    "observed": 2,
+    "n": 2077
+   },
+   {
+    "dec": 9,
+    "expected": 5.87,
+    "observed": 3,
+    "n": 2072
+   }
+  ]
+ }
+}

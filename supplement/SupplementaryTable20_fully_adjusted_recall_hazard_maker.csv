@@ -1,0 +1,11 @@
+Term,All first recalls,Separate first recalls
+Predicate with a prior design recall,2.00 (1.29-3.03),1.53 (0.94-2.45)
+Predicate with another prior recall,1.36 (0.92-1.99),1.23 (0.81-1.85)
+Predicate recalled only after clearance,1.88 (1.29-2.72),0.91 (0.55-1.44)
+"Maker's recall events, prior 3 years",1.32 (1.12-1.55),1.32 (1.12-1.57)
+"Complaint reports on the device, prior 12 months",1.65 (1.43-1.87),1.69 (1.47-1.94)
+"Form 483 citations, prior 5 years",1.01 (0.84-1.23),0.95 (0.77-1.17)
+Predicate popularity,0.94 (0.78-1.11),1.05 (0.87-1.26)
+GUDID identifiers,1.15 (1.03-1.28),1.15 (1.03-1.29)
+No GUDID listing,1.73 (1.00-3.06),1.67 (0.94-3.00)
+"Parent's spine recall events, prior 5 years",1.07 (0.86-1.33),1.00 (0.81-1.25)

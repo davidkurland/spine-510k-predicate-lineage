@@ -1,0 +1,5 @@
+group,clearances,device_years,first_recalls,joint,nonjoint,design,per_1000_dy,nonjoint_per_1000_dy
+design recall before (FDA rule),237,2138.7,36,6,30,9,16.8,14.0
+never recalled,2464,25471.9,129,0,129,38,5.1,5.1
+"recalled before, not design",553,5614.8,45,5,40,13,8.0,7.1
+recalled only after clearance,419,4640.5,79,37,42,28,17.0,9.1

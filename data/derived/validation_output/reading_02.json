@@ -1,0 +1,156 @@
+[
+  {
+    "k_number": "K010466",
+    "trade_name": "Tether ACFS",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K970048", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy"],
+    "clinical_data": "none",
+    "standards": [],
+    "differences": "not stated beyond static/fatigue mechanical testing of stiffness, strength, and fatigue life",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K010576",
+    "trade_name": "Monarch Spine System",
+    "product_codes": ["KWP", "MNH", "MNI"],
+    "predicates": [
+      {"number": "K981274", "role": "predicate"},
+      {"number": "K981714", "role": "predicate"},
+      {"number": "K955348", "role": "predicate"},
+      {"number": "K983583", "role": "predicate"},
+      {"number": "K980485", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (ASTM F136)"],
+    "clinical_data": "none",
+    "standards": [],
+    "differences": "combines plate-based and rod-based components drawn from predicate systems (TiMX Low Back, Moss Miami, ISOLA); Dual Rod Connectors allow connection to other DePuy AcroMed rod diameters (4.75mm, 5.5mm, 6.35mm)",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K012175",
+    "trade_name": "PASS Spinal System Sacral Plate",
+    "product_codes": ["MNI"],
+    "predicates": [
+      {"number": "K001024", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V, ASTM F136)"],
+    "clinical_data": "none",
+    "standards": [],
+    "differences": "Sacral Plate component is attached by two additional screws rather than directly to the vertebrae; uses same polyaxial screw mechanism as the predicate",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K013829",
+    "trade_name": "TOWNLEY Transfacetpedicular Screw Fixation System",
+    "product_codes": ["MRW"],
+    "predicates": [],
+    "predicate_names": [
+      {"name": "TOWNLEY Transfacetpedicular Screw Fixation System", "applicant": "Medtronic Sofamor Danek USA, Inc."}
+    ],
+    "materials": ["stainless steel", "titanium"],
+    "clinical_data": "none",
+    "standards": [],
+    "differences": "adds a 4.0mm titanium cortical bone screw to the system",
+    "confidence": "low",
+    "note": "Summary states the device is 'substantially equivalent to itself' (own prior clearance); no predicate K number appears anywhere in the text. Own device name added to predicate_names per convention for self-comparison cases."
+  },
+  {
+    "k_number": "K014090",
+    "trade_name": "Endius Spinal Fixation System",
+    "product_codes": ["KWP", "MNH", "MNI"],
+    "predicates": [],
+    "predicate_names": [
+      {"name": "TriFix Spinal System", "applicant": "Endius, Inc."}
+    ],
+    "materials": ["titanium (ASTM F136)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F1717"],
+    "differences": "comparison table shows identical indications, labeling, and packaging/sterilization; predicate TriFix Spinal System is stainless steel or titanium vs subject device titanium only; both comply with ASTM F1717 biomechanical testing",
+    "confidence": "moderate",
+    "note": "Predicate named (TriFix Spinal System) without a K number anywhere in the text."
+  },
+  {
+    "k_number": "K020155",
+    "trade_name": "DYNA-LOK CLASSIC Spinal System",
+    "product_codes": ["KWP", "KWQ", "MNH", "MNI"],
+    "predicates": [],
+    "predicate_names": [],
+    "materials": ["stainless steel (ASTM F138, ISO 5832-1/9)", "titanium alloy (ASTM F136, ISO 5832-3)"],
+    "clinical_data": "none",
+    "standards": [],
+    "differences": "not stated; only a Risk Analysis is mentioned as safety testing",
+    "confidence": "low",
+    "note": "No 'Substantial Equivalence' section naming a predicate or K number appears in the available text; the document mentions compatibility/use in conjunction with the TSRH, CD HORIZON, and TENOR Spinal Systems, but these are not identified as predicates and no K numbers are given for them."
+  },
+  {
+    "k_number": "K020196",
+    "trade_name": "Silhouette Spinal Fixation System",
+    "product_codes": ["MNH", "MNI", "KWP"],
+    "predicates": [
+      {"number": "K980288", "role": "predicate"},
+      {"number": "K992276", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (Ti-6Al-4V, ASTM F-136)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F1717"],
+    "differences": "mechanical testing (ASTM 1717-96) of new Variable Angle Offset Connector and Axial Connector showed properties comparable to the previously cleared Silhouette components",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "k_number": "K021106",
+    "trade_name": "TSRH Spinal System",
+    "product_codes": ["MNH", "MNI", "KWP", "KWQ"],
+    "predicates": [
+      {"number": "K014076", "role": "history"}
+    ],
+    "predicate_names": [],
+    "materials": ["stainless steel (ASTM F138, ISO 5832-1/9)", "titanium alloy (ASTM F136, ISO 5832-3)"],
+    "clinical_data": "none",
+    "standards": [],
+    "differences": "adds rods that are physically identical to rods already cleared in the TSRH Spinal System (K014076)",
+    "confidence": "high",
+    "note": "Own prior clearance (K014076) is cited as the basis for the new rods and is treated as history rather than a separate predicate; the summary elsewhere states the device is equivalent to 'the TSRH Spinal System manufactured by Medtronic Sofamor Danek' without a further number."
+  },
+  {
+    "k_number": "K024326",
+    "trade_name": "Ant-Cer Dynamic Anterior Cervical Plate System",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K990005", "role": "primary"},
+      {"number": "K013979", "role": "primary"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium alloy (ASTM F-136)"],
+    "clinical_data": "none",
+    "standards": ["ASTM F1717"],
+    "differences": "dynamic plate design allows uni-directional axial movement for postoperative load sharing between plate and graft, a design modification of the predicate SC-AcuFix system",
+    "confidence": "high",
+    "note": "Header field reads 'PREDICATE DEVICE / Primary' followed by the SC-AcuFix Anterior Cervical Plate System (K990005 and K013979); both numbers are listed together as the primary predicate without further distinction."
+  },
+  {
+    "k_number": "K030866",
+    "trade_name": "Synthes Anterior CSLP System",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K945700", "role": "history"}
+    ],
+    "predicate_names": [],
+    "materials": ["titanium"],
+    "clinical_data": "none",
+    "standards": [],
+    "differences": "not clearly stated; text says components are 'equivalent to components of previously cleared spinal systems' without naming them, beyond noting the device was formerly marketed as part of the Synthes Anterior Cervical Vertebrae Plate System (K945700)",
+    "confidence": "moderate",
+    "note": "K945700 is cited as the prior clearance under which this device was formerly marketed (name/history lineage), not a separately named predicate; the summary's 'previously cleared spinal systems' equivalence claim gives no additional names or numbers."
+  }
+]

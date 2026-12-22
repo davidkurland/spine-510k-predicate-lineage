@@ -1,0 +1,155 @@
+[
+  {
+    "k_number": "K060665",
+    "trade_name": "XPand Radiolucent Corpectomy Spacer",
+    "product_codes": ["MQP"],
+    "predicates": [
+      {"number": "K050850", "role": "primary"},
+      {"number": "K040284", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": "radiolucent polymer, titanium alloy, tantalum (ASTM F2026, F136, F1295, F560)",
+    "clinical_data": "unclear",
+    "standards": ["ASTM F2026", "ASTM F136", "ASTM F1295", "ASTM F560", "FDA Guidance for Spinal System 510(k)s (May 3, 2004)"],
+    "differences": "material changed from metal (predicate K050850) to radiolucent polymer",
+    "confidence": "high",
+    "note": "Predicates section explicitly lists K050850 as 'the predicate' in basis-for-SE paragraph (primary) and K040284 as second listed predicate device (additional)."
+  },
+  {
+    "k_number": "K061385",
+    "trade_name": "OSStaple Staple System",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K062181", "role": "predicate"},
+      {"number": "K021039", "role": "predicate"},
+      {"number": "K023203", "role": "history"},
+      {"number": "K023486", "role": "history"},
+      {"number": "K023488", "role": "history"}
+    ],
+    "predicate_names": [],
+    "materials": "Nitinol (shape memory alloy)",
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "additional indications added (use in cervical fusion procedures with traditional rigid fixation); no device modification",
+    "confidence": "high",
+    "note": "K062181 (Medicrea C-JAWS) and K021039 (DePuy BOWTI) named together as SE predicates with no rank ('predicate'). K023203/K023486/K023488 are the OSSforce Controller's own prior 510(k) clearances (orthopedic/maxillofacial/craniofacial uses) mentioned only as prior clearance history for that component, coded 'history'; not predicates for the staple device itself. Subject's own number K061385 excluded per rule."
+  },
+  {
+    "k_number": "K061576",
+    "trade_name": "Quantum Vertebral Body Replacement System",
+    "product_codes": ["MQP"],
+    "predicates": [],
+    "predicate_names": [
+      {"name": "Quantum Vertebral Body Replacement", "applicant": "Quantum Orthopedics, Inc."}
+    ],
+    "materials": "titanium, polyetheretherketone (PEEK)",
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "not stated (Special 510(k); device description implies minor/no substantive change from prior cleared Quantum VBR)",
+    "confidence": "moderate",
+    "note": "Predicate device section states device is SE to 'the previously cleared Quantum Vertebral Body Replacement' but no K number is given anywhere in the OCR text for this prior clearance; treated as self/own-prior device in predicate_names rather than numbered predicate."
+  },
+  {
+    "k_number": "K072436",
+    "trade_name": "MEGA Spine System",
+    "product_codes": ["MNI"],
+    "predicates": [
+      {"number": "K001668", "role": "predicate"},
+      {"number": "K031585", "role": "predicate"}
+    ],
+    "predicate_names": [],
+    "materials": "titanium alloy (Ti-6Al-4V ELI, ASTM F136)",
+    "clinical_data": "unclear",
+    "standards": ["ASTM F1717"],
+    "differences": "none specifically stated beyond general equivalence claim",
+    "confidence": "high",
+    "note": "K001668 (Global Spinal Fixation System) and K031585 (OPTIMA Spinal System) both named together as predicates with no stated rank."
+  },
+  {
+    "k_number": "K081548",
+    "trade_name": "SCIENT'X Anterior Buttress Plate",
+    "product_codes": ["KWQ"],
+    "predicates": [],
+    "predicate_names": [],
+    "materials": "titanium (plate), PEEK (buttress)",
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "not stated",
+    "confidence": "low",
+    "note": "Summary states device 'was shown to be substantially equivalent to the predicate devices' but no predicate names or K numbers appear anywhere in the available OCR text; likely omitted/truncated in this excerpt."
+  },
+  {
+    "k_number": "K081631",
+    "trade_name": "Posterior Lumbar System Multi-Axial Screws - DESCO (Sintea Biotech)",
+    "product_codes": ["KWP", "KWQ", "MNI", "MNH"],
+    "predicates": [
+      {"number": "K020085", "role": "primary"},
+      {"number": "K043355", "role": "additional"}
+    ],
+    "predicate_names": [],
+    "materials": "not stated in available text",
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "modification to predicate: locking cap threads modified and additional size-diameter screws added to the already-cleared Posterior Lumbar System",
+    "confidence": "high",
+    "note": "Special 510(k): text explicitly calls Sintea's own prior device K020085 'the predicate device to which we are claiming equivalence' (primary); separately claims equivalence to Sintea's Multi-Axial Screws System K043355 (additional) for device description/performance/materials. Product codes combine those listed in the summary (KWP, KWQ, MNI) and decision letter (MNI, MNH, KWP)."
+  },
+  {
+    "k_number": "K082926",
+    "trade_name": "Zuma (Interbody Fusion Device / Vertebral Body Replacement Device)",
+    "product_codes": ["MAX", "MQP", "OVD"],
+    "predicates": [],
+    "predicate_names": [],
+    "materials": "polyetheretherketone (PEEK), titanium",
+    "clinical_data": "none",
+    "standards": [],
+    "differences": "not stated",
+    "confidence": "low",
+    "note": "Text states device was 'shown to be substantially equivalent to predicate devices' with no names or K numbers given in available OCR text. Explicit statement: 'Clinical data was not required for this device.' Product code discrepancy: 510(k) summary lists MAX/MQP; corrected decision letter lists OVD/MQP -- both recorded."
+  },
+  {
+    "k_number": "K083389",
+    "trade_name": "COALITION Spacer",
+    "product_codes": ["OVE"],
+    "predicates": [
+      {"number": "K072991", "role": "primary"}
+    ],
+    "predicate_names": [],
+    "materials": "radiolucent polymer, titanium alloy, tantalum markers (ASTM F2026, F136, F1295, F560)",
+    "clinical_data": "unclear",
+    "standards": ["ASTM F2026", "ASTM F136", "ASTM F1295", "ASTM F560", "Class II Special Controls Guidance Document: Intervertebral Fusion Device (June 12, 2007)"],
+    "differences": "not stated beyond general equivalence claim",
+    "confidence": "high",
+    "note": "Predicate(s) section names 'PATRIOT Cervical Spacer (Colonial ACDF Spacer) K072991 and other legally marketed devices.' The unnamed 'other legally marketed devices' phrase has no specific name given so not added to predicate_names."
+  },
+  {
+    "k_number": "K090415",
+    "trade_name": "Eminent Spine Fang Plate System",
+    "product_codes": ["KWQ"],
+    "predicates": [
+      {"number": "K010911", "role": "primary"}
+    ],
+    "predicate_names": [],
+    "materials": "not stated in available text (plate and screw; no material named)",
+    "clinical_data": "unclear",
+    "standards": [],
+    "differences": "not stated (mechanical test data cited as demonstrating equivalence, no specific differences described)",
+    "confidence": "high",
+    "note": "Predicate device field explicitly gives 'MacroPore OS Spinal System (K010911)' as the sole predicate."
+  },
+  {
+    "k_number": "K090424",
+    "trade_name": "DVX 5.5 Spinal System",
+    "product_codes": ["MNH"],
+    "predicates": [
+      {"number": "K080876", "role": "primary"}
+    ],
+    "predicate_names": [],
+    "materials": "not stated in available text (pedicle screws, locking cap, rod, cross-link; materials said to be 'same as' predicate but predicate's material not specified here)",
+    "clinical_data": "unclear",
+    "standards": ["ASTM F1717"],
+    "differences": "smaller/5.5 mm size version of the predicate DVX Spine System; retesting to ASTM F1717 performed for the size difference, otherwise no substantial differences",
+    "confidence": "high",
+    "note": "Text repeatedly and explicitly identifies 'the predicate DVX Spine System cleared under K080876' as the SE comparator; OCR shows standard as 'ASTM 1717-04', repaired here to ASTM F1717."
+  }
+]

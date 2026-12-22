@@ -1,0 +1,263 @@
+product_res_number,root_cause,true_cause,patient_impact,fda_design_agrees,confidence,rationale,product_code,recall_code_in_spine_set
+Z-2762-2026,Process change control,manufacturing,implant_failure,no,high,Firm cites manufacturing error causing polyaxial head to pop off screw during surgery.,NKB,True
+Z-1065-2025,Under Investigation by firm,unclear,implant_failure,no,low,Post-operative collapse complaints only; no cause stated.,MAX,True
+Z-0895-2026,Device Design,labeling,administrative,no,high,Labeling claims inconsistently present; a labeling issue rather than device failure.,MAX,True
+Z-0225-2015,Employee error,labeling,surgical_hazard,no,high,Laser marking on wrong side of handle could cause wrong insertion orientation.,MAX,True
+Z-1126-2019,Storage,unclear,surgical_hazard,no,low,Handles past calibration life in field; cause of lapse not described.,LXL,False
+Z-0605-2019,Under Investigation by firm,labeling,implant_failure,no,low,Surgical technique being updated to warn against misuse after cage fractures.,MAX,True
+Z-1038-2026,Under Investigation by firm,unclear,surgical_hazard,no,low,Handle unthreads from shaft per complaints; cause not stated.,MAX,True
+Z-2677-2014,Nonconforming Material/Component,supplier_component,implant_failure,no,high,Supplier made lock screw posts from stainless steel instead of specified titanium alloy.,NKB,True
+Z-1796-2009,Device Design,design,implant_failure,yes,medium,Complaints of instability and cover plate problems suggest performance limits of the design.,MAX,True
+Z-2672-2020,Process control,labeling,administrative,no,high,Screw laser etched with wrong length; marking error.,NKB,True
+Z-0921-2013,Employee error,manufacturing,sterility,no,high,Manufacturing residue on cervical screws; contamination with infection risk.,KWQ,True
+Z-1638-2022,Under Investigation by firm,manufacturing,surgical_hazard,no,high,Wrong screw could be packed in the package; wrong part assembled.,NKB,True
+Z-3034-2011,Other,unclear,surgical_hazard,no,low,Pull pins may disengage during compression; cause not stated.,MRW,True
+Z-1350-2018,Labeling Change Control,labeling,administrative,no,high,Implant size etched incorrectly; box label correct.,MAX,True
+Z-1749-2015,Unknown/Undetermined by firm,labeling,administrative,no,high,Screw tip marked 50 mm instead of 55 mm.,NKB,True
+Z-1475-2011,Employee error,labeling,administrative,no,high,IFU indications section contains incorrect statement about stand-alone use.,MQP,True
+Z-2959-2017,Device Design,unclear,unclear,no,low,States only nonconsistency with quality system requirements; no failure or cause given.,MNI,True
+Z-1324-2022,Labeling Change Control,labeling,administrative,no,high,Outer carton label does not match inner labels.,MAX,True
+Z-0034-2012,Component design/selection,design,surgical_hazard,yes,high,Handle torque depends on turning speed; inherent mechanism flaw.,FZS,False
+Z-0721-2020,Other,manufacturing,surgical_hazard,no,high,Trackers not made to specification risking navigation inaccuracy.,OLO,True
+Z-0104-2022,Process control,manufacturing,surgical_hazard,no,high,Units arrive with missing pins or disassembled; pins could enter surgical site.,OVE,True
+Z-1393-2016,Process design,manufacturing,surgical_hazard,no,low,Multiple lots with reduced strength suggest production lot problem; driver tip fractures.,KWP,True
+Z-2103-2013,Error in labeling,labeling,administrative,no,high,IFU contained statements that should have been removed before marketing.,ODP,True
+Z-0763-2010,Employee error,design,surgical_hazard,yes,medium,Extractor threaded tip fractures screw head; inherent tool function problem.,KWQ,True
+Z-0036-2013,Nonconforming Material/Component,manufacturing,surgical_hazard,no,medium,Gauge lines misplaced on caddy causing mismeasurement of screw length.,KWQ,True
+Z-3207-2011,Labeling Change Control,labeling,surgical_hazard,no,low,Labeling correction issued for locking cap that could not be loosened.,NKB,True
+Z-1693-2020,Employee error,manufacturing,surgical_hazard,no,high,Tracker incorrectly assembled affecting navigation accuracy.,OLO,True
+Z-0370-2010,Other,unclear,surgical_hazard,no,low,Cutter may jam during surgery; cause not stated.,NQP,True
+Z-2723-2011,Device Design,design,surgical_hazard,yes,high,Hex tip of driver prone to rounding in use.,HXX,False
+Z-1146-2015,Process control,manufacturing,implant_failure,no,high,Set screw out of specification.,NKB,True
+Z-3163-2024,Device Design,design,surgical_hazard,yes,high,Trial and inserter interface poorly; fit problem inherent to design.,MAX,True
+Z-0790-2019,Labeling Change Control,sterility_packaging,sterility,no,high,Packaging and sterilization method changed for risk of compromised sterilization.,MAX,True
+Z-1806-2013,Employee error,labeling,administrative,no,high,Implant etched with wrong lordosis angle; device label correct.,MAX,True
+Z-1418-2013,Labeling design,labeling,administrative,no,high,Directions for use not provided to every physician; label added pointing to website.,KWQ,True
+Z-0866-2019,Nonconforming Material/Component,manufacturing,surgical_hazard,no,high,Set screw fails to thread with tulip head due to manufacturing issue.,NKB,True
+Z-2603-2018,Employee error,labeling,administrative,no,high,Screw and data tag laser marked with wrong diameter.,NKB,True
+Z-1608-2011,Other,unclear,surgical_hazard,no,low,Anti-splay caps may not mate; cause not stated.,NKB,True
+Z-1973-2019,Process control,unclear,surgical_hazard,no,low,Driver may bind when advancing screw; cause not stated.,OVE,True
+Z-1440-2021,Packaging process control,manufacturing,surgical_hazard,no,medium,Small and large devices packed in swapped shelf boxes; packing mix-up.,MAX,True
+Z-1422-2008,Device Design,design,implant_failure,yes,high,Shear failure of cable component in dynamic stabilization device.,NQP,True
+Z-1217-2014,Mixed-up of materials/components,manufacturing,implant_failure,no,medium,Springs made of stainless steel rather than specified titanium alloy; no supplier named.,MNI,True
+Z-1698-2012,Reprocessing Controls,unclear,surgical_hazard,no,low,Inserters may break; no cause described.,MAX,True
+Z-0896-2013,Device Design,design,implant_failure,yes,medium,Set screw cracking at final tightening across multiple complaints.,KWP,True
+Z-2153-2017,Error in labeling,labeling,administrative,no,high,Screws engraved with larger size than actual.,KWQ,True
+Z-0400-2014,Process control,manufacturing,surgical_hazard,no,high,Driver tip oversized versus specification.,OVD,True
+Z-1976-2013,Other,unclear,implant_failure,no,low,Post-operative pin fracture reports; cause not stated.,KWP,True
+Z-0155-2009,Pending,unclear,administrative,no,low,Voluntary recall following FDA warning letter on quality system; no device failure described.,NKB,True
+Z-2793-2020,Process control,manufacturing,surgical_hazard,no,medium,Manufacturer calibration of navigation device incorrect.,OLO,True
+Z-0659-2013,Device Design,design,surgical_hazard,yes,medium,Inserter release knob hard to turn; complaints; directions revised as fix.,MAX,True
+Z-0812-2015,Labeling mix-ups,labeling,administrative,no,high,Product mislabeled.,MAX,True
+Z-2120-2012,Labeling False and Misleading,labeling,sterility,no,medium,Labeled ten year shelf life but packaging qualified for five years.,ODP,True
+Z-0074-2008,Device Design,design,implant_failure,yes,high,Cradle can detach from saddle under extreme rod manipulation.,KWP,True
+Z-2707-2020,Nonconforming Material/Component,manufacturing,surgical_hazard,no,medium,Camera characterization issue during manufacturing causes 6 mm navigation inaccuracy.,HAW,True
+Z-2859-2020,Nonconforming Material/Component,manufacturing,implant_failure,no,medium,Internal components made of stainless steel instead of cobalt chromium; no supplier named.,MAX,True
+Z-2363-2023,Under Investigation by firm,labeling,administrative,no,high,Incorrect laser marking on awl tip tap.,OLO,True
+Z-0241-2013,Error in labeling,labeling,administrative,no,high,Patient labels show wrong reference or lot numbers versus product label.,NQP,True
+Z-0823-2010,Process control,manufacturing,administrative,no,high,Screws anodized wrong color; process deviation.,NKB,True
+Z-0592-2017,Under Investigation by firm,unclear,implant_failure,no,low,Trend of post-operative set screw disengagement; cause not stated.,NKB,True
+Z-0846-2024,Process control,manufacturing,implant_failure,no,high,Wrong shank component used so screws are smaller than labeled.,NKB,True
+Z-3033-2011,Other,unclear,surgical_hazard,no,low,Pull pins may disengage during compression; cause not stated.,MRW,True
+Z-0050-2025,Software design,software,surgical_hazard,yes,high,Navigation software flips lateral images and omits slice spacing warning.,OLO,True
+Z-2086-2013,Equipment maintenance,manufacturing,surgical_hazard,no,high,Cannulation hole off-center at screw proximal end.,NKB,True
+Z-2823-2015,Labeling design,labeling,surgical_hazard,no,low,Use conditions raise chance of driver tip deformation; likely a use instruction fix.,OLO,True
+Z-1989-2015,Device Design,design,surgical_hazard,yes,high,Inadequate interference lets screw advance through plate at higher angulation.,KWQ,True
+Z-2759-2015,Device Design,design,administrative,yes,medium,Instruments distributed before design control activities were complete.,KWP,True
+Z-0752-2025,Nonconforming Material/Component,manufacturing,surgical_hazard,no,high,Manufacturing defects on locking caps prevent components from mating.,NKB,True
+Z-0967-2009,Nonconforming Material/Component,design,implant_failure,yes,medium,Dimensional specification itself stated incorrectly for rod system; specification error,NPQ,False
+Z-0978-2015,Component design/selection,design,surgical_hazard,yes,high,Sleeve bore undersized by design causing interference with awl and drill,OVD,True
+Z-0624-2014,Process change control,manufacturing,surgical_hazard,no,medium,Probes made and marked to wrong specification after a process change,HXB,False
+Z-1565-2014,Device Design,design,surgical_hazard,yes,high,Inserter cap and pin shear under impact; fragments may enter sterile field,MAX,True
+Z-0191-2008,Device Design,design,implant_failure,yes,medium,Screw shank separates from head during locking nut torquing,MNI,True
+Z-0967-2011,Packaging process control,labeling,administrative,no,high,Package insert contained incorrect information,,False
+Z-1823-2020,Employee error,design,implant_failure,yes,medium,Screw hole dimension out of range on engineering drawing; drawing error risks pullout,OVE,True
+Z-0827-2017,Error in labeling,labeling,administrative,no,high,Patient and primary labels did not match in inventory boxes,MAX,True
+Z-2092-2014,Unknown/Undetermined by firm,unclear,surgical_hazard,no,low,Drill stop slid during use; no cause given,NKB,True
+Z-2355-2020,Process control,manufacturing,implant_failure,no,high,Manufacturing process issue let screws seat improperly in cage,OVD,True
+Z-2604-2018,Device Design,design,surgical_hazard,yes,medium,Instrument weld failed under excessive force in use; strength inadequate for loading,MNI,True
+Z-1572-2022,Labeling Change Control,labeling,administrative,no,high,Patient label traceability record lists wrong screw type,NKB,True
+Z-2300-2009,Nonconforming Material/Component,supplier_component,implant_failure,no,medium,Raw material lots with inclusions reduce screw strength,HSB,False
+Z-0203-2016,Labeling mix-ups,labeling,administrative,no,high,Package of 4.5 mm screws labeled as 4.0 mm,KWQ,True
+Z-0131-2011,Other,design,implant_failure,yes,medium,Cross connector end may not secure to rod; clamping mechanism inadequate,NKB,True
+Z-0964-2009,Nonconforming Material/Component,design,implant_failure,yes,medium,Dimensional specification itself stated incorrectly for fixation system; specification error,NQP,True
+Z-3088-2026,Under Investigation by firm,software,surgical_hazard,yes,high,Robotic controller software may cause unintended arm movement,OLO,True
+Z-2859-2026,Process design,manufacturing,surgical_hazard,no,low,Anti-torque instrument undersized so tip cannot engage; appears out of specification,NKB,True
+Z-0753-2020,Employee error,manufacturing,implant_failure,no,high,Screws labeled 45 mm are actually 50 mm long,NKB,True
+Z-1681-2014,Process control,labeling,administrative,no,medium,Trial bodies etched with wrong height marking on two lots,MQP,True
+Z-0874-2015,Device Design,design,surgical_hazard,yes,high,Sleeves allow drill and awl to exceed intended depth by 1 mm,OVE,True
+Z-2557-2025,Device Design,unclear,surgical_hazard,no,low,Text only states instrument failures in field; no mechanism or cause,OVD,True
+Z-1479-2008,Device Design,design,implant_failure,yes,medium,Polyaxial head dissociates from shaft and drivers bend or jam,NKB,True
+Z-0967-2014,Nonconforming Material/Component,manufacturing,surgical_hazard,no,medium,Pins made of incorrect material that corrodes with sterilization; wrong material used,HAW,True
+Z-0622-2016,Process change control,manufacturing,surgical_hazard,no,high,Screws made incorrectly so driver cannot fully engage the hex,NKB,True
+Z-1605-2024,Nonconforming Material/Component,design,surgical_hazard,yes,medium,Thin lead-in thread on screw head risks cross-threading; thread geometry issue,NKB,True
+Z-0938-2014,Manufacturing material removal,unclear,surgical_hazard,no,low,Driver shaft may break per complaints; cause not stated,NKB,True
+Z-0508-2009,Process control,manufacturing,administrative,no,high,Two lots mixed in production and laser marked with wrong part numbers,MQP,True
+Z-2160-2019,Labeling mix-ups,manufacturing,implant_failure,no,high,Screw lots made to wrong length versus required length,NKB,True
+Z-2454-2023,Under Investigation by firm,sterility_packaging,sterility,no,high,Pinhole in inner or outer pouch compromises packaging,OVD,True
+Z-0001-2013,Labeling design,labeling,administrative,no,high,Labeling updated with technique recommendations on rod alignment,NKB,True
+Z-0738-2023,Device Design,design,surgical_hazard,yes,high,Insert may not disengage from vertebral body replacement implant,MQP,True
+Z-1941-2020,Nonconforming Material/Component,manufacturing,implant_failure,no,high,Screw measured shorter than its labeled length,KWP,True
+Z-0728-2023,Nonconforming Material/Component,manufacturing,surgical_hazard,no,medium,Torque wrenches tested at 4 Nm versus 12 Nm specification,NKB,True
+Z-0867-2019,Nonconforming Material/Component,manufacturing,implant_failure,no,high,Set screw does not thread into tulip due to manufacturing issue,KWP,True
+Z-1649-2012,Nonconforming Material/Component,design,surgical_hazard,yes,low,Drill and guide dimensions overlap so drills may not fit; text truncated,KWQ,True
+Z-0246-2023,Nonconforming Material/Component,unclear,surgical_hazard,no,low,Adapter may not stay locked in handle; cause not stated,OVD,True
+Z-1931-2012,Process design,manufacturing,mislinked_non_spine,no,medium,Non-spine diagnostic test; lots with reduced precision indicating production variation,NBC,False
+Z-3210-2024,Labeling Change Control,labeling,administrative,no,high,eIFU revision omitted US and Canada indications language,OVE,True
+Z-0642-2024,Device Design,design,surgical_hazard,yes,medium,Fixture calibration error can cause inaccurate navigation; hardware calibration design fault,OLO,True
+Z-0705-2013,Component change control,design,implant_failure,yes,medium,Large screw shank separates from head under high torque,NKB,True
+Z-1871-2013,Device Design,unclear,surgical_hazard,no,low,Drill guides dented or bent before use; cause not stated,FZX,False
+Z-0891-2017,Device Design,unclear,surgical_hazard,no,low,Awl tip broke after impaction; only complaints described,OVD,True
+Z-0087-2011,Other,unclear,implant_failure,no,low,Screws backing out reported in two complaints; cause not stated,KWQ,True
+Z-1218-2021,Under Investigation by firm,unclear,implant_failure,no,low,Locking mechanism disassociates; cause not stated,KWQ,True
+Z-1512-2015,Nonconforming Material/Component,labeling,administrative,no,high,Yoke laser marked with wrong screw size,MNH,True
+Z-1292-2023,Nonconforming Material/Component,manufacturing,surgical_hazard,no,medium,Potential manufacturing error creates risk of mechanical instability,OLO,True
+Z-0045-2017,Device Design,unclear,surgical_hazard,no,low,T-handle rotation binds; no cause given,LXH,False
+Z-1593-2008,Error in labeling,unclear,surgical_hazard,no,low,Driver components disassemble in surgery; cause not stated,MNI,True
+Z-2573-2014,Nonconforming Material/Component,manufacturing,implant_failure,no,high,Set screw thread profiles outside specification,KWP,True
+Z-0459-2012,Component design/selection,design,mislinked_non_spine,yes,low,Non-spine linac; drive power line overload from board selection moves gantry unintentionally,IYE,False
+Z-1007-2024,Device Design,design,sterility,yes,high,Internal gap hinders cleaning and steam sterilization,OLO,True
+Z-2071-2015,Release of Material/Component prior to receiving test results,manufacturing,administrative,no,high,Shipped before final inspection completed; process deviation,KWQ,True
+Z-0625-2016,Process control,manufacturing,surgical_hazard,no,high,Set screw staking out of specification interferes with rod insertion,KWP,True
+Z-1052-2023,Software design,software,surgical_hazard,yes,high,Wrong security key prevented remote monitoring connection during surgery,OLO,True
+Z-1916-2015,Error in labeling,labeling,administrative,no,high,Implant labels used wrong color coding for trial size,MAX,True
+Z-0412-2013,Device Design,design,surgical_hazard,yes,low,Compressors may break at weld losing compression; cause inferred as strength,KWP,True
+Z-0883-2017,Employee error,sterility_packaging,sterility,no,high,Rod package seals have channels or voids,MNH,True
+Z-3156-2024,Device Design,software,surgical_hazard,yes,high,Software anomalies cause display lag and screw information mismatch,OLO,True
+Z-0886-2017,Process change control,design,implant_failure,yes,low,Plate and screw mating feature inadequate; cause not fully stated,KWQ,True
+Z-0797-2016,Component design/selection,design,implant_failure,yes,medium,Torque delivered drops after sterilization risking construct loosening,HXC,False
+Z-0641-2010,Nonconforming Material/Component,unclear,surgical_hazard,no,low,Activation knob resistance reported; cause not stated,MQP,True
+Z-1182-2024,Device Design,unclear,implant_failure,no,low,Graft bolt breakages reported; no cause given,OVD,True
+Z-0941-2017,Device Design,design,implant_failure,yes,high,Device end separates at steep insertion angle preventing expansion,MAX,True
+Z-0157-2022,Process control,unclear,surgical_hazard,no,low,Complaints of tip breaks and wobble; cause not stated,HAW,True
+Z-2356-2010,Process control,manufacturing,sterility,no,medium,Pump product defects include non-sterile units and mislabeling; production failures,FRN,False
+Z-0040-2018,Component design/selection,design,surgical_hazard,yes,medium,Screwdriver shaft tip snaps under an unanticipated insertion technique; instrument strength limit,LRZ,False
+Z-2457-2023,Under Investigation by firm,sterility_packaging,sterility,no,high,Pinhole in inner or outer pouch compromises the sterile barrier,MAX,True
+Z-1821-2026,Process change control,manufacturing,surgical_hazard,no,high,Burr left on finished plate from a process deviation,KWQ,True
+Z-1750-2018,Process control,manufacturing,surgical_hazard,no,high,Screw made 15mm long against a roughly 17mm specification,KWQ,True
+Z-1089-2014,Component design/selection,design,implant_failure,yes,high,Locking mechanism may fracture during or after implantation,KWQ,True
+Z-1706-2012,Mixed-up of materials/components,unclear,surgical_hazard,no,low,Handle separates at weld during surgery; cause of weld failure not stated,NKB,True
+Z-1421-2013,Device Design,design,implant_failure,yes,high,Tolerancing lets set screw flange block full rod locking,NKB,True
+Z-3226-2026,Process design,manufacturing,implant_failure,no,high,Proximal thread depth made outside design specification,NKB,True
+Z-0008-2012,Device Design,unclear,surgical_hazard,no,low,Driver tips broke in surgery; text gives no cause,MRW,True
+Z-1426-2023,Process change control,design,surgical_hazard,yes,medium,Plate can come apart during preparation or holder removal; mechanism weakness,OVD,True
+Z-2072-2017,Labeling design,design,surgical_hazard,yes,medium,Locking screw can be fully unscrewed so implant disassembles; mechanism issue,MQP,True
+Z-0852-2016,Device Design,design,surgical_hazard,yes,high,Tubing set attachment to inserter has two interference conditions,MAX,True
+Z-0439-2010,Device Design,design,surgical_hazard,yes,medium,Guide over-angulation or torque makes screw seat poorly and driver tip twist or break,KWQ,True
+Z-0503-2010,Process control,manufacturing,surgical_hazard,no,high,Lots built with 22.5 degree angulation instead of designed 38 to 40,KWP,True
+Z-0413-2013,Nonconforming Material/Component,unclear,surgical_hazard,no,low,Torque driver breaks prematurely; text gives no cause,MNI,True
+Z-1921-2009,Mixed-up of materials/components,manufacturing,implant_failure,no,medium,Rust on internal washer suggests wrong or contaminated material in assembly,KWP,True
+Z-1886-2009,Other,design,surgical_hazard,yes,low,Socket breaks under high stress; implies strength shortfall but not explicit,MNH,True
+Z-1737-2013,Vendor change control,supplier_component,implant_failure,no,medium,Purchased rods missed ASTM fatigue requirement after vendor change,MNI,True
+Z-2279-2025,Labeling Change Control,labeling,administrative,no,high,Screws may carry incorrect labels,NKB,True
+Z-1491-2025,Device Design,design,surgical_hazard,yes,medium,Unlock button can detach from inserter,OVD,True
+Z-0240-2013,Error in labeling,labeling,administrative,no,high,Patient labels disagree with product labels on reference and lot,NQP,True
+Z-1190-2016,Process control,labeling,sterility,no,high,Cleaning and disinfecting instructions updated in IFU,NKB,True
+Z-0405-2019,Under Investigation by firm,labeling,sterility,no,high,Cleaning parameters in IFU were inconsistent and are corrected,MAX,True
+Z-0037-2013,Nonconforming Material/Component,manufacturing,surgical_hazard,no,medium,Gauge lines misplaced on caddy so screws measure about 1mm short,KWQ,True
+Z-0809-2016,Process control,labeling,surgical_hazard,no,medium,Lordotic cages packed and labeled as parallel; mislabeled units,OVE,True
+Z-0629-2017,Under Investigation by firm,manufacturing,surgical_hazard,no,medium,Wrong screw type packed in a package of another type,KWQ,True
+Z-0478-2026,Process change control,unclear,implant_failure,no,low,Screws miss performance standards; no cause stated,NKB,True
+Z-0570-2021,Use error,labeling,implant_failure,no,high,IFU updated to add contraindication with direct current stimulation,NKB,True
+Z-1975-2021,Process control,labeling,administrative,no,high,External labels show wrong rod size,NKB,True
+Z-2070-2015,Release of Material/Component prior to receiving test results,manufacturing,administrative,no,medium,Lot shipped before final inspection completed,KWQ,True
+Z-2118-2023,Under Investigation by firm,manufacturing,surgical_hazard,no,medium,Possible out of specification implant dimensions and angles,OVD,True
+Z-0609-2019,Device Design,design,surgical_hazard,yes,medium,Position pin can let carousel plate pop out and move,HAW,True
+Z-0359-2014,Device Design,unclear,implant_failure,no,low,Screw heads separate from shafts; cause not stated,HWC,False
+Z-0357-2014,Device Design,sterility_packaging,sterility,no,high,Tray bracketing blocks steam reaching cannulated handles,KWQ,True
+Z-1017-2009,Process control,manufacturing,implant_failure,no,high,Connector thickness below specification risks breakage,MNI,True
+Z-1031-2019,Nonconforming Material/Component,unclear,surgical_hazard,no,low,Anti-toggle ring can detach from driver; cause not stated,NKB,True
+Z-0893-2026,Device Design,labeling,administrative,no,high,Labeling claims inconsistently present,OVD,True
+Z-1755-2017,Component change control,supplier_component,surgical_hazard,no,medium,Supplier made an unapproved change to a robot component,OLO,True
+Z-0986-2009,Device Design,design,implant_failure,yes,medium,Ball ring ejects from connector body when others are locked,MNI,True
+Z-1432-2025,Labeling Change Control,labeling,administrative,no,high,Label states 10mm height while implant marking correctly shows 10.5mm,MAX,True
+Z-1826-2016,Equipment maintenance,sterility_packaging,sterility,no,high,Weak seal on sterile barrier may leave product nonsterile,KWP,True
+Z-1415-2013,Labeling design,labeling,administrative,no,high,Directions and surgical technique not supplied with loaner sets,MNI,True
+Z-0827-2020,Process control,unclear,surgical_hazard,no,low,K-wire may not fit screw axis; tolerance cause not clear,KWP,True
+Z-0124-2017,Component design/selection,design,surgical_hazard,yes,medium,Trials and rasps can detach from inserter and lodge in disc space,MAX,True
+Z-3127-2017,Nonconforming Material/Component,manufacturing,surgical_hazard,no,high,Plastic core missing from planer as built,NKB,True
+Z-1348-2009,Labeling design,labeling,surgical_hazard,no,high,Technique guide gave wrong torque attachment instructions causing tip breakage,ODP,True
+Z-2258-2013,Process control,labeling,administrative,no,medium,Implant may be laser marked with wrong size,MAX,True
+Z-0907-2015,Labeling False and Misleading,labeling,administrative,no,high,Brochure claims about coating are unsubstantiated,MAX,True
+Z-0104-2012,Labeling False and Misleading,labeling,administrative,no,high,Promotional material cites unapproved PEEK-CR cervical use,ODP,True
+Z-3162-2011,Device Design,design,surgical_hazard,yes,medium,Torque handle may jam or switch ratchet direction at limit,NKB,True
+Z-1611-2009,Device Design,design,surgical_hazard,yes,high,Split sphere deforms under high force and may fall into patient,MNH,True
+Z-2876-2011,Other,manufacturing,surgical_hazard,no,high,Screws made longer than the etched size,NKB,True
+Z-1177-2025,Labeling Change Control,labeling,administrative,no,high,Implants shipped with wrong expiration date,OVD,True
+Z-1912-2018,Labeling mix-ups,manufacturing,surgical_hazard,no,high,Cage built with 4 degree components but labeled 11 degrees,MAX,True
+Z-2066-2008,Device Design,design,implant_failure,yes,high,Engineering tests showed conical seat shank displacement with locking nut,MNI,True
+Z-0478-2008,Device Design,manufacturing,administrative,no,medium,Laser marking process lacked full qualification,KWQ,True
+Z-0594-2013,Device Design,design,implant_failure,yes,medium,PEEK spacer fractures under lateral inserter force,MAX,True
+Z-0627-2014,Labeling False and Misleading,labeling,administrative,no,high,Regulatory documents wrongly classed implant as partial VBR,ODP,True
+Z-0954-2023,Process control,manufacturing,implant_failure,no,high,Internal parts made from stainless steel instead of titanium alloy,MAX,True
+Z-0342-2018,Error in labeling,labeling,administrative,no,high,Label drawing shows self-drilling screw for a self-tapping part,KWQ,True
+Z-0420-2023,Device Design,unclear,implant_failure,no,low,Weld separation of tulip from shank; cause not stated,NKB,True
+Z-2881-2018,Labeling mix-ups,manufacturing,surgical_hazard,no,high,Rods packed in wrong length package,NKB,True
+Z-1455-2012,Nonconforming Material/Component,design,surgical_hazard,yes,medium,Locking ring can pop out when driver is angled; mechanism weakness,KWQ,True
+Z-0429-2021,Labeling mix-ups,labeling,administrative,no,high,Label gives wrong titanium grade,ODP,True
+Z-1342-2026,Device Design,design,surgical_hazard,yes,high,Navigated array connection geometry is wrong by design,OLO,True
+Z-0782-2013,Component design/selection,design,surgical_hazard,yes,medium,Drill stop can slip on the bit; a design feature of the instrument,KWQ,True
+Z-2554-2025,Device Design,design,surgical_hazard,yes,high,Inserter geometry hinders implant release and positioning; UDI marking also wrong,MAX,True
+Z-1881-2016,Device Design,design,surgical_hazard,yes,high,Driver can disengage from handle when wrench contacts it; mechanism flaw,HXX,False
+Z-2583-2010,Error in labeling,unclear,surgical_hazard,no,low,Holder tip may break off; cause not stated and no labeling defect described,MQP,True
+Z-0239-2013,Error in labeling,labeling,administrative,no,high,Patient labels disagree with product labels on reference and lot numbers,NQP,True
+Z-0848-2018,Under Investigation by firm,unclear,surgical_hazard,no,low,Driver tips may break in surgery; no cause given,MAX,True
+Z-1986-2019,Use error,unclear,surgical_hazard,no,low,Polyaxial screw may come apart during implantation; cause not stated,NKB,True
+Z-1417-2013,Labeling design,labeling,administrative,no,high,Directions for use and technique not supplied to every surgeon,MAX,True
+Z-1447-2022,Device Design,design,implant_failure,yes,high,Cross connector clamps too weakly so it moves and sheds particles,NKB,True
+Z-0937-2026,Labeling design,labeling,surgical_hazard,no,medium,Technique guide wrongly lists a second toolcard system as compatible,OLO,True
+Z-0546-2020,Employee error,labeling,administrative,no,high,Inner blister label does not match outer box label,MAX,True
+Z-0966-2017,Process control,manufacturing,implant_failure,no,medium,Required tantalum marker pin missing from finished implant,OVE,True
+Z-2333-2012,Nonconforming Material/Component,manufacturing,implant_failure,no,high,Screw channel depth out of tolerance so head cannot lock down,NKB,True
+Z-2616-2014,Device Design,design,surgical_hazard,yes,medium,Rod holder fails to lock on the rod; described as a design shortfall,NKB,True
+Z-1253-2016,Mixed-up of materials/components,labeling,administrative,no,medium,Spacers labeled 12 degree lordosis but actually 6 degree,OVD,True
+Z-0602-2011,Device Design,design,surgical_hazard,yes,high,Screw driver may fracture leaving fragments at the surgical site,KWQ,True
+Z-0366-2013,Device Design,design,implant_failure,yes,high,Tulip can separate from the shank after implantation,NKB,True
+Z-1410-2021,Under Investigation by firm,design,surgical_hazard,yes,medium,Interference between inserter and shaft prevents flush mating; geometry fault,HRS,False
+Z-1037-2012,Device Design,design,surgical_hazard,yes,high,Rotating cutters may fracture during disc preparation,max,False
+Z-1156-2020,Process control,unclear,surgical_hazard,no,low,Draw rod could separate from knob; cause not stated,MAX,True
+Z-2744-2015,Labeling mix-ups,labeling,administrative,no,high,Part of a lot labeled with the wrong part number,KWQ,True
+Z-1933-2013,Device Design,design,surgical_hazard,yes,medium,Screws hard to remove from caddy; holding feature design,FSM,False
+Z-2100-2018,Process design,sterility_packaging,sterility,no,medium,Automated cleaning process in instructions was never validated,OVD,True
+Z-1403-2023,Under Investigation by firm,unclear,implant_failure,no,low,Small anti-backout screw may break; no cause given,OVD,True
+Z-0455-2014,Process design,unclear,implant_failure,no,low,Screw could back out if blocking mechanism not confirmed; cause unspecified,OVE,True
+Z-0580-2026,Labeling design,labeling,implant_failure,no,medium,Cage may lose height; remedy is updated technique and IFU,MAX,True
+Z-0220-2015,Device Design,design,implant_failure,yes,low,Set screw may dislodge from plate assembly; cause not detailed,MAX,True
+Z-1773-2026,Under Investigation by firm,labeling,administrative,no,high,One lot carries part number showing shorter length than actual,MNI,True
+Z-0781-2013,Component design/selection,design,surgical_hazard,yes,medium,Drill stop can slip on the bit; a design feature of the instrument,KWQ,True
+Z-2292-2013,Process control,unclear,implant_failure,no,low,Complaints of screw driving through cage; cause not stated,MAX,True
+Z-1819-2013,Process control,manufacturing,implant_failure,no,high,Screws made 5 mm shorter than specified while marked longer,NKB,True
+Z-2397-2016,Under Investigation by firm,unclear,implant_failure,no,low,Implant locking mechanism not working as intended; cause not stated,MAX,True
+Z-0101-2024,Software design,software,surgical_hazard,yes,medium,Software update for robotic guidance system; detail sparse,OLO,True
+Z-1324-2015,Nonconforming Material/Component,manufacturing,surgical_hazard,no,low,Driver tip sheared in dense bone; single lot removed suggests made defective,OVE,True
+Z-2455-2023,Under Investigation by firm,sterility_packaging,sterility,no,high,Pinholes in inner or outer pouch,MAX,True
+Z-2187-2013,Component change control,manufacturing,implant_failure,no,high,Endplate made from a different polymer than specified,MAX,True
+Z-0086-2022,Packaging change control,labeling,administrative,no,high,Implant engraving does not match pouch label,OVE,True
+Z-1698-2024,Device Design,design,surgical_hazard,yes,high,Disposable blade may shear and remain inside the curette shaft,MAX,True
+Z-1697-2021,Labeling Change Control,labeling,administrative,no,high,Labels list wrong length or height for certain lots,MAX,True
+Z-2273-2012,Device Design,design,surgical_hazard,yes,medium,Tool tip does not fit the screw hexalobe,KWQ,True
+Z-1878-2017,Use error,labeling,implant_failure,no,medium,Technique revised so blocking mechanisms do not disassociate,KWQ,True
+Z-2504-2020,Device Design,design,implant_failure,yes,medium,Cage fractured during insertion in reports,MAX,True
+Z-0931-2009,Device Design,design,surgical_hazard,yes,high,Driver tip may break off and lodge in screw head,MAX,True
+Z-0092-2019,Error in labeling,labeling,administrative,no,medium,Anterior and posterior markers on cage are on opposite sides,MAX,True
+Z-2786-2016,Unknown/Undetermined by firm,unclear,implant_failure,no,low,Post-op height loss reported in expandable cage; cause not stated,MAX,True
+Z-1674-2015,Process design,unclear,surgical_hazard,no,low,Lock nut does not mate as intended; no cause given,NKB,True
+Z-2316-2016,Software design,software,surgical_hazard,yes,medium,Navigation software affected by interaction with scanner,OLO,True
+Z-0896-2026,Device Design,labeling,administrative,no,high,Labeling claims are not consistent across materials,ODP,True
+Z-2458-2023,Under Investigation by firm,sterility_packaging,sterility,no,high,Pinholes in inner or outer pouch,MNI,True
+Z-1746-2010,Labeling mix-ups,labeling,administrative,no,high,Lot labeled with part number of a two-level plate,KWQ,True
+Z-2062-2020,Process control,labeling,implant_failure,no,high,Caddy text swaps fixed and variable screws; wrong screw may back out,KWQ,True
+Z-1392-2016,Labeling mix-ups,labeling,administrative,no,high,Outer package label does not match the product inside,MAX,True
+Z-2274-2012,Component design/selection,design,surgical_hazard,yes,medium,Screwdriver tip breaking in complaints; instrument strength issue,NKB,True
+Z-2067-2014,Process control,labeling,administrative,no,high,Screw size and catalog number mislabeled,NKB,True
+Z-1811-2021,Under Investigation by firm,unclear,implant_failure,no,low,Blocking mechanism may disassociate or unlock; cause not stated,KWQ,True
+Z-0168-2013,Nonconforming Material/Component,manufacturing,surgical_hazard,no,low,Guide wire does not pass through tip of certain screws,MNH,True
+Z-1525-2009,Error in labeling,labeling,administrative,no,high,Large staple laser marked with letter for small size,NKB,True
+Z-1616-2016,Device Design,design,surgical_hazard,yes,medium,Handle torque setting did not guard against implant fracture,MQP,True
+Z-0932-2013,Labeling mix-ups,labeling,administrative,no,high,Implants laser marked 23 mm instead of 28 mm,MAX,True
+Z-0239-2018,Labeling mix-ups,labeling,administrative,no,medium,Screws marked 12 mm actually measure 14 mm; marking and color wrong,KWQ,True
+Z-1023-2017,Packaging,sterility_packaging,sterility,no,high,Damaged packaging with no assurance of sterility,KWP,True
+Z-1670-2009,Nonconforming Material/Component,unclear,surgical_hazard,no,low,Driver tip may break in use; no cause in text,KWP,True
+Z-0417-2022,Process control,manufacturing,surgical_hazard,no,medium,Weld on tracker can separate; defect in fabrication,HAW,True
+Z-2368-2012,Error in labeling,sterility_packaging,sterility,no,medium,Insert sterilization recommendations failed validation,MQP,True
+Z-1676-2012,Device Design,design,surgical_hazard,yes,medium,Deployment wrenches twisted bent or sheared tip in use,MAX,True

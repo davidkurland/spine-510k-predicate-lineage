@@ -1,0 +1,624 @@
+applicant,parent,n_clearances
+"Medtronic Sofamor Danek USA, Inc.",Medtronic,125
+"Globus Medical, Inc.",Globus Medical,106
+"Nu Vasive, Incorporated",Globus Medical,87
+"K2m, Inc.",Stryker,83
+Medtronic Sofamor Danek,Medtronic,80
+"Alphatec Spine, Inc.",Alphatec,76
+Stryker Spine,Stryker,66
+"Life Spine, Inc.",Life Spine,60
+SeaSpine Orthopedics Corporation,Orthofix,55
+"Nuvasive, Inc.",Globus Medical,51
+"Depuy Spine, Inc.",DePuy Synthes,49
+"Spine Wave, Inc.",Spine Wave,48
+"Spineology, Inc.",Spineology,46
+Medos International SARL,DePuy Synthes,42
+"L&K BIOMED Co., Ltd.",L&K Biomed,42
+Spineart,Spineart,38
+"Spinal Elements, Inc.",Spinal Elements,36
+"Orthofix, Inc.",Orthofix,33
+"Corelink, LLC",CoreLink,32
+"Medtronic Sofamor Danek, Inc.",Medtronic,32
+"Zimmer Spine, Inc.",Highridge (ex-Zimmer Spine),30
+Genesys Spine,Other,29
+Life Spine,Life Spine,26
+"X-Spine Systems, Inc.",Xtant / RTI / Surgalign,25
+"Zavation Medical Products, LLC",Other,24
+"Innovasis, Inc.",Other,24
+Stryker Corporation,Stryker,23
+"Reliance Medical Systems, LLC",Other,23
+"Lanx, Inc.",Highridge (ex-Zimmer Spine),23
+"Spinefrontier, Inc.",Other,23
+Ldr Spine USA,Highridge (ex-Zimmer Spine),22
+"Theken Spine, LLC",Other,21
+"Pioneer Surgical Technology, Inc.",Xtant / RTI / Surgalign,20
+"Nexxt Spine, LLC",Other,20
+Spinal USA,Other,20
+"Choicespine, LP",Other,20
+Medacta International S.A.,Other,20
+Pioneer Surgical Technology,Xtant / RTI / Surgalign,19
+"Seaspine, Inc.",Orthofix,18
+U&I Corporation,Other,18
+Synthes Spine Co.Lp,DePuy Synthes,18
+"Blackstone Medical, Inc.",Orthofix,18
+Medicrea International SA,Medtronic,18
+"Nexus Spine, LLC",Other,17
+"Medyssey USA, Inc.",Other,17
+Synthes Spine,DePuy Synthes,17
+"MiRus, LLC",Other,17
+"Precision Spine, Inc.",Other,16
+"Ebi, L.P.",Highridge (ex-Zimmer Spine),16
+"Altus Partners, LLC",Other,16
+Biomet Spine,Highridge (ex-Zimmer Spine),15
+Signus Medizintechnik GmbH,Other,15
+"Neurostructures, Inc.",Other,15
+"Solco Biomedical Co., Ltd.",Other,15
+"CarboFix Orthopedics , Ltd.",Other,15
+Camber Spine Technologies,Other,15
+"Amendia, Inc.",Spinal Elements,15
+Stryker Corp.,Stryker,15
+"GS Medical Co., Ltd.",Other,15
+"Vy Spine, LLC",Other,15
+Medicrea Technologies,Medtronic,14
+"Carlsmed, Inc.",Other,14
+Medacta International,Other,14
+"Gbs Commonwealth Co., Ltd.",Other,14
+"Titan Spine, LLC",Medtronic,14
+Amedica Corp.,Other,14
+Safe Orthopaedics,Other,13
+Icotec AG,Other,13
+Brainlab AG,Brainlab,12
+"Lanx, LLC",Highridge (ex-Zimmer Spine),12
+Ctl Medical Corporation,Other,12
+Astura Medical,Other,12
+"Mazor Robotics , Ltd.",Medtronic,12
+"Zavation, LLC",Other,12
+Degen Medical,Other,12
+"Exactech, Inc.",Other,12
+Ulrich GmbH & Co. KG,Other,12
+"Custom Spine, Inc.",Other,11
+K2m,Stryker,11
+"Biomet Spine (Aka Ebi, LLC)",Highridge (ex-Zimmer Spine),11
+"Spinecraft, LLC",Other,10
+Medicrea International,Medtronic,10
+"Integrity Implants, Inc.",Other,10
+Clariance,Other,10
+"Nanovis, LLC",Other,10
+"Clariance, Sas",Other,10
+"Medyssey Co, Ltd.",Other,10
+"Aesculap Implant Systems, Inc.",B. Braun Aesculap,10
+"4Web, Inc.",Other,10
+Accel Spine,Other,10
+"Shanghai Sanyou Medical Co, Ltd.",Other,9
+"Pinnacle Spine Group, LLC",Other,9
+"Paradigm Spine, LLC",Highridge (ex-Zimmer Spine),9
+Trans1 Incorporated,Other,9
+"Coalign Innovations, Inc.",Other,9
+Spineart SA,Spineart,9
+"Bk Meditech, Co., Ltd.",Other,9
+"Providence Medical Technology, Inc.",Other,9
+"Abbott Spine, Inc.",Highridge (ex-Zimmer Spine),9
+"Centinel Spine, Inc.",Other,9
+"Ldr Spine USA, Inc.",Highridge (ex-Zimmer Spine),9
+Eminent Spine,Other,9
+"Medtronic Navigation, Inc.",Medtronic,8
+"Acuity Surgical Devices, LLC",Other,8
+"Cutting Edge Spine, LLC",Other,8
+"Captiva Spine, Inc.",Other,8
+"Expanding Innovations, Inc.",Other,8
+"K2m, LLC",Stryker,8
+"Aesculap Implant System, Inc.",B. Braun Aesculap,8
+"Atlas Spine, Inc.",Other,8
+OrthoPediatrics Corp.,Other,8
+"Kalitec Direct, LLC",Other,8
+Silony Medical GmbH,Other,8
+Medtronic Sofamor Danek USA,Medtronic,8
+"Zimmer Biomet Spine, Inc.",Highridge (ex-Zimmer Spine),8
+"Choice Spine, LLC",Other,8
+"Omnia Medical, LLC",Other,8
+"Kyocera Medical Technologies, Inc.",Other,8
+"Vertebron, Inc.",Other,8
+"Astura Medical, LLC",Other,8
+"Allez Spine, LLC",Other,7
+"Aesculap, Inc.",B. Braun Aesculap,7
+"Alliance Partners, LLC",Other,7
+"Xenco Medical, LLC",Other,7
+"Curiteva, Inc.",Other,7
+"Meditech Spine, LLC",Other,7
+"Vertebral Technologies, Inc.",Other,7
+"Huvexel Co. , Ltd.",Other,7
+"Eisertech, LLC",Other,7
+"Endius, Inc.",Highridge (ex-Zimmer Spine),7
+"Aesculap Implant Systems, LLC",B. Braun Aesculap,7
+U&I Corp.,Other,7
+Johnson & Johnson,Other,7
+Captiva Spine,Other,7
+"Nvision Biomedical Technologies, LLC",Other,7
+Spine Smith Partners L.P.,Other,7
+"Phygen, LLC",Other,6
+"7D Surgical, Inc.",Orthofix,6
+"Implanet, S.A.",Other,6
+Synthes (Usa),DePuy Synthes,6
+Jeil Medical Corporation,Other,6
+"G Surgical, LLC",Other,6
+"Signature Orthopaedics Pty, Ltd.",Other,6
+"Dio Medical Co., Ltd.",Other,6
+Medtronic Navigation,Medtronic,6
+"4Web Medical, Inc.",Other,6
+"Premia Spine, Ltd.",Other,6
+"Interventional Spine, Inc.",Other,6
+"Nvision Biomedical Technologies, Inc.",Other,6
+"Corentec Co., Ltd.",Other,6
+Evolution Spine,Other,6
+"Republic Spine, LLC",Other,6
+NGMedical GmbH,Other,5
+Eit Emerging Implant Technologies GmbH,DePuy Synthes,5
+Scient'X,Other,5
+Spineway,Other,5
+S.M.A.I.O,Other,5
+"Apollo Spine, Inc.",Other,5
+"Spinevision, S.A.S.",Other,5
+Spinevision S.A.,Other,5
+Us Spine,Other,5
+"Nlt Spine, Ltd.",Other,5
+"Rsb Spine, LLC",Other,5
+Renovis Surgical Technologies,Other,5
+"Baui Biotech Co., Ltd.",Other,5
+"Southern Medical (Pty) , Ltd.",Other,5
+"Titan Spine, Inc.",Medtronic,5
+Next Orthosurgical,Other,5
+Medtronic,Medtronic,5
+Zimmer Trabecular Metal Technology,Highridge (ex-Zimmer Spine),5
+"Synthes USA Products, LLC",DePuy Synthes,5
+"Paonan Biotech Co., Ltd.",Other,5
+"Evolution Spine, LLC",Other,5
+"Camber Spine Technologies, LLC",Other,5
+"Intelligent Implant Systems, LLC",Other,5
+Alphatec Spine,Alphatec,4
+"Wenzel Spine, Inc.",Other,4
+Remex Medical Corp.,Other,4
+"Mazor Surgical Technologies , Ltd.",Medtronic,4
+"Quantum Orthopedics, Inc.",Other,4
+Keos,Other,4
+Ulrich Medical USA,Other,4
+Stryker Leibinger GmbH & Co KG,Stryker,4
+"Orbbo Surgical, LLC",Other,4
+"Renovis Surgical Technologies, Inc.",Other,4
+"Pioneer Surgical Technology, Inc., Dba Rti Surgical, Inc.",Xtant / RTI / Surgalign,4
+"Pioneer Surgical Technology, Inc. (Dba Rti Surgical, Inc.)",Xtant / RTI / Surgalign,4
+Neo Medical SA,Other,4
+"Osseus Fusion Systems, LLC",Other,4
+"Vertiflex, Inc.",Other,4
+Camber Spine,Other,4
+"Spineworks, LLC",Other,4
+"Triage Medical, Inc.",Other,4
+"Synthes (USA) Products, LLC",DePuy Synthes,4
+"Cardinal Spine, LLC",Other,4
+"Curiteva, LLC",Other,4
+"Benvenue Medical, Inc.",Other,4
+"Back 2 Basics Direct, LLC",Other,4
+"Southern Spine, LLC",Other,4
+Choicespine,Other,4
+"Spectrum Spine, LLC",Other,4
+"Tyber Medical, LLC",Other,4
+Coligne AG,Other,4
+"Elite Surgical Supplies (Pty), Ltd.",Other,4
+"Biomet Spine, LLC",Highridge (ex-Zimmer Spine),4
+"Medical Designs, LLC",Other,4
+"SurGenTec, LLC",Other,4
+Biedermann Motech GmbH & Co. KG,Other,4
+Stryker,Stryker,4
+Enztec Limited,Other,4
+Zimmer Spine,Highridge (ex-Zimmer Spine),4
+"Spinal Edge, LLC",Other,3
+Medtech S.A,Zimmer Biomet (ROSA),3
+Paradigm Spine,Highridge (ex-Zimmer Spine),3
+"Tdm Co., Ltd.",Other,3
+Pantheon Spinal,Other,3
+Axis Orthopaedics,Other,3
+"Aurora Spine, Inc.",Other,3
+Medos International Sàrl,DePuy Synthes,3
+Met One Technologies,Other,3
+Osteomed LP,Other,3
+"Expanding Orthopedics, Inc.",Other,3
+"Osteomed Implantes, Ltda",Other,3
+Wenzel Spine,Other,3
+"Aegis Spine, Inc.",Other,3
+Advanced Medical Technologies AG,Other,3
+"Weigao Orthopaedic Device Co., Ltd.",Other,3
+"Korea Bone Bank Co., Ltd.",Other,3
+"Zsfab, Inc.",Other,3
+"Bm Korea Co., Ltd.",Other,3
+Ortho Development Corp.,Other,3
+"Medtronic Sofamor Danck USA, Inc.",Medtronic,3
+"Jmt Co., Ltd.",Other,3
+"K7, LLC",Other,3
+Orthofix,Orthofix,3
+"CG Bio Co., Ltd.",Other,3
+Aesculap Implant Systems,B. Braun Aesculap,3
+"Precifit Medical, Ltd.",Other,3
+Osseus Fusion Systems,Other,3
+"Spineex, Inc.",Other,3
+"Cmf Medicon Surgical, Inc.",Other,3
+"Innovative Spinal Technologies, Inc.",Other,3
+"Innovative Surgical Designs, Inc.",Other,3
+Ecential Robotics,eCential Robotics,3
+Co-Ligne AG,Other,3
+Dio Medical Corporation,Other,3
+"Medynus, Inc.",Other,3
+"Double Medical Technology, Inc.",Other,3
+"Ebi, LLC",Highridge (ex-Zimmer Spine),3
+"Gold Standard Orthopaedics, LLC",Other,3
+Alphatec/Nexmed,Alphatec,3
+"Ulrich Medical USA, Inc.",Other,3
+"Renovis Surgical Technologies, LLC",Other,3
+"Eminent Spine, LLC",Other,3
+"Sagico VA USA, LLC",Other,3
+Sanacor,Other,3
+Flospine,Other,3
+Sapphire Medical Group,Other,3
+"Shanghai Reach Medical Instrument Co, Ltd.",Other,3
+"Amplify Surgical, Inc.",Other,3
+"Hd Lifesciences, LLC",Other,3
+Difusion Technologies,Other,3
+Mikron Makina Sanayi VE Ticaret Ltd. Sti.,Other,3
+"Curexo, Inc.",Other,3
+"Nanovis Spine, LLC",Other,3
+"Cogent Spine, LLC",Other,3
+"Precision Surgery , Ltd.",Other,3
+"Pro Surgical, Inc.",Other,3
+"Innosys Co., Ltd.",Other,3
+"Lucero Medical, LLC",Other,3
+"Ht Medical, LLC",Other,3
+"Incite Innovation, LLC",Other,3
+"Neurostructures, LLC",Other,3
+Reliance Medical Systems,Other,3
+DePuy Synthes,DePuy Synthes,3
+Depuy Spine,DePuy Synthes,3
+"Depuy Spine, A Johnson & Johnson Company",DePuy Synthes,3
+"Transcorp, Inc.",Other,3
+"Sintea Biotech, Inc.",Other,3
+"Zimvie Spine (Zimmer Biomet Spine, Inc.)",Highridge (ex-Zimmer Spine),2
+"ZheJiang Decans Medical Devices Co., Ltd.",Other,2
+"N Spine, Inc.",Other,2
+"Met One Technologies, LLC",Other,2
+"Met 1 Technologies, LLC",Other,2
+"NanoHive Medical, LLC",Other,2
+Wiltrom Corporation Limited,Other,2
+Stryker Instruments,Stryker,2
+"Vertiflex (Tm), Incorporated",Other,2
+"Vertera, Inc.",Other,2
+"Sintea Plastek, LLC",Other,2
+Solco Biomedical Company India Private Limited,Other,2
+Trans1,Other,2
+"Spectrum Spine, Inc.",Other,2
+"Spinal Analytics & Geometrical Implant Co, LLC",Other,2
+"Spinal Balance, Inc.",Other,2
+"Taeyeon Medical Co., Ltd.",Other,2
+"Spine Smith Holdings, LLC",Other,2
+"Spine View, Inc.",Other,2
+Spine360,Other,2
+"Spinecraft, Inc.",Other,2
+"Synthes (Usa), LLC",DePuy Synthes,2
+"Spinenet, LLC",Other,2
+"Suzhou Kangli Orthopaedics Instrument Co., Ltd.",Other,2
+"Surgtech, Inc.",Other,2
+"Spineselect, LLC",Other,2
+"Spineup, Inc.",Other,2
+"Surgicraft , Ltd.",Other,2
+Spineway SA,Other,2
+"Trinity Orthopedics, LLC",Other,2
+"Signus Medical, LLC",Other,2
+Signus Medical,Other,2
+"Qualgenix, LLC",Other,2
+"Oak Tree Engineering, LLC",Other,2
+"Omni Surgical, L.P.",Other,2
+Ortho Development Corporation,Other,2
+"Orthofix US, LLC",Orthofix,2
+"Osteotech, Inc.",Other,2
+"Vertebration,Inc",Other,2
+Precision Spine,Other,2
+Qualgenix,Other,2
+"Raed M. Ali, M.D., Inc.",Other,2
+"Showa Ika Kohgyo Co., Ltd.",Other,2
+Restor3D,Other,2
+"Rhausler, Inc.",Other,2
+Royal Oak Medical Devices,Other,2
+"Rti Surgical, Inc. Dba Rti Biologics",Xtant / RTI / Surgalign,2
+Valorus Spine,Other,2
+"Scient'X USA, Inc.",Other,2
+Senecka Spine,Other,2
+"Shandong Weigao Orthopaedic Device Co., Ltd.",Other,2
+"Rti Surgical, Inc.",Xtant / RTI / Surgalign,2
+"Zygofix , Ltd.",Other,2
+Custom Spine,Other,2
+Joimax GmbH,Other,2
+Lanterna Medical Technologies,Other,2
+Kyocera Medical Technologies Inc. (KMTI),Other,2
+"Foundation Surgical Group, Inc.",Other,2
+"Frontier Medical Devices, Inc.",Other,2
+"Getset Surgical, SA",Other,2
+"Gold Standard Orthopedics, LLC",Other,2
+"Kalitec Medical, LLC",Other,2
+Artfx Medical,Other,2
+"Kahtnu Surgical, Inc.",Other,2
+"Carbofix Orthpedics , Ltd.",Other,2
+"K2m, Incorporated",Stryker,2
+"Artfx Medical, LLC",Other,2
+K&J Consulting Corporation,Other,2
+K&J Consulting Corp.,Other,2
+Johnson and Johnson,Other,2
+"Changzhou Geasure Medical Apparatus and Instruments Co., Ltd.",Other,2
+"Atlas Spine, LLC",Other,2
+Aurora Spine,Other,2
+Bright Spine,Other,2
+"Blustone Synergy, LLC",Other,2
+Ht Medical D.B.A. Xenix Medical,Other,2
+Black Box Medical,Other,2
+Implex Corp.,Other,2
+"Axis Spine Technologies, Ltd.",Other,2
+"Intelivation, LLC",Other,2
+"Indius Medical Technologies Pvt. , Ltd.",Other,2
+Integrity Spine,Other,2
+Ingenium Spine,Other,2
+"Biogennix, LLC",Other,2
+"Binder Biomedical, Inc.",Other,2
+Legend Spine Technologies,Other,2
+Innovative Surgical Designs,Other,2
+Altiva Corp.,Other,2
+"Degen Medical, Inc.",Other,2
+"Accelerated Innovation, LLC",Other,2
+"Eden Spine, LLC",Other,2
+Elevation Spine,Other,2
+"Additive Implants, Inc.",Other,2
+"4-Web, Inc.",Other,2
+Depuy Synthes Spine,DePuy Synthes,2
+Creaspine,Other,2
+Core-Nexus,Other,2
+Facetlink Dba Linkspine,Other,2
+Medtronic Powered Surgical Solutions,Medtronic,2
+"Facet-Link, Inc.",Other,2
+Spinewelding AG,Other,1
+"Specialty Spine Products, LLC",Other,1
+Blustone Synergy,Other,1
+Summit Spine,Other,1
+"Biogend Therapeutics Co., Ltd.",Other,1
+Bluestone Synergy,Other,1
+Blackstone,Orthofix,1
+"Black Box Medical, LLC",Other,1
+Biomet Spine & Bone Healing Technologies,Highridge (ex-Zimmer Spine),1
+"Spinal Analytics & Geometrical Impant Co, LLC",Other,1
+Spineworxx AG,Other,1
+"Biotechni America Spine Group, Inc.",Other,1
+"Biomedical Enterprises, Inc.",Other,1
+Bm Korea,Other,1
+"Biomet Spine (Ebi, LLC)",Highridge (ex-Zimmer Spine),1
+Creaspine Sas,Other,1
+Stryker Corporate,Stryker,1
+"Spinal Alignment Solutions, Inc.",Other,1
+"Spinal Concepts, Inc.",Highridge (ex-Zimmer Spine),1
+"Clearview Orthopedic Development, LLC",Other,1
+"Spinal Stability, LLC",Other,1
+"Changzhou Waston Medical Appliance Co., Ltd.",Other,1
+"Spine Vision, Inc.",Other,1
+"Spine Innovation, LLC",Other,1
+"Changzhou Dingjian Medical Appliance Co., Ltd.",Other,1
+"Changzhou Dean Medical Instrument Co, Ltd.",Other,1
+Centinel Spine,Other,1
+Carlsmed,Other,1
+Surgalign Spine Technologies,Xtant / RTI / Surgalign,1
+"Spinal USA, LLC",Other,1
+Chin Bone Technique Corp,Other,1
+"Spinal Solutions, LLC",Other,1
+"Changzhou Orthmed Medical Instrument Co., Ltd.",Other,1
+"Spinal Simplicity, LLC",Other,1
+"Spinal Resources, Inc.",Other,1
+Chiral Surgical,Other,1
+Spinal Elements,Spinal Elements,1
+"Clariance, SA",Other,1
+"Canwell Medical Co., Ltd.",Other,1
+"Calvary Spine, LLC",Other,1
+Spinemed Ges.M.B.H,Other,1
+"Spinal Devices, LLC",Other,1
+"Bright Spine, Inc.",Other,1
+Cardo Medical Corp.,Other,1
+Medtronic Spinal and Biologics Div,Medtronic,1
+Bethesda Medical Devices,Other,1
+"Advanced Vertebral Solutions, LLC",Other,1
+"Addivation Medical, LLC",Other,1
+Advanced Medical Technologies,Other,1
+"Vgi, LLC",Other,1
+"Advanced Research Medical, LLC",Other,1
+"Advanced Spine Technology, Inc.",Other,1
+"Verticor, Ltd.",Other,1
+Aesculap,B. Braun Aesculap,1
+"Bespoke Technologies, LLC",Other,1
+"Aesculap Implants Systems, Inc.",B. Braun Aesculap,1
+Allure Spine LLC,Other,1
+Valorem Surgical,Other,1
+Vallum Corporation,Other,1
+Altus Partners,Other,1
+"Us Spinal Technologies, LLC",Other,1
+"Additive Implants, LLC",Other,1
+"Additive Device, Inc. (Adi) D/B/A Restor3D",Other,1
+"Adcura, Inc.",Other,1
+"Acro Composites, LLC",Other,1
+"Xtant Medical Holdings, Inc.",Xtant / RTI / Surgalign,1
+Z-Medical GmbH & Co. KG,Other,1
+Ackermann Instrumente GmbH,Other,1
+"Absolute Advantage Medical, LLC",Other,1
+"Aaxter Co., Ltd.",Other,1
+"A-Spine Asia, Co., Ltd.",Other,1
+A Johnson & Johnson Company,Other,1
+Zimmer Trabecular,Highridge (ex-Zimmer Spine),1
+7D Surgical ULC,Orthofix,1
+"Zimmer Trabecular Metal Technology, Inc.",Highridge (ex-Zimmer Spine),1
+7D Surgical,Orthofix,1
+Zsfab,Other,1
+4Web Medical,Other,1
+Altus Spine,Other,1
+Amedica Corporation,Other,1
+Anatomica AB,Other,1
+"The Skeletal Design Partnership , Ltd.",Other,1
+"Suzhou Gemmed Medical Instrument Co., Ltd.",Other,1
+Bespoke Technologies,Other,1
+Syntec Scientific Corp.,Other,1
+"Beijing Weigao Yahua Artificial Joint Development Co. , Ltd.",Other,1
+"Beijing Keyi Medical Device Technology Co., Ltd.",Other,1
+"Baxano Surgical, Inc.",Other,1
+"Backroads Consulting, Inc.",Other,1
+"Spartek Medical, Inc.",Other,1
+"B2b Spine Pty, Ltd.",Other,1
+"Avalign Technologies, Inc.",Other,1
+"Teslake, Inc.",Other,1
+"The 4th Column, LLC",Other,1
+The Institute of Musculoskeletal Science & Education,Other,1
+The Orthopaedic Implant Company,Other,1
+Auxein Medical Private Limited/71164,Other,1
+Apollo Spine,Other,1
+"Theken Surgical,Llc",Other,1
+"Thompson Mis, Inc.",Other,1
+"Ti-Tamed (Pty), Ltd.",Other,1
+"Tianjin Walkman Biomaterial Co., Ltd.",Other,1
+"Tianjin Zhengtian Medical Instrument Co., Ltd.",Other,1
+Tides Medical,Other,1
+Torrey Spine,Other,1
+Arthro-Dif,Other,1
+"Arthrex, Inc.",Other,1
+"Trans1, Inc.",Other,1
+"Trauson (Jiangsu) Medical Instrument Co., Ltd.",Other,1
+"Arftx Medical, LLC",Other,1
+"Archimed, Inc.",Other,1
+"Applied Spine Technologies, Inc.",Other,1
+BAAT Medical Products B.V.,Other,1
+"Siats, LLC",Other,1
+Cumtom Spine,Other,1
+"Kyung Won Medical Co., Ltd.",Other,1
+Olsen Medical,Other,1
+Kuros Biosciences B.V,Other,1
+"Omni Surgical, LLC Dba Spine360",Other,1
+"Omni Surgical, LP Dba Spine360",Other,1
+Konigsee Implantate GmbH,Other,1
+Kisco International,Other,1
+"Orion Biotech, Inc.",Other,1
+Ortho Development,Other,1
+Kalitec Medical,Other,1
+Orthocircle Spine,Other,1
+"Orthofix Medical, Inc.",Orthofix,1
+Orthopaedic & Spine Development,Other,1
+"Orthopeasia Co., Ltd.",Other,1
+"Orthovita, Inc.",Stryker,1
+Osso Surgical,Other,1
+"Osteo Vasive, LLC",Other,1
+OsteoCentric Technologies,Other,1
+"Jiangsu Trauhui Medical Instrument Co., Ltd.",Other,1
+Osteomed Indústria E Comércio DE Implantes Ltda,Other,1
+"Jiangsu Ideal Medical Science & Technology Co., Ltd.",Other,1
+"Jemo Spine, LLC",Other,1
+"Otis Biotech Co., Ltd.",Other,1
+Ouroboros Medical,Other,1
+"Ouroboros Medical, Inc.",Other,1
+Oxford Performance Materials,Other,1
+"Izi Medical Products, LLC",Other,1
+Ionics Medical Corp.,Other,1
+"Intuitive Spine, LLC",Other,1
+Paradigm Spine GmbH,Highridge (ex-Zimmer Spine),1
+Oc Medical Devices,Other,1
+Nutech Spine and Biologics,Other,1
+Solco Biomedical Copany India Private Limited,Other,1
+"Life Spine, LLC",Life Spine,1
+Medtronic Powered Surgical Solutions (Mpss),Medtronic,1
+Medos-International Sarl,DePuy Synthes,1
+"Medivis, Inc.",Other,1
+"Mighty Oak Medical, Inc.",Other,1
+"Mikron Makina Sanayi Ticaret Co. , Ltd.",Other,1
+Musculoskeletal Clinical Regulatory Advisers,Other,1
+Medicrea International S.A.S. (Medtronic),Medtronic,1
+Medicrea,Medtronic,1
+Medical Device Advisory Development Group,Other,1
+"Medical Design, LLC",Other,1
+"Medical Concepts, Inc.",Other,1
+Medacta Inernational SA,Other,1
+Neoortho Productos Orthopedicos S/A,Other,1
+Neoortho Produtos Ortopedicos S/A,Other,1
+"Neuropro Spinaljaxx, Inc.",Other,1
+Neurospine Innovations and Solutions,Other,1
+Neurostructures,Other,1
+Maxim Surgical,Other,1
+Mahe Medical GmbH,Other,1
+"New Era Orthopaedics, LLC",Other,1
+"New Era Orthopedics, LLC",Other,1
+"Lsk Biopartners, Inc.",Other,1
+Lock-In USA Corp,Other,1
+Nexxt Spine,Other,1
+"Lntelivation, LLC",Other,1
+"Linkspine, Inc.",Other,1
+Norm Tibbi Urunler Ithalat Ihracat Sanayi VE Ticar,Other,1
+Novapproach Spine,Other,1
+"Novapproach Spine, LLC",Other,1
+Interpore Cross Intl.,Highridge (ex-Zimmer Spine),1
+"Phamedica, Inc.",Other,1
+Pinnacle Spine Group,Other,1
+Integrity Spine Lumbar Interbody Fusion System,Other,1
+Grafton Medical Alliance,Other,1
+Gpc Medical Limited,Other,1
+"Rubicon Spine, LLC",Other,1
+"S.H.Pitkar Orthotools Pvt. , Ltd.",Other,1
+"G Surgical Co., Ltd.",Other,1
+"Flospine, LLC",Other,1
+"Flexuspine, Inc.",Other,1
+"Savannah Technologies, LLC",Other,1
+Sc Medica,Other,1
+"Fims Co., Ltd.",Other,1
+"Fellowship of Orthopaedic Researchers, Inc.",Other,1
+Fbc Device Aps,Other,1
+"Seohancare Co., Ltd.",Other,1
+Exactech Sarasota,Other,1
+"Shangdong Kangsheng Medical Devices Co., Ltd.",Other,1
+"Shanghai Iatrical-Ti Technologies CO , Ltd.",Other,1
+"Everest Spine, LLC",Other,1
+"Esm Technologies, LLC",Other,1
+"Shenzhen Dazhou Medical Technology Co., Ltd.",Other,1
+Esm Technologies,Other,1
+Medtronic Soafamor Danek,Medtronic,1
+"Elliquence, LLC",Other,1
+"Effortmed, LLC",Other,1
+Signus Medizintechnik,Other,1
+"Edisoninno Co., Ltd.",Other,1
+"Dio Medical, Inc.",Other,1
+"Deroyal Industries, Inc.",Other,1
+Sintea Plustek,Other,1
+"Sintea Plustek, LLC",Other,1
+"Robert Reid, Inc.",Other,1
+Rivarp Medical Private Limited,Other,1
+"Greens Surgicals Pvt. , Ltd.",Other,1
+"Prism Surgical Design Pty , Ltd.",Other,1
+"Pioneer Surgical Technology, Inc D.B.A Resolve Surgical Tech",Xtant / RTI / Surgalign,1
+Integrity Implants Inc. Dba Accelus,Other,1
+Integra Spine (Integra Lifesciences),Other,1
+"Pioneer Surgical Technology, Inc. (Rti Surgical, I",Xtant / RTI / Surgalign,1
+Institute of Musculoskeletal Science & Education,Other,1
+"Pisharodi Surgicals, Inc.",Other,1
+"Porosteon, Inc.",Other,1
+"Innvotec Surgical, Inc.",Other,1
+"Innovative Spinal Design, LLC",Other,1
+"Innovasive, Inc.",Other,1
+Innovasis,Other,1
+Presidio Surgical,Other,1
+Printerprezz,Other,1
+"Prism Surgical Designs Pty, Ltd.",Other,1
+"Retropsoas Technologies, LLC",Other,1
+"Innova Spinal Technologies, LLC",Other,1
+"Infront Medical, LLC",Other,1
+Incite Innovation,Other,1
+R Tree Innovations,Other,1
+"R&D Innovation, LLC",Other,1
+"Implanova Co., Ltd.",Other,1
+Implanet,Other,1
+Icotec,Other,1
+Remex Medical Corporation,Other,1
+"Hung Chun Bio-S Co., Ltd.",Other,1
+Hogan Lovells US LLP,Other,1
+Happe Spine,Other,1
+"HC Biologics, LLC",Other,1
+"4-Web Spine, LLC",Other,1

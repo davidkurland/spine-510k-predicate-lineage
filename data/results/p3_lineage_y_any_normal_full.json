@@ -1,0 +1,129 @@
+{
+ "model": "lineage",
+ "outcome": "y_any",
+ "prior": "normal",
+ "split": "full",
+ "n_rows": 39711,
+ "events": 289,
+ "diagnostics": {
+  "max_rhat": 1.0027022903207572,
+  "min_ess_bulk": 1869.183302255548,
+  "divergences": 0,
+  "pass": true
+ },
+ "hazard_ratios": {
+  "pred_recalled_before": {
+   "hr_unit_median": 1.316,
+   "hr_unit_90": [
+    1.039,
+    1.654
+   ],
+   "hr_per_sd_median": 1.117,
+   "p_harmful": 0.973
+  },
+  "pred_recalled_since": {
+   "hr_unit_median": 0.965,
+   "hr_unit_90": [
+    0.679,
+    1.344
+   ],
+   "hr_per_sd_median": 0.989,
+   "p_harmful": 0.429
+  },
+  "log_n_pred": {
+   "hr_unit_median": 0.901,
+   "hr_unit_90": [
+    0.738,
+    1.093
+   ],
+   "hr_per_sd_median": 0.929,
+   "p_harmful": 0.197
+  },
+  "log_pred_age": {
+   "hr_unit_median": 0.987,
+   "hr_unit_90": [
+    0.818,
+    1.19
+   ],
+   "hr_per_sd_median": 0.993,
+   "p_harmful": 0.453
+  },
+  "cross_strict": {
+   "hr_unit_median": 1.309,
+   "hr_unit_90": [
+    1.018,
+    1.678
+   ],
+   "hr_per_sd_median": 1.142,
+   "p_harmful": 0.962
+  },
+  "split_proxy": {
+   "hr_unit_median": 1.168,
+   "hr_unit_90": [
+    0.909,
+    1.496
+   ],
+   "hr_per_sd_median": 1.08,
+   "p_harmful": 0.842
+  },
+  "root_pma": {
+   "hr_unit_median": 0.9,
+   "hr_unit_90": [
+    0.624,
+    1.283
+   ],
+   "hr_per_sd_median": 0.95,
+   "p_harmful": 0.316
+  },
+  "clinical_any": {
+   "hr_unit_median": 0.664,
+   "hr_unit_90": [
+    0.307,
+    1.274
+   ],
+   "hr_per_sd_median": 0.933,
+   "p_harmful": 0.162
+  },
+  "additive_any": {
+   "hr_unit_median": 0.991,
+   "hr_unit_90": [
+    0.582,
+    1.633
+   ],
+   "hr_per_sd_median": 0.998,
+   "p_harmful": 0.488
+  },
+  "porous_any": {
+   "hr_unit_median": 1.38,
+   "hr_unit_90": [
+    0.853,
+    2.117
+   ],
+   "hr_per_sd_median": 1.08,
+   "p_harmful": 0.87
+  },
+  "special": {
+   "hr_unit_median": 0.734,
+   "hr_unit_90": [
+    0.575,
+    0.934
+   ],
+   "hr_per_sd_median": 0.864,
+   "p_harmful": 0.017
+  },
+  "log_firm_exp": {
+   "hr_unit_median": 0.926,
+   "hr_unit_90": [
+    0.839,
+    1.024
+   ],
+   "hr_per_sd_median": 0.904,
+   "p_harmful": 0.101
+  }
+ },
+ "sigma_company": [
+  0.485,
+  0.782,
+  1.242
+ ]
+}

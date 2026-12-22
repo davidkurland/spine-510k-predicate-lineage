@@ -1,0 +1,140 @@
+{
+ "any|gen1|12m|all": {
+  "trigger": "any",
+  "generations": "1",
+  "window_months": 12,
+  "company": "all",
+  "alerts": 877,
+  "devices_flagged": 593,
+  "window_device_years": 771.4,
+  "observed": 22,
+  "expected": 11.6,
+  "sir": 1.9,
+  "sir_lo95": 1.19,
+  "sir_hi95": 2.88,
+  "excess": 10.4,
+  "share_of_all_separate_recalls_pct": 7.2,
+  "total_separate_recalls": 306,
+  "alerts_per_recall_found": 39.9,
+  "alerts_per_excess_recall": 84.1,
+  "sir_boot95": [
+   0.77,
+   2.97
+  ]
+ },
+ "any|gen1|12m|same": {
+  "trigger": "any",
+  "generations": "1",
+  "window_months": 12,
+  "company": "same",
+  "alerts": 490,
+  "devices_flagged": 307,
+  "window_device_years": 412.1,
+  "observed": 15,
+  "expected": 6.3,
+  "sir": 2.37,
+  "sir_lo95": 1.33,
+  "sir_hi95": 3.91,
+  "excess": 8.7,
+  "share_of_all_separate_recalls_pct": 4.9,
+  "total_separate_recalls": 306,
+  "alerts_per_recall_found": 32.7,
+  "alerts_per_excess_recall": 56.5,
+  "sir_boot95": [
+   1.04,
+   4.53
+  ]
+ },
+ "any|gen1|12m|other": {
+  "trigger": "any",
+  "generations": "1",
+  "window_months": 12,
+  "company": "other",
+  "alerts": 387,
+  "devices_flagged": 308,
+  "window_device_years": 361.0,
+  "observed": 7,
+  "expected": 5.2,
+  "sir": 1.33,
+  "sir_lo95": 0.54,
+  "sir_hi95": 2.75,
+  "excess": 1.8,
+  "share_of_all_separate_recalls_pct": 2.3,
+  "total_separate_recalls": 306,
+  "alerts_per_recall_found": 55.3,
+  "alerts_per_excess_recall": 220.9,
+  "sir_boot95": [
+   0.34,
+   2.07
+  ]
+ },
+ "design|gen1|12m|all": {
+  "trigger": "design",
+  "generations": "1",
+  "window_months": 12,
+  "company": "all",
+  "alerts": 187,
+  "devices_flagged": 141,
+  "window_device_years": 166.2,
+  "observed": 13,
+  "expected": 3.3,
+  "sir": 3.99,
+  "sir_lo95": 2.13,
+  "sir_hi95": 6.83,
+  "excess": 9.7,
+  "share_of_all_separate_recalls_pct": 4.2,
+  "total_separate_recalls": 306,
+  "alerts_per_recall_found": 14.4,
+  "alerts_per_excess_recall": 19.2,
+  "sir_boot95": [
+   1.63,
+   6.66
+  ]
+ },
+ "any|gen1-2|12m|all": {
+  "trigger": "any",
+  "generations": "1-2",
+  "window_months": 12,
+  "company": "all",
+  "alerts": 1965,
+  "devices_flagged": 1123,
+  "window_device_years": 1612.4,
+  "observed": 38,
+  "expected": 21.3,
+  "sir": 1.78,
+  "sir_lo95": 1.26,
+  "sir_hi95": 2.44,
+  "excess": 16.7,
+  "share_of_all_separate_recalls_pct": 12.4,
+  "total_separate_recalls": 306,
+  "alerts_per_recall_found": 51.7,
+  "alerts_per_excess_recall": 117.9,
+  "sir_boot95": [
+   1.18,
+   2.55
+  ]
+ },
+ "any|gen1-2|12m|other": {
+  "trigger": "any",
+  "generations": "1-2",
+  "window_months": 12,
+  "company": "other",
+  "alerts": 1162,
+  "devices_flagged": 791,
+  "window_device_years": 1017.3,
+  "observed": 24,
+  "expected": 13.2,
+  "sir": 1.81,
+  "sir_lo95": 1.16,
+  "sir_hi95": 2.7,
+  "excess": 10.8,
+  "share_of_all_separate_recalls_pct": 7.8,
+  "total_separate_recalls": 306,
+  "alerts_per_recall_found": 48.4,
+  "alerts_per_excess_recall": 107.9,
+  "sir_boot95": [
+   1.13,
+   2.69
+  ]
+ }
+}

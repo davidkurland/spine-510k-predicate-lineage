@@ -1,0 +1,142 @@
+{
+ "flags_changed": {
+  "porous_any": {
+   "rows": 229,
+   "clearances": 25
+  },
+  "additive_any": {
+   "rows": 49,
+   "clearances": 10
+  }
+ },
+ "n_rows": 39711,
+ "clearances": 3673,
+ "events": 289,
+ "diagnostics": {
+  "max_rhat": 1.0049134440534644,
+  "min_ess_bulk": 1591.0515062469644,
+  "divergences": 0,
+  "pass": true
+ },
+ "hazard_ratios": {
+  "rec_before_design_verified": {
+   "hr_unit_median": 2.49,
+   "hr_unit_90": [
+    1.732,
+    3.535
+   ]
+  },
+  "rec_before_other_v": {
+   "hr_unit_median": 1.454,
+   "hr_unit_90": [
+    1.068,
+    1.961
+   ]
+  },
+  "rec_after_only": {
+   "hr_unit_median": 2.661,
+   "hr_unit_90": [
+    2.068,
+    3.413
+   ]
+  },
+  "log_n_pred": {
+   "hr_unit_median": 0.782,
+   "hr_unit_90": [
+    0.623,
+    0.984
+   ]
+  },
+  "log_pred_age": {
+   "hr_unit_median": 1.017,
+   "hr_unit_90": [
+    0.83,
+    1.249
+   ]
+  },
+  "cross_strict": {
+   "hr_unit_median": 1.298,
+   "hr_unit_90": [
+    1.008,
+    1.682
+   ]
+  },
+  "split_proxy": {
+   "hr_unit_median": 1.179,
+   "hr_unit_90": [
+    0.923,
+    1.504
+   ]
+  },
+  "root_pma": {
+   "hr_unit_median": 0.913,
+   "hr_unit_90": [
+    0.633,
+    1.276
+   ]
+  },
+  "clinical_any": {
+   "hr_unit_median": 0.66,
+   "hr_unit_90": [
+    0.307,
+    1.231
+   ]
+  },
+  "additive_any": {
+   "hr_unit_median": 1.052,
+   "hr_unit_90": [
+    0.612,
+    1.783
+   ]
+  },
+  "porous_any": {
+   "hr_unit_median": 0.854,
+   "hr_unit_90": [
+    0.503,
+    1.423
+   ]
+  },
+  "special": {
+   "hr_unit_median": 0.758,
+   "hr_unit_90": [
+    0.587,
+    0.965
+   ]
+  },
+  "log_firm_exp": {
+   "hr_unit_median": 0.924,
+   "hr_unit_90": [
+    0.839,
+    1.024
+   ]
+  },
+  "log_pred_indeg": {
+   "hr_unit_median": 0.996,
+   "hr_unit_90": [
+    0.867,
+    1.141
+   ]
+  },
+  "log_n_di": {
+   "hr_unit_median": 1.144,
+   "hr_unit_90": [
+    1.047,
+    1.247
+   ]
+  },
+  "no_gudid": {
+   "hr_unit_median": 1.405,
+   "hr_unit_90": [
+    0.919,
+    2.198
+   ]
+  },
+  "log_co_recall": {
+   "hr_unit_median": 1.087,
+   "hr_unit_90": [
+    0.936,
+    1.267
+   ]
+  }
+ }
+}

@@ -1,0 +1,101 @@
+k_number,year,era,ocr,cls,chars,slice
+K000009,2000,,False,Anterior plates,8367,1
+K000486,2000,,False,Anterior plates,6686,1
+K001080,2000,,False,Posterior fixation,8058,1
+K001255,2000,,False,Posterior fixation,10119,1
+K001668,2000,,False,Posterior fixation,6704,1
+K002733,2000,,False,Posterior fixation,6626,1
+K002824,2001,,False,Anterior plates,11115,1
+K003043,2001,,False,Vertebral body replacement,5578,1
+K003780,2001,,False,Posterior fixation,6767,1
+K010115,2001,,False,Anterior plates,5957,1
+K010466,2001,,False,Anterior plates,5170,2
+K010576,2001,,False,Posterior fixation,7091,2
+K012175,2001,,True,Posterior fixation,6029,2
+K013829,2001,,True,Posterior fixation,6657,2
+K014090,2002,,True,Posterior fixation,7908,2
+K020155,2002,,True,Posterior fixation,8900,2
+K020196,2002,,True,Posterior fixation,7107,2
+K021106,2002,,True,Posterior fixation,8138,2
+K024326,2003,,True,Anterior plates,5648,2
+K030866,2003,,False,Anterior plates,5262,2
+K040096,2004,,False,Posterior fixation,5297,3
+K040583,2004,,False,Posterior fixation,9197,3
+K041722,2004,,False,Vertebral body replacement,5726,3
+K050861,2005,,False,Vertebral body replacement,5793,3
+K051959,2005,,False,Posterior fixation,7296,3
+K052546,2006,,False,Anterior plates,5780,3
+K052552,2005,,True,Anterior plates,5486,3
+K052734,2005,,False,Posterior fixation,8080,3
+K053573,2006,,False,Posterior fixation,6610,3
+K060442,2006,,False,Anterior plates,6200,3
+K060665,2006,,False,Vertebral body replacement,7113,4
+K061385,2007,,False,Anterior plates,6165,4
+K061576,2006,,False,Vertebral body replacement,5708,4
+K072436,2007,,False,Posterior fixation,6785,4
+K081548,2009,,False,Anterior plates,4980,4
+K081631,2008,,False,Posterior fixation,7005,4
+K082926,2008,,True,Lumbar interbody,7126,4
+K083389,2009,,True,Cervical interbody,5705,4
+K090415,2009,,True,Anterior plates,5358,4
+K090424,2009,,False,Posterior fixation,6671,4
+K091445,2010,,True,Posterior fixation,11947,5
+K102130,2010,,False,Robotics and navigation,6822,5
+K103049,2010,,False,Posterior fixation,11467,5
+K103205,2011,,False,Posterior fixation,6959,5
+K110632,2012,,False,Lumbar interbody,7861,5
+K111418,2011,,False,Vertebral body replacement,6249,5
+K113149,2012,,False,Posterior fixation,9762,5
+K113395,2012,,True,Posterior fixation,10679,5
+K113509,2012,,False,Anterior plates,6864,5
+K113518,2012,,False,Cervical interbody,7371,5
+K120063,2012,,False,Lumbar interbody,7536,6
+K120469,2012,,False,Posterior fixation,6887,6
+K121680,2012,,True,Posterior fixation,13429,6
+K122592,2013,,False,Posterior fixation,8665,6
+K132999,2014,,False,Cervical interbody,8426,6
+K141372,2014,,False,Posterior fixation,8264,6
+K141494,2014,,True,Posterior fixation,12377,6
+K141897,2014,,False,Posterior fixation,14962,6
+K142193,2014,,True,Lumbar interbody,7959,6
+K142752,2015,,False,Posterior fixation,28097,6
+K142940,2015,,False,Cervical interbody,9683,7
+K150983,2015,,False,Anterior plates,7138,7
+K152632,2015,,True,Posterior fixation,20137,7
+K153436,2016,,False,Lumbar interbody,7138,7
+K161363,2016,,False,Posterior fixation,8549,7
+K162194,2016,,False,Anterior plates,10461,7
+K170347,2017,,False,Posterior fixation,9083,7
+K170851,2017,,False,Lumbar interbody,7752,7
+K171567,2017,,False,Lumbar interbody,10302,7
+K181111,2018,,True,Robotics and navigation,8647,7
+K190471,2019,,False,Posterior fixation,9152,8
+K190721,2019,,False,Lumbar interbody,8751,8
+K191012,2019,,True,Robotics and navigation,9306,8
+K191581,2020,,False,Lumbar interbody,13806,8
+K192678,2019,,True,Anterior plates,9092,8
+K200592,2020,,False,Cervical interbody,9946,8
+K202552,2020,,False,Robotics and navigation,16037,8
+K202769,2021,,False,Robotics and navigation,16166,8
+K203023,2021,,False,Posterior fixation,11487,8
+K211205,2021,,False,Anterior plates,8353,8
+K211606,2021,,True,Posterior fixation,9624,9
+K211903,2021,,True,Anterior plates,8708,9
+K213456,2021,,False,Anterior plates,8744,9
+K213470,2022,,True,Posterior fixation,9747,9
+K213980,2022,,False,Cervical interbody,11268,9
+K220843,2022,,True,Anterior plates,10220,9
+K221028,2022,,False,Robotics and navigation,17706,9
+K221049,2022,,True,Cervical interbody,10487,9
+K222004,2023,2020-26,False,Cervical interbody,9877,9
+K223412,2023,,False,Lumbar interbody,9007,9
+K223776,2023,,False,Lumbar interbody,12219,10
+K223806,2023,,False,Posterior fixation,8678,10
+K232619,2024,,False,Cervical interbody,9352,10
+K253249,2025,,True,Posterior fixation,12385,10
+K260216,2026,,False,Posterior fixation,25046,10
+K930657,1994,,False,Posterior fixation,5838,10
+K964304,1997,,True,Posterior fixation,3276,10
+K973425,1998,,True,Posterior fixation,11607,10
+K984342,1998,,True,Anterior plates,4963,10
+K990845,1999,,True,Posterior fixation,4852,10

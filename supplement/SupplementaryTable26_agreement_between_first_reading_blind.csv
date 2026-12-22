@@ -1,0 +1,8 @@
+Records,Measure,First reading,Second reading,Both,First only,Second only,Neither,Agreement,Kappa (95% CI)
+110 predicate design-recall events,"Confirmed design (design or software, high or medium confidence)",81 (73.6%),56 (50.9%),51,30,5,24,75 (68.2%),0.36 (0.20-0.52)
+110 predicate design-recall events,"Design or software, any confidence",86 (78.2%),71 (64.5%),62,24,9,15,77 (70.0%),0.28 (0.10-0.46)
+110 predicate design-recall events,"Cause, seven categories",,,,,,,76 (69.1%),0.52 (0.38-0.65)
+260 first-recall records,"Clinically relevant (implant failure, surgical hazard or sterility)",200 (76.9%),204 (78.5%),196,4,8,52,248 (95.4%),0.87 (0.79-0.93)
+260 first-recall records,"Patient impact, five categories",,,,,,,227 (87.3%),0.82 (0.75-0.87)
+260 first-recall records,Design or software cause,74 (28.5%),110 (42.3%),66,8,44,142,208 (80.0%),0.57 (0.46-0.67)
+260 first-recall records,"Cause, seven categories",,,,,,,192 (73.8%),0.66 (0.60-0.72)

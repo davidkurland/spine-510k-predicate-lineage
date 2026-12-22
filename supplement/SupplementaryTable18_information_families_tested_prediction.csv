@@ -1,0 +1,10 @@
+Family,Predictors
+lineage,"Predicate lineage: number and age of predicates, other-company predicate, multi-code set, PMA root, prior design or other predicate recall, predicate popularity, generations, ancestors recalled"
+family recalls,"Recalls in the prior 12 months of direct predicates, second-generation ancestors, siblings sharing a predicate, descendants, the lineage family (and 36 months), the product code and the parent and class"
+design and test standards,"Materials, additive and porous surfaces, expandable and patient-specific designs, navigation, ASTM and ISO standards cited, device-name terms, GUDID brand attributes"
+summary text,Text risk score and novelty against predicate summaries
+review process,"Review days, Abbreviated 510(k), sponsor's clearances in the prior year"
+later modifications,"Later clearances citing the device, same-company modifications in the prior 12 months and overall, re-clearance of the product line"
+inspections,"FDA inspections, official and voluntary action indicated, Form 483 citations by quality-system area, warning letters, years since inspection"
+maker's recall record,"Sponsor's recall events across all FDA devices in the prior 12 and 36 months and ever, design recalls, recalls in the product code"
+complaint reports,"MAUDE reports on the K number over 3, 6, 12 and 24 months, injury and malfunction reports, failure types, trend, months since last report, brand volume; annual counts from FDA's public MAUDE files"

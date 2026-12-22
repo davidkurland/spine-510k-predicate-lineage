@@ -1,0 +1,56 @@
+product_res_number,true_cause,confidence,rationale
+Z-1933-2013,design,low,Caddy holds screws too tightly to remove; holder geometry appears at fault.
+Z-1957-2013,design,low,Driver nipple broke under normal insertion use; strength of the tip appears inadequate.
+Z-0659-2013,labeling,low,Knob hard to turn; fix is revised removal directions rather than hardware change.
+Z-0459-2012,design,medium,Drive signal power line overload causes unintended gantry motion; electrical design fault.
+Z-2868-2017,design,low,"Connector locks up when tightened; mechanism fault, cause not stated."
+Z-0359-2014,design,medium,Screw head separates from shaft in use; joint strength inadequate.
+Z-0184-2018,software,high,Controller parameter settings corrected in a software modification.
+Z-0357-2014,sterility_packaging,high,"Tray bracketing blocks steam reaching cannulated handles, so sterilization may fail."
+Z-0852-2016,design,medium,Tubing set attachment creates interference conditions with the inserter; fit of the design.
+Z-0124-2017,design,medium,Trials and rasps can detach from inserter and lodge; attachment mechanism inadequate.
+Z-1488-2025,design,low,"Unlock button may separate from the inserter; cause not stated, attachment concern."
+Z-0004-2008,unclear,low,Instrument tip broke in surgery; no cause given.
+Z-1182-2024,design,low,"Graft bolts broke during implantation; cause not given, strength concern suspected."
+Z-0594-2013,design,medium,Spacer fragments under lateral inserter force; implant strength or interface inadequate.
+Z-0797-2016,design,medium,Torque handle output drops after sterilization; mechanism not robust to processing.
+Z-0186-2008,design,medium,Screw shank separates from head during locking nut torquing; strength of the design.
+Z-0096-2018,design,low,Force sensor connector may break; cause not stated.
+Z-0178-2018,software,medium,Optional neuro-endoscopy module issue found in internal testing; likely software behavior.
+Z-0115-2018,software,high,Software may alter tool orientation without a command.
+Z-0552-2019,software,high,Cranial software displayed the biopsy depth gauge incorrectly.
+Z-1784-2008,design,low,Awl tips wear and break at weld after use; material or joint choice suspected.
+Z-0099-2018,unclear,low,Only instability observed; no cause described.
+Z-1926-2013,design,medium,"Set screw loosens and falls out, freeing collar; retention feature inadequate."
+Z-1408-2008,design,medium,Cable component shears in service; dynamic stabilization component strength inadequate.
+Z-1421-2013,design,high,"Tolerancing lets set screw flange interfere with screw head, preventing rigid lock."
+Z-2778-2020,design,low,Threaded component galls at high rate; material or thread specification suspected.
+Z-0045-2017,unclear,low,T-handle rotation binds; cause not stated.
+Z-0554-2010,unclear,low,Instrument tip may fracture; no cause given.
+Z-2316-2016,software,medium,Navigation software applications affected when used with certain scanners; field action on software.
+Z-2029-2010,manufacturing,medium,Cord retractor wear or incorrect plug assembly causes sparking; assembly and wear fault.
+Z-1933-2012,design,low,Set screw hex broke so rod could not be released; feature strength concern.
+Z-0909-2015,design,medium,Screw head seat splays or fractures with rod positioning; head geometry inadequate.
+Z-1611-2009,design,medium,Split sphere deforms under high force and may separate; strength of design.
+Z-3139-2017,design,medium,Clamps break when opened beyond limits; no stop prevents over-opening.
+Z-0100-2018,design,low,Distance sensor may fail from cable disconnection; cause not stated.
+Z-0167-2018,software,medium,Communication errors between robot software and controller.
+Z-1674-2015,manufacturing,low,Lock nut does not mate as intended; dimensional nonconformance likely.
+Z-1042-2011,manufacturing,high,Drill tube was incorrectly manufactured and could misdirect screws.
+Z-1616-2016,design,medium,Torque limit not set low enough to prevent implant fracture; specification error.
+Z-0553-2014,manufacturing,low,Inserters may not seat in screw hex; dimensional fit problem suspected.
+Z-0716-06,design,low,Pedicle screw may disengage after surgery; cause not stated.
+Z-1980-2012,design,low,"Holder tip cracks when rod is manipulated; strength concern, cause not stated."
+Z-0781-2013,design,medium,Drill stop can slip on bit; retention mechanism inadequate.
+Z-3117-2017,supplier_component,medium,Purchased foot switch froze during fulgurate mode; component from outside supplier.
+Z-0161-2018,software,high,Software corrections reactivate cooperative endoscopy mode.
+Z-1881-2016,design,medium,Set screw driver can disengage from handle during counter torque; mechanism fault.
+Z-2274-2012,unclear,low,Screwdriver tip breaks; cause not stated.
+Z-0609-2019,design,medium,Position pin may let carousel plate pop out and move; mechanism fault.
+Z-2273-2012,manufacturing,low,Tool tip does not fit screw hexalobe; dimensional mismatch suspected.
+Z-1676-2012,design,low,"Deployment wrenches twist, bend or shear; strength concern, cause not stated."
+Z-0931-2009,unclear,low,Driver tip may break off in screw head; no cause given.
+Z-0978-2015,manufacturing,high,"Sleeve inner diameter undersized, causing interference with awl and drill."
+Z-2925-2020,design,medium,Arm holding force declines after prolonged non-use; mechanism behavior.
+Z-0544-2014,manufacturing,high,Wrong diameter screw assembled with tulip head; wrong part assembled.
+Z-2616-2014,manufacturing,low,Rod holders did not lock onto rod; affected units suggest production variance.

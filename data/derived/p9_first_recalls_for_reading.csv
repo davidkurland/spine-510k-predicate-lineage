@@ -1,0 +1,866 @@
+res_event_number,product_res_number,event_date_initiated,root_cause,product_code,reason_for_recall,product_description
+54143,Z-0602-2011,2005-12-01,Device Design,KWQ,"The devices may fracture, resulting in surgical delay or the need for intervention to remove fragments from the surgical site.","Spinal Concepts polyaxial screw driver, AO, Manufactured by Spinal Concepts, Austin, TX, REF 775-01."
+45513,Z-0478-2008,2006-05-08,Device Design,KWQ,Incomplete Design Validation: the laser marking on the head of the screw lacked complete process qualification,"Hallmark Anterior Cervical Plate System: Primary Bone Screw, Semi Constrained, REF # 62-3140,14mm; Blackstone Medical, 90 Brookdale Drive, Springfield, MA 01104  (The Hallmark Anterior Cervical Plate Systems consists of an assortment of implantable titanium alloy plates and bone screws that are provided non-sterile)"
+50753,Z-0986-2009,2006-09-05,Device Design,MNI,Reports were received of the ball ring ejecting from the connector's body when other connectors have already been locked down.,"Stryker Trio Small Offset Connector
+Non Sterile; Manufactured by Stryker Spine SAS, Z.I. Marticot -33610- Cestas, France.  Distributed in USA by Howmedica Osteonics Corp., Mahwah, NJ.
+
+The Trio Spinal Fixation Systems are pedicle screws systems intended for use in providing immobilization and stabilization of spinal segments in skeletally mature patients as an adjunct to fusion in the treatment of the following acute and chronic instabilities or deformities of the thoracic lumbar, and sacral spine: degenerative spondyolisthesis with objective evidence of neurologic impairment, fracture, disloc"
+44787,Z-0074-2008,2007-08-24,Device Design,KWP,Disassembly:  The movable cradle component could detach from the saddle under extreme manipulation of the associated rods prior to final tightening of the set screws.,"Medtronic Sofamor Danek, TSRH SiLo 5.5 Spinal System, Sagittal Adjusting Screw Implants, Supplement Sets, REF: 8889245, Pedicle Screw Fixation System, Medtronic Sofamor Danek, Memphis, TN 38131"
+44911,Z-0191-2008,2007-07-30,Device Design,MNI,"Screw Shank Failure;  separation of the screw shank portion from the pedicle head portion of the Size 8 Pedicle Screw, when torquing down the single piece locking nut during implantation.","Size 8 Pedicle Screws of the Allez Spine Laguna Pedicle Screw System, Screw Size (diameter x length) 8 x 80, Catalog Number LG-PR0880, Allez Spine, LLC., Irvine, CA"
+48177,Z-0508-2009,2007-08-16,Process control,MQP,"Firm confirmed that two lots were mixed during manufacturing and were incorrectly labeled with the wrong part number & lot number. They were incorrectly laser marked with the wrong part numbers and sizes.  Two lots were mixed from the following lot numbers: Part Number 64733-120 Lot Number 611884, and Part Number 64753-126 and Lot Number 611881.","Novel PEEK VBR XS 16-22 MM, S-5, 26MM, Part Numbers : 64753-126. 
+
+Indicated for use in the thoracolumbar spine (T1 to L5) for partial or total replacement of a collapsed, damaged or unstable vertebral body due to tumor or trauma (i.e., fracture).  Intended for use with supplemental spinal fixation systems."
+46735,Z-1422-2008,2007-11-12,Device Design,NQP,Breaks:  Shear failure of the cable component of the system.,"Medtronic Sofamor Danek USA, CD Horizon Spinal System Agile Dynamic Stabilization Device,  REF 7901570, 15mm, 5.5mm dia x 70mm, size: 15mm x 70mm, for spinal fixation."
+52093,Z-1525-2009,2007-04-12,Error in labeling,NKB,"Labeling Issue:  The large Xia Anterior Staple was laser marked with an ""S"", indicating small.","Stryker Xia Dual Anterior Staple;
+Non Sterile; Catalog number 03820115; 
+Manufactured by Stryker Spine SAS, Cestas, France;
+Distributed by Howmedica Osteonics Corp, Mahwah, NJ 07430
+
+Single use device sterilized prior to use.  For anterior/anterolateral and posterior noncervical pedicle and non-pedicle fixation for the following: degenerative disc disease, spondylolisthesis, trauma, spinal stenosis, curvatures, tumor, psudoartrosis, and failed previous fusion."
+48185,Z-2066-2008,2007-11-07,Device Design,MNI,"This recall was initiated after Internal Engineering Testing of the conical seat design pedicle screws of sizes 5, 6 and 7 showed a potential of partial displacement of screw shank when used in combination with the single piece locking nuts. This partial displacement of the screw shank could finally lead to total separation and failure of the construct.","Allez Spine Laguna Pedicle Screw System, Non-Conical Screw Size (diameter x length) 6 x 50mm, Non-winged, Catalog # LG-PR0650"
+49444,Z-0155-2009,2008-08-21,Pending,NKB,This action is being taken voluntarily as a result of a Warning Letter issued to AlIez Spine LLC by the Food & Drug Administration. The Company decided it could better address the FDA's concerns regarding Current Good Manufacturing Practice requirements of the Quality System without any product in the market so it could focus all of its efforts on responding to the FDA.,"Allez Spine Cross Connectors; Catalog Number: LG-CC1001Cross Link, Small 30-37mm; LG-CC1002 Cross Link, Medium 37-50mm; LG-CC1003
+Cross Link, Lange 50-80mm; lT-T01003 Cross Link Torque Hex Driver, 2.5mm"
+50523,Z-0931-2009,2008-11-20,Device Design,MAX,screwdriver tip may break off and lodge in the screw head,"Low Profile U-Joint Driver for the SynFix Mini-Open System, Catalog number 03.802.231.
+
+The Synthes SynFix LR is indicated for use in patients with degenerative disc disease (DDD) at one or two contiguous levels from L2 to S1.  These DDD patients may also have up to Grade I spondylolisthesis at the involved level(s).  The interior of the spacer component of the SynFix LR can be packed with autograft."
+50677,Z-0964-2009,2008-11-07,Nonconforming Material/Component,NQP,the dimensional specifications are incorrect,"NFix II System 200 mm, Catalog number NX60200-1.
+
+spinal fusion surgery"
+50677,Z-0967-2009,2008-11-07,Nonconforming Material/Component,NPQ,the dimensional specifications are incorrect,"NFlex Stabilization System 200 mm, Catalog number NF60020-1.
+
+spinal fusion surgery"
+50185,Z-1017-2009,2008-10-31,Process control,MNI,"The thickness of the connector may be under specification, which could cause the implant to break during surgery or after implantation.","Medtronic TSRH Spinal System, 3Dx Splined Connector, Large; Medtronic Sofamor Danek, Memphis, TN; REF 8351512.
+
+The device is intended for orthosis, spinal pedicle fixation for degenerative disc disease.  The product is used as a pedicle screw fixation system of the non-cervical posterior spine in skeletally mature patients; posterior non-cervical, non-pedicle screw fixation or for anterior use for certain conditions."
+46888,Z-1479-2008,2008-02-13,Device Design,NKB,"Screw Head Dissociation: The polyaxial screw head may dissociate from screw shaft during surgery.  Also, the polyaxial screw driver is experiencing difficulty (broken/bent driver shafts, difficulty attaching screws to the driver and jamming of the collet.)","Sequoia Spinal System Surgical Kits; Pedicle screw spinal system; Non-sterile (kits intended to be sterilized prior to use); Rx Only; 
+
+The Sequoia Spinal System is designed to aid in the surgical correction of several types of spinal conditions. The product is a system of smaller devices used to provide stabilization during the development of a solid fusion mass."
+47424,Z-1593-2008,2008-03-24,Error in labeling,MNI,Reports received regarding disassembly of T-Handle Driver components during surgery dropping the closure top into the surgical site.,"PathFinder Spinal Fixation System T-Handle Driver; Part 2151-7 (13"" shaft); Non-sterile, Reusable Instrument; manufactured by Abbott Spine, Austin, TX  78727."
+52634,Z-0366-2013,2009-01-05,Device Design,NKB,The tulip portion of the screw assembly can disengage from the shank after implantation.,"7.5mm x 55mm Cannulated Screw Shank
+
+Subsequent Codes: KWP, KWQ, MNH, MNI"
+51933,Z-0370-2010,2009-05-28,Other,NQP,"The spacer cutter may jam during surgery, preventing use of the instrument and causing surgical delay.","Zimmer Dynesys top-loading cutter, spacer, Zimmer Spine, Minneapolis, MN; REF 07.01284.001."
+53606,Z-0439-2010,2009-10-02,Device Design,KWQ,Surgeons may apply an accidental axial torque to and/or over-angulate the All-In One Guide while implanting the screw. This may cause the screw not to seat properly in the locking ring and may cause the Thor screwdrivers to twist or break at the tip.,"Stryker Thor Anterior Plating System;
+Non Sterile
+Thor Standard Screw  6.5 x 22MM, spinal implant component"
+53144,Z-0503-2010,2009-08-05,Process control,KWP,Alphatec Spine discovered that the affected lots were not manufactured correctly in that the screw body portion of the assembly has only 22.5 degrees of angulation in the east-west plane instead of the designed 38-40 degrees.,Alphatec Spine Solanas Titanium Pedicle Screw Part Number 63035-14
+53968,Z-0641-2010,2009-11-19,Nonconforming Material/Component,MQP,The Pillar SA Implant Insertion Instrument 49-1100 may experience resistance in turning the activation knob while releasing an implant after intra-operative positioning.,"Orthofix Spinal Implants; Pillar SA PEEK Spacer System Instrument Case.
+Case contents: Implant Insertion Instrument, Straight Tamp, Bone Awl Drill Guide, Straight Drill, U-Joint Driver with and without retention, Flex Shaft Driver, Trial Insertion Instrument, Drill Tips, Cover Plate Inserter, Cover Plate Driver, Cover Plate Holder,  Ratcheting Handle, Torque Limiting Handle, Hex Driver, Distractors/Sizers, Sizers REF: 49-0021:  Orthoflex Spinal Implants, 1211 Hamburg Tnpk, Suite 300, Wayne, NJ 07470.
+
+The Pillar SA Implant Insertion Instrument is intended for intraoperative use in placing/inse"
+54169,Z-0763-2010,2009-10-12,Employee error,KWQ,"The threaded tip of the Reflex Hybrid Screw Extractor has been found to fracture the head of the screw, causing problems in removing the screw and possible damage to the screw and/or plate while attempting to remove the screw.","Stryker Reflex Hybrid Screw Extractor Inner Shaft;
+Not Sterile;
+Manufactured by: Stryker Spine SAS, Cestas, France;
+Distributed in the US by: Stryker Spine, 2 Pearl Court, Allendale, NJ.
+
+The threaded tip of the Reflex Hybrid Screw Extractor has been found to fracture the head of the screw, causing problems in removing the screw and possible damage to the screw and/or plate while attempting to remove the screw."
+54271,Z-0823-2010,2009-12-30,Process control,NKB,"The Xia 3 8.5mm Polyaxial screws, lot A91109 were anodized turquoise instead of Fuchsia.  The turquoise color is reserved for the 9.5 mm Xia 3 screws.","Stryker XIA 3 Polyaxial Screw, 8.5mm x 65 mm.  Catalog Number: 482318565.  
+Not Sterile;
+Manufactured by Stryker Spine, SA, Cestas, France.
+Distributed in the USA by Stryker Spine, Allendale, NJ
+
+Intended for use in the noncervical spine."
+51781,Z-1348-2009,2009-02-10,Labeling design,ODP,"Tip breakage, due to inadequate instructions for use.  The Technique Guide provided incorrect information related to use of the Torque Limiting Attachment during screw insertion and final tightening.","Synthes Zero-P StarDrive Screwdriver Shaft, T8, self-retaining, quick coupling, for use in spinal fusion surgery. Catalog # 03.617.902 Technique Guide."
+52090,Z-1611-2009,2009-04-30,Device Design,MNH,"The Mantis Rod Inserter Shaft was found to have deformation of the stainless stell split sphere when subjected to high forces, prohibiting the user from being able to grip the rod implantation and the split sphere may separate and fall into the patient.","Stryker Mantis Rod Inserter; Non Sterile, Manufactured by Stryker Spine SAS, Cestas, France.  Distributed by Howmedica Osteonics Corp; 325 Corporate Drive, Mahwah, NJ 07430.
+
+The MANTIS Spinal System is intended for posterior, non-cervical pedicle fixation for the following indications: degenerative disk disease, spodylolisthesis, trauma, spinal stenosis, curvatures, tumor, pseudoarthrosis and failed previous fusion."
+51138,Z-1670-2009,2009-02-11,Nonconforming Material/Component,KWP,Tip of Driver may break during use,"DePuy Spine Expedium SFX Cross Connector System Torque Driver Shaft, Non-Sterile, REF: 2894-10-300.
+
+Intended to provide immobilization and stabilization of spinal segments in skeletally mature patients as an adjunct to fusion in the treatment of acute and chronic instabilities or deformities of the spine."
+55613,Z-1746-2010,2009-08-25,Labeling mix-ups,KWQ,"The recall was initiated after the firm discovered that the affected lot was labeled incorrectly in that the packaging
+label indicates that the part number of the lot is 61002-026, which corresponds to a two-level Trestle Anterior Cervical Plate implant.","Trestle Anterior Cervical Plate 1-level assembly, Part Number: 61001-026.  Alphatec Spine, Carlsbad, CA 92008.
+
+Intended for the temporary stabilization of the anterior spine during the development of fusion in patients."
+52125,Z-1796-2009,2009-02-06,Device Design,MAX,"The firm received complaints regarding the use of the product in patients with poor bone quality, translational instability, difficulty implanting the cover plate and case of cover plate detachment.","Medtronic INTREPID Spinal System SPACER, 32X23, 8 DEG, Size: 10MM, Part Number: REF 7961810; 12MM, REF 7961812; 14MM, REF 7961814; 16MM, REF 7961816; 18MM, REF 7961818; 20MM, REF 7961820; Rx only, STERILE R.
+
+The INTREPID Spinal System is indicated for use with autogenous bone graft in patients with degenerative disc disease."
+52658,Z-1886-2009,2009-07-01,Other,MNH,The Trio 3.5MM Hex socket has been reported to break under high stresses.,"Stryker Trio Connector Hex Socket for Torque Wrench 3.5MM
+Not Sterile:
+Manufactured by: Stryker Spine SAS, Cestas, France;
+Distributed in the USA by: Stryker Spine, Allendale, NJ 07401
+
+The Trio 3.5MM Hex Socket is a reusable instrument, sterilized prior to use, used with the Trio Torque Wrench to facilitate final tightening of Trio connectors and 3.5MM Hex Screw Assembly. This Trio 3.5MM Hex Socket is used with the Trio implant system for posterior noncervical pedical and non pedical fixation of the spine."
+52115,Z-1921-2009,2009-03-04,Mixed-up of materials/components,KWP,SeaSpine has received reports relating to rust on the internal washer contained within the titanium seat assembly of certain Malibu Polyaxial and Malibu Reduction Screws.,"Malibu Polyaxial Screw, 6.5 x 45mm Part Number 12-6545
+
+Malibu Spinal System when used as a Pedicle Screw Spinal System or Spondylolisthesis Spinal Fixation Device System is to provide immobilization in the treatment of acute and chronic instabilities or deformities of the thoracic, lumbar, and sacral spine."
+62564,Z-2274-2012,2009-06-04,Component design/selection,NKB,"Atlas Spine, Inc. recalled their Apelo Modular Screwdriver, a component of the Apelo Pedicle Screw System Instrumentation, because of complaints received about the tip breaking. If the tip is fractured inside of the modular screw, the tip could become implanted in the body or if the entire screw is removed, it could cause a delay in the surgery.","Apelo Modular Screwdriver labeled in part: ""APELO PEDICLE SCREW SYSTEM***Modular Screwdriver***Atlas Spine, Inc.***www.AtlasSpine.com*** 1555 Jupiter Park Drive #4***Jupiter, Florida 33458***561-741-1108***Tissue Sleeve***MFG Date: XX/XX/XXXX***Lot #: XXXX***Weldment***MFG Date: 03/23/2009***Sleeve Assembly***MFG Date: XX/XX/XXXX***Lot #: XXXX***Qty: 1 Rx Only***Non-Sterile. Sterilize Prior to Use*** Rev. A***.  The Modular Screwdriver  is used to insert modular pedicle screw implants which are part of the Apelo System."
+51730,Z-2300-2009,2009-04-02,Nonconforming Material/Component,HSB,"Some devices could have been made with raw material lots that may have inclusions, and could result in decreased strength of the device.","Cannulated Screw Ballista Percutaneous Pedicle Screw System. 6/5 x 45MM;
+Biomet Spine, 100 Interpace Parkway, Parsippany, NJ 07054
+
+The screw devices are an internal fixation device intended to aid in the alignment and stabilization of fractures to the skeletal system until healing has occurred. Implants used in this application include non sterile and sterile bone screws."
+56502,Z-0087-2011,2010-07-29,Other,KWQ,The Manta Ray Cervical System was subject to corrective action by the firm after two (2) customer complaints were received alleging that screws were 'backing out' of the device during surgical procedures.,"Manta Ray: Anterior Cervical Plate (ACP) System, 510 (k) #K080690.  The labeling for the plate component reads in part:  'REF: 22-'**** MAT'L: Titanium per ASTM F-136, Lot: W****, Description:  Plate - 40 mm, Qty: 1.'  The labeling for the screw component reads in part: 'REF: 22-**** MAT'L: Titanium per ASTM F-136   LOT W****  Description:  Screw-Fixed Tapping 4x10mm   QTY: 1.
+Manta Ray Anterior Cervical Plate (ACP) System is intended for temporary stabilization of the cervical spine C2-C7 due to the following indications: DDD (defined as neck pain of discogenic origin with degeneration of the"
+56791,Z-0131-2011,2010-09-16,Other,NKB,"One of the two connector ends of the medium cross connector may not be fully secured to the rod after tightening. This may not be readily apparent to the operating surgeon, resulting in inadequate torsional stability.","ARRAY and POLARIS Spinal System Medium Cross Connector
+Non Sterile
+Biomet Spine, Parsippany, NJ. 07054"
+57188,Z-0967-2011,2010-10-22,Packaging process control,,Package Insert Incorrect,"StaXx XD Expandable Cartridge Convex Expandable Implant 25mm (L) x 9mm (W) x 7mm (H)
+Catalog number: 11-1525
+The StaXx XD System is a vertebral body replacement device intended for use in the thoracolumbar spine (TI-L5) to replace and restore height of a collapsed, damaged, or unstable vertebral body or portion thereof, due to tumor or trauma (i.e., fracture). The system is to be placed bilaterally and used with autograft or allograft and supplemental spinal fixation. The supplemental fixation system that is intended to be used with the StaXx XD System is the CapSure PS Spine System."
+57100,Z-1475-2011,2010-10-19,Employee error,MQP,"The IFU provided with the device contains incorrect information in the Indications for Use Section, stating the following:  The Theken Spine Vu a""POD Intervertebral Body Fusion Device is intended for use as a stand alone implant when used with the SpinPlate provided in the set.","Vu a-POD Intervertebral Body Fusion Device.  Packaged as surgical kits containing all implants and instruments required for a procedure.  Also packaged as individual instruments and implants in poly bags distributed as replenishment for surgical kits.  Theken Spine, LLC, Akron, OH 44306.
+
+Indicated for use as an adjunct for fusion in patients with degenerative disc disease (DDD) at one or two contiguous levels from L2 to S1."
+57211,Z-1608-2011,2010-10-22,Other,NKB,There is a possibility that certain Anti-Splay Caps may not mate properly during assembly of the construct to the Screw Body with Multi-Axial Reduction Screw Assemblies.,"ORTHOFIX Firebird Spinal Fixation System, Pedicle Screw Spinal System, Reduction Case, Part #68-0111, Lot #16518-LC18.
+
+Intended for use in conjunction with Multi-Axial Reduction Screw Assemblies. During assembly of a construct, the Anti-Splay Cap locks onto the Screw Body to prevent the Screw Body tabs from splaying (spreading apart). The Anti-Splay Cap is subsequently removed from the Screw Body after assembly of the construct.
+The Anti-Splay Cap is a stainless steel machined instrument.  The instrument is used within the Firebird Reduction Kit (Domestic, 44-9050) and the ICON Reduction Kit "
+54625,Z-2356-2010,2010-02-01,Process control,FRN,"Defects include, but not limited to: Not sterile, not properly labeled, drugs and swabs may be ineffective, and catheter tips may break in patients.","Stryker Pain Pump 2 Luer Cap,  REF 525-401,  Rx,  Sterile, Product of Ireland Manufactured for Stryker Instruments Kalamazoo MI"
+56343,Z-2583-2010,2010-07-23,Error in labeling,MQP,"A potential for the implant holder tip to break off and lodge in the SynFix-LR implant, which pose a potential risk  to the patient.","SynFix-LR Spinal Implant System (Implant Holder for SynFix-LR and surgical technique brochure) 
+ 
+The implant holder is used to place the implant into the vertebral disc space."
+59213,Z-0008-2012,2011-06-07,Device Design,MRW,Two of the Implant Driver Assembly tips were reported to break during surgery.,"OSTEOMED SPINE Facet Fixation System PrimaLOK FF Threaded Implant Driver Shaft OsteoMed L.P. 3885 Arapaho Road, Addison, Texas 75001"
+59756,Z-0034-2012,2011-07-15,Component design/selection,FZS,The firm learned that the Torque Driver Handles were not actuating at a proper torque.  It was determined that the handles were speed determinant and could output a higher torque if the handles were turned at a very slow speed.,"Axle Interspinous Fusion System Torque Driver Handle, Model #: X060-0323, Lot # 525941, S/Ns 001-017, Lot # 525942, S/Ns 001-050, Mfr. By: Bradshaw Medical Inc., Kenosha, WI 53144
+
+The Axle Torque Driver Handle is used to lock the set screw into the locking plate."
+60004,Z-0104-2012,2011-09-23,Labeling False and Misleading,ODP,"LABELING CORRECTION - Following review of labeling and promotional materials associated with the Zero-P Implant system, it was found that the materials reference a study where PEEK-CR is utilized as a cervical interbody spacer.  PEEK-CR is not currently indicated for use as a cervical interbody spacer.","Synthes Spine Zero-P Instruments and Implants.
+
+ Zero-profile anterior cervical interbody fusion (ACIF) device."
+69615,Z-0220-2015,2011-03-09,Device Design,MAX,"Biomet Spine, LLC. announces voluntary recall of Durango Anchored ALIF Plate due to the set screw component potentially becoming dislodged from the plate assembly.","LANX, REF, PCR8XXX-XXX, LOT, RXONLY.  Packaged within aluminum sterilization case.
+
+Product Usage:
+The Durango implant is intended for spinal fusion procedures to be used with autogenous bone graft in skeletally mature patients with degenerative disc disease (DDD) at one or two contiguous spinal levels from L2S1."
+60525,Z-0459-2012,2011-11-09,Component design/selection,IYE,Reports of gantry rotation without receiving a movement command caused by an overload within the drive signal power line.,"ARTISTE and ONCOR linear accelerators with G31 mother board.
+
+ARTISTE and ONCOR are manufactured by Siemens Medical Solutions, Roentgenstrasse 19-21, Kemnath, Germany.
+
+ARTISTE, ONCOR and PRIMUS family of linear accelerators deliver X-ray photon and electron radiation for therapeutic treatment of cancer."
+63145,Z-1565-2014,2011-12-23,Device Design,MAX,"It has been verified through field use that there are two possible breakages that may occur when using SI50001 Revision D Lock Shaft Inserter, possibly resulting in instrument fragments entering the sterile field:
+Impact Cap: The impact cap on the Lock Shaft Inserter can shear off under high-impact force during insertion and removal.
+Pin: The pin used to guide the Lock Shaft Inserter into the ma","SpineFrontier S-Lift Lock Shaft Inserter, an instrument used with S-LIFT Intervertebral Body Fusion Device in spinal fusion surgery.  Product Usage: The S-Lift Lock Shaft SI50001 mates with SI50002, Implant Inserter, to aid in securing the implant to the whole implant inserter assembly, SI50000."
+61811,Z-1649-2012,2011-11-22,Nonconforming Material/Component,KWQ,"Captiva Spine is recalling the SmartLOX Cervical Plate components 12 & 14 mm Drill Bits, Single Barrel Variable Drill Guides, and Double Barrel Fixed Drill Guides.  The components are part of the instrumentation kit  used to complete an anterior screw fixation of the cervical spine.  There is a potential risk for the drills to not properly fit through the drill guides due to an overlap in the dime","Accessories for the Captiva Spine SmartLOX Cervical Plate System.     Products are labeled in part:  
+
+""***Part Number CP50150***Single Barrel Variable Drill Guide***Lot Number 1500705A or Lot Number 06110041***""       
+
+""***Part Number CP50160***Single Barrel Fixed Drill Guide***Lot Number 1500707A or Lot Number 06110043***""     
+
+""***Part Number CP50170***Double Barrel Fixed Drill Guide***Lot Number 1500708A or Lot Number 06110044***""
+
+ Products are packaged individually and shipped as replacement parts to be placed in the SmartLOX Cervical Plate System tray.
+
+The Captiva Spine SmartLOX Cerv"
+61623,Z-1698-2012,2011-08-24,Reprocessing Controls,MAX,The inserters have the potential to break.,"Transforminal Lumbar Interbody Fusion (TLIF) PEEK Inserter used in the Genesys Spine Apache"" Interbody Fusion System.
+
+The TLIF PEEK inserter is used to introduce the TLIF PEEK implant into the patients spine by threading the implant onto the tip of the inserter shaft. Once the implant is seated within the vertebrae the inserter is removed by unthreading the inserter from the implant."
+64989,Z-1737-2013,2011-12-30,Vendor change control,MNI,One of the rods in each of two test constructs did not meet fatigue requirement as outlined in ASTM F1717-04 dynamic compression testing 5 million cycles.,"KRD1 PedFuse Rods, Model:  IM80100-13 Rev B
+
+Product Usage:  Pedicle rods are cylindrical rods which act as a linking mechanism between pedicle screws. The rod sits with the pedicle screw tulip and they are locked into place with a set screw or locking cap. The rod may be placed along several pedicle screws. Component rods are used during implantation of pedicle screw system devices intended to provide immobilization and stabilization of spinal segments of skeletally mature patients."
+58536,Z-2723-2011,2011-05-20,Device Design,HXX,"Zimmer Spine, Inc. is initiating a voluntary recall regarding an increased risk of rounding or partial rounding of the hex tip on the 3566-1 (long) and 3566-2 (short) Closure Top Driver used for insertion, provisional tightening, and final locking of Closure Tops during the screw and rod construct assembly of the Pathfinder NXT Pedicle Screw System.
+
+When the hex tip of the Closure Top Driver is","Pathfinder NXT Closure top driver - short, REF 3566-2, Zimmer Inc., Warsaw, IN
+
+Product Usage:  The Closure Top Driver is used in conjunction with compressors, distractors, and reducers, as needed, to manipulate and hold the spine into the desired position via loosening/tightening maneuvers on the provisionally inserted closure tops of the construct assembly. After confirmation of correct screw and rod placement, the Closure Top Driver is used to apply final torque to the provisionally tightened closure tops to secure the construct assembly. The Closure Top Driver is also used to remove previo"
+59021,Z-2876-2011,2011-06-28,Other,NKB,Screws are longer then size etched on the screw.,"CD HORIZON (R) SOLERA (TM) FAS, REF 54410006035, pedicle screw, Rx only, Medtronic Sofamor Danek USA, 1800 Pyramid Place, Memphis, TN  38132
+
+Intended to help provide immobilization and stabilization of spinal segments as an adjunct to fusion of the thoracic, lumbar, and/or sacral spine."
+58381,Z-3033-2011,2011-03-15,Other,MRW,"This recall has been initiated due to Pull Pins that may disengage from the Facet Screw during the compression step, requiring that compression be completed with a device driver rather than the compression tool.
+
+Use of this product may result in less than optimal compression leading to pseudoarthrosis, non-union or facet pain.","PERPOS PLS, CATALOG #'s 9045-01 & 9045-02
+
+A sterile, medical device kit consisting of the components listed in Table 1-1 below. The kit is used by medical professionals to stabilize the spine as an aid to fusion through immobilization of the facet joints."
+58381,Z-3034-2011,2011-03-15,Other,MRW,"This recall has been initiated due to Pull Pins that may disengage from the Facet Screw during the compression step, requiring that compression be completed with a device driver rather than the compression tool.
+
+Use of this product may result in less than optimal compression leading to pseudoarthrosis, non-union or facet pain.","Catalog # 9024-00 or LSW-S-3040 for 4.5mm BONE-LOK PLS Implant
+
+A sterile, canulated screw that is supplied as a stand-alone product. The 4.5mm BONE-LOK PLS Implant is also supplied as a component of the Single Use PERPOS PLS System (9045-01 and 9045-02). The labeling and instructions for use for the 4.5mm BONE-LOK PLS a Implant (9024-00) are provided in Appendix C."
+58473,Z-3162-2011,2011-04-01,Device Design,NKB,"Upon reaching torque limit, there is a possibility the product may jam or exhibit a ratchet direction switch from forward to reverse.","Ratcheting Torque Limiting Handle, Catalog Number 52-1012, Orthofix Spinal Implants, Firebird Spinal Fixation System, Firebird Spinal Fixation System DDD Instrument Case.
+
+Product is intended for use with the Set Screw Driver (52-1061) and Adjustable Counter Torque Wrench (52-1265) to perform the final tightening of set screws in a spinal implant construct."
+59290,Z-3207-2011,2011-03-11,Labeling Change Control,NKB,"Labeling Correction -- The locking cap was not able to be loosened, resulting in the breakage of the screwdriver or the rod to be cut and the assembly to be removed (screw, cap, and rod).  This poses a potential risk of significant prolongation of OR time.","Synthes T1 Matrix Locking Cap of the Synthes Matrix System, Part Number 04.632.000.
+
+Intended for posterior pedicle screw fixation, posterior hook fixation, or anterolateral fixation."
+62773,Z-0001-2013,2012-06-18,Labeling design,NKB,Synthes is initiating a Medical Device Labeling Correction following a detailed review of the current labeling in response to reported complaints.  Synthes has identified technique measures and has updated the labeling associated with this system.  The labeling reflects updated technique recommendations and emphasizes the importance of avoiding rod mis-alignment.,"MIRS for MATRIX Spine System.  Minimally Invasive Reduction Screw (MIRS) for percutaneous instrumentation of the thoracolumbar spine.
+
+The Synthes USS are non-cervial spinal fixation devices intended for posterior pedicle screw fixation (T1-S2/ilium), posterior hook fixation (T1-L5), or anterolateral fixation (T8-L5)."
+63157,Z-0036-2013,2012-08-30,Nonconforming Material/Component,KWQ,Lines on the screw gauge may not placed on the caddy properly which could result in improper measurement of screws.  An incorrect gauge could measure a screw to be approximately 1 mm shorter than its actual length.,"ATLANTIS(R) Anterior Cervical Plate System VARIABLE ANGLE SCREW MODULE, REF 176-503, QTY:  1 EA, Rx only, Medtronic Sofamore Danek USA, Inc., 1800 Pyramid Place, Memphis, Tennessee 38132.
+
+Orthopedic.
+This instrument is a precision device which may incorporate a measuring function and has uses as described on the label. Unless labeled for
+single use, this instrument may be re-used."
+63157,Z-0037-2013,2012-08-30,Nonconforming Material/Component,KWQ,Lines on the screw gauge may not placed on the caddy properly which could result in improper measurement of screws.  An incorrect gauge could measure a screw to be approximately 1 mm shorter than its actual length.,"ATLANTIS(R) Anterior Cervical Plate System FIXED ANGLE SCREW MODULE, REF 176-504, QTY:  1 EA, Rx only, Medtronic Sofamore Danek USA, Inc., 1800 Pyramid Place, Memphis, Tennessee 38132.
+
+Orthopedic.
+This instrument is a precision device which may incorporate a measuring function and has uses as described on the label. Unless labeled for
+single use, this instrument may be re-used."
+63385,Z-0168-2013,2012-09-25,Nonconforming Material/Component,MNH,"The firm initiated the recall because the stainless steel guide-wire of the
+Illico MIS Fixation System did not completely fit/pass through the tip of certain Illico Ti
+Cannulated Polyaxial Screws, therefore rendering such screws nonfunctional.","ILLlCO MIS Posterior Fixation System,  Bone-screw Internal Spinal Fixation System,
+Orthosis, Spinal Pedical Fixation
+Orthosis, Spondylolisthesis Spinal Fixation
+
+
+The ILLICO MIS Posterior Fixation System is intended to facilitate the surgical correction of noncervical spinal deformities by providing temporary internal fixation and stabilization during bone graft healing and/or fusion mass development. When used for a minimally invasive posterior approach ILLlCO MIS Instrumentation is used in conjunction with polyaxial screw components. The ILLICO MIS Posterior Fixation System is intended for u"
+63103,Z-0239-2013,2012-09-04,Error in labeling,NQP,"Zimmer Inc., is initiating a correction to the patient labels of products manufactured before March 20I0 by the Zimmer GmbH production site in Winterthur, Switzerland, after receiving four complaints of a discrepancy between product patient labels and product labels with respect to the reference and lot numbers of the product. While the information printed on the product label is correct, the info",Dynesys Revision + set screw
+63103,Z-0240-2013,2012-09-04,Error in labeling,NQP,"Zimmer Inc., is initiating a correction to the patient labels of products manufactured before March 20I0 by the Zimmer GmbH production site in Winterthru, Switzerland, after receiving four complaints of a discrepancy between product patient labels and product labels with respect to the reference and lot numbers of the product. While the information printed on the product label is correct, the info",Dynesys HA Pedicle + set screw
+63103,Z-0241-2013,2012-09-04,Error in labeling,NQP,"Zimmer Inc., is initiating a correction to the patient labels of products manufactured before March 20I0 by the Zimmer GmbH production site in Winterthur, Switzerland, after receiving four complaints of a discrepancy between product patient labels and product labels with respect to the reference and lot numbers of the product. While the information printed on the product label is correct, the info","DTO"" Implant"
+63144,Z-0412-2013,2012-08-28,Device Design,KWP,Inspan Compressors may break at weld causing a loss of compression,"Spine Frontier Inspan compressors
+Part Number: 11-60004.
+
+Inspan compressors provide pressure to drive spikes of Inspan implants into the spinous process bone, resulting in fixation of the implant."
+63633,Z-0413-2013,2012-09-20,Nonconforming Material/Component,MNI,"Captiva Spine recalled their CapLOX II Final Torque Driver, Indicator due to the device prematurely breaking","CapLOX II Final Torque Driver, Indicator is a Pedicle screw spinal system.
+
+The CapLOX II Spinal System is a posterior, non-cervical pedicle fixation system intended to provide immobilization and stabilization of spinal segments in skeletally mature patients as an adjunct to fusion in the treatment of the following acute and chronic instabilities or deformities of the thoracic, lumbar, and sacral spine including degenerative spondylolisthesis with objective evidence of neurologic impairment, fracture, dislocation, scoliosis, kyphosis, spinal tumor, pseudoarthrosis and failed previous fusion."
+63683,Z-0594-2013,2012-11-12,Device Design,MAX,"Zimmer Spine has received reports of the PEEK Ardis Interbody Spacer breaking into fragments when too much lateral force is applied to the Ardis Inserter. If the PEEK Ardis Interbody Spacer breaks during implantation, surgical delays of up to 60 minutes could occur.  Sharp edges of the broken implant may contact and damage adjacent structures, requiring surgical intervention. Observed health risks","Zimmer Spine Ardis Inserter, Rx, non-sterile"
+63559,Z-0659-2013,2012-09-20,Device Design,MAX,Zimmer Spine is  has received complaints of difficulty in turning the implant release knob of the TM Ardis Inserter after final positioning of the TM Ardis interbody spacer implant. There has been two reports where the inserter instrument was inadvertently removed from patient with the implant still engaged. The correction includes revised directions explaining the technique to remove the implant,"The TM Ardis Interbody System Inserter Stainless Steel, Rubber, Silicone Non Sterile Rx only.
+
+The TM Ardis Inserter is intended for delivery of the TM Ardis Implant into the cleared disc space. The implant is secured to the inserter via finger-tightening the knob of the inserter shaft allowing the lateral grasping arms to secure the implant. Once the implant is inserted and its position confirmed radiographically, the inserter is removed from the implant by turning the shaft knob counterclockwise to loosen the lateral grasping arms from the implant."
+63665,Z-0705-2013,2012-11-07,Component change control,NKB,"Polyaxial screws 8x 80 and larger may disassociate when inserting in the Ilium., VIPER large diameter long screws in high-torque circumstances, the screw shank has the potential to separate from the polyaxial head","DePuy Spine  VIPER POLY SCREW 5.5  8 X70MM Tl
+Product Code: 1867-15-870 
+
+
+ 
+
+Spinal Implant Component."
+62943,Z-0781-2013,2012-08-06,Component design/selection,KWQ,"Although the reported incidence is low, there is the potential for the drill stop to slip on the drill bit resulting in an adverse event.","Synthes(R) Spine Vectra, Vectra-T and Vectra-One Anterior Cervical Plating for Spinal Fusion -  2.5mm Drill Bit, graduated 12mm - 26mm adjustable depth, Part Number 03.613.011.
+
+Synthes Vectra System, Synthes Vectra-One System and Synthes Vectra-T System is intended for anterior plate and screw fixation of the cervical spine (C2-C7)."
+62943,Z-0782-2013,2012-08-06,Component design/selection,KWQ,"Although the reported incidence is low, there is the potential for the drill stop to slip on the drill bit resulting in an adverse event.","Synthes(R) Spine Vectra, Vectra-T and Vectra-One Anterior Cervical Plating for Spinal Fusion, Adjustable Drill Stop, Part Number 03.613.012.
+
+Synthes Vectra System, Synthes Vectra-One System and Synthes Vectra-T System is intended for anterior plate and screw fixation of the cervical spine (C2-C7)."
+62993,Z-0932-2013,2012-08-24,Labeling mix-ups,MAX,Implants were incorrectly laser marked as 23mm instead of  28mm.,"Cynch Lordotic T-PLlF Implant.  Intervertebral fusion device with bone graft, for use with supplemental fixation."
+61117,Z-1037-2012,2012-02-06,Device Design,max,"The 8mm and 10mm Rotating Cutters may fracture during use, specifically during disc space preparation.  If an 8mm or 10mm Rotating Cutter does Fracture during use, it may result in a surgical delay estimated to be 30 minutes or greater due to preparing the disc space using other instruments or methods and/or retrieving the instrument fragment.","Orthofix rotating cutter used in spinal fusion procedures with the FORZA Spacer System.  Catalog Number 89-0452 (8mm Rotating Cutter), 89-0454 (10mm Rotating Cutter), and 89-0030 (FORZA Discectomy Case). Manual surgical instrument comprised of stainless steel and titanium."
+70383,Z-1146-2015,2012-11-30,Process control,NKB,Biomet Spine LLC is recalling the Set Screw 5.5 mm Rod due to the set screw being out of specification,"Set Screw 5.5 mm Rod - Model #7703-1600. 
+Product Usage:  The titanium alloy set screw is used to seat a 5.5 mm titanium alloy, commercially pure titanium or cobalt chrome rod into a pedicle screw tulip in order to create a spinal fixation construct. The Set Screw is provided to the user non-sterile and is used across three Biomet Spine product lines; Silverton Spinal Fixation System (Silverton), Silverton-D Spinal Fixation System (Silverton-D) and Telluride Minimally Invasive Spinal Fixation System (Telluride).
+
+The primary packaging for the Set Screws is an aluminum sterilization case that h"
+61346,Z-1455-2012,2012-01-24,Nonconforming Material/Component,KWQ,The firm has received complaints that the locking ring that sits in the head of the screw can come out of the screw head when engaged with the screwdriver if the screwdriver is improperly angled.,"Quintex Cervical Plating System - Screws. The Quintex Cervical Plating System is intended for the treatment of cervical spinal instability. The Quintex Cervical Screws are available in three different versions: semi-constrained, constrained, and dynamic.  The screws all have a head diameter of 4.0mm and vary in length from 10mm to 22mm.  Rescue screws are also available with a 4.5mm head diameter and lengths of 11-19mm."
+61756,Z-1676-2012,2012-03-19,Device Design,MAX,"Alphatec Spine has received several complaints (n+4) on the Alphatec Solus Distal Deployment Wrench for twisting or bending, which has been discovered either during or after instrumentation use. A fifth complaint received in which it was reported that the spline tip of the Alphatec Solus Proximal Deployment Wrench had sheared from the instrument upon use.","SOLUS Anterior Lumbar Interbody Fusion Spinal
+Spacer System, Solus Proximal/Distal Deployment Wrenches, 510(k) K102402.
+
+The Alphatec Solus Anterior Lumbar Interbody Fusion (AUF) System is indicated for spinal fusion procedures in skeletally mature patients with degenerative disc disease (DOD) at one or two contiguous levels from L2-S1 with up to Grade 1 spondyiolisthesis or retrolisthesis at the involved level(s). DOD is defined as back pain of discogenic origin with degeneration of the disc confirmed by history and radiographic studies. These patients should be skeletally mature and have had"
+61766,Z-1706-2012,2012-01-12,Mixed-up of materials/components,NKB,Stryker received four reports regarding a handle which separates at the point where it is welded to the shaft on the Xia 3 Anti-Torque Key during surgery.,"Stryker Xia 3 Anti-Torque Key Manual Surgical Instrument; Catalog Number 48237026.  
+
+
+Product Usage:  :
+Reusable instrument used to aid in the final tightening of the spinal construct. Intended Use: The Anti-Torque Key allows the Torque Wrench to align with the tightening axis and maximizing the torque needed to lock the implant assembly during final tightening of the spinal construct."
+64985,Z-1871-2013,2012-11-09,Device Design,FZX,"Prior to use in surgery, the Drill Guides were presenting noticeable degrees of denting and/or bending.  As a result, drills and taps could not be directed down guides during surgery due to mechanical interference.","Drill Guide - Chameleon FacetFuse Fixation System, Model: 11-00028 Rev. A
+
+FacetFuse Drill Guides were designed to provide a concentric pathway for the drills and taps to access the bone while protecting the soft tissue from the cutting geometry of the drills/taps. In addition the drill guide is used as a reference to measure depth that the drills and taps are protruding into bone, which is measured by depth markings at the proximal end of the drills/taps relative to the proximal end of the drill guide. These devices were used during implantation of spinal intervertebral body fusion devices in"
+61927,Z-1931-2012,2012-05-22,Process design,NBC,"Certain lots of the affected products may have significantly decreased precision relative to the package insert, which could result in an increased frequency of false positive or false negative results. These false positive and false negative results are unpredictable within lots and may not be detected by Quality Control testing.","Alere Triage BNP PN 98000XR
+
+Intended to be used as an aid in the diagnosis and assessment of severity of congestive heart failure (also referred to as heart failure)."
+62566,Z-2120-2012,2012-06-15,Labeling False and Misleading,ODP,"Exactech, Inc. initiated a recall of Equinoxe Replicator Plates, Equinoxe Locking Screws, Equinoxe Compression Screw Kits, Equinoxe Fracture Adapter Tray Screws, and Octane-C Intervertebral fusion devices due to the firm determining that the device labeling identifies the affected parts as having a ten year shelf life; however, the packaging configuration that was used it qualified to a five year","Octane-C Cervical, 6 Lordotic
+Intended for anterior cervical spine intervertebral body fusion procedures at one level (C3-C7)."
+51437,Z-2273-2012,2012-05-29,Device Design,KWQ,"On May 9th 2012 Alphatec Spine received a complaint which reported that the distal tip
+of the Trestle Luxe Slide Alignment Tool (Part Number 71721), does not properly fit into
+the hexalobe screw on the Trestle Luxe Plate.","TRESTLE LUXE Anterior Cervical Plating System, Product code KWQ. 510(k) K102820.
+
+The TRESTLE LUXE Anterior Cervical Plating System is a temporary device used to stabilize the cervical spine during bone fusion development. Device implants include a range of plate sizes and bone screws to provide the versatility required for the specific indications noted. Fixation is achieved by means of a rigid plate that is surgically attached to the spine with bone screws. The TRESTLE LUXE Anterior Cervical Plating System is intended for use in the anterior cervical spine (C2-C7). Patients with trauma (incl"
+62842,Z-2333-2012,2012-07-25,Nonconforming Material/Component,NKB,"There is a possibility that the screw channel that holds the rod in place may be out of tolerance.  When the depth of the channel is not deep enough, the rod may not be able to provide ample compression on the insert preventing the screw head from locking down to the bone screw.","Aesculap S4 Element 4.5mm Polyaxial Screws (ST240T, ST241T, ST242T, ST243T, ST244T, and ST245T).
+
+The S4 Spinal System is intended for anterior/anterolateral and posterior, non-cervical pedicle and non-pedicle fixation. Fixation is limited to skeletally mature patients and is intended to be used as an adjunct to fusion using autograft or allograft. The device is indicated for treatment of the following acute and chronic instabilities or deformities: 1 - degenerative disc disease, 2 - spondylolisthesis, 3 - trauma, 4 - spinal stenosis, 5 - deformities or curvatures, 6 - tumor, 7 - pseudoarthros"
+62926,Z-2368-2012,2012-07-15,Error in labeling,MQP,The firm voluntarily recalled the device after they discovered that the sterilization recommendations on the product insert did not pass sterilization validation.,"Enduramesh Corpectomy Spacer System
+
+Product Usage: The Enduramesh is a vertebral body replacement system intended for use in the thoracic and lumbar spine (T1-S1) to replace a collapsed, damaged or unstable vertebral body due to tumor or trauma/fracture. The device is intended for use with either allograft or autograft. The device may be used with a cleared supplemental fixation system based on surgeon discretion and preference."
+69033,Z-2573-2014,2012-09-10,Nonconforming Material/Component,KWP,Some set screw thread profiles were found not to be within specifications.,"STREAMLINE CT CERVICO-THORACIC SYSTEM; SET SCREW
+REF 26-SETSCREW
+NON-STERILE, SINGLE USE, RX ONLY"
+66439,Z-0357-2014,2013-10-09,Device Design,KWQ,"Zimmer Spine, Inc. is initiating a correction regarding the Trinica ALP Instrument Tray, part 07.01058.001 (all lots).  The Ratchet Handles, part 07.00438.001 may not be effectively sterilized if left in their designated location(s) in the instrument tray.  This is due to the current bracketing in the tray potentially interfering with complete steam penetration into the cannulated handle.","Trinica Anterior Lumbar Plate (ALP) system, part 07.01058.001.  Non Sterile, Rx only. The Trinica Anterior Lumbar Plate System is a temporary supplemental fixation device consisting of a variety of shapes and sizes of plates and screws.  The Trinica Anterior Lumbar Plate System is used as an implant for the correction and stabilization of the spine.  This system provides temporary stabilization and augments the development of a solid spinal fusion.  Additionally, this system provides the surgeon with the ability to supplement an interbody device with anterior plate fixation.  The Trinica Anter"
+66300,Z-0359-2014,2013-08-22,Device Design,HWC,Polaris Translation Screw Failures were recently reported to Biomet Spine.  These failures are generally described as dissociation of the screw head from the shaft of the Polaris Translation Screw.,"BIOMET Spine,  5.5 TI 5.5x50mm Translation Screw Polaris 5.5 TI Spinal System. Rx Only.  Non-Sterile.
+
+Intended for immobilization and stabilization as an adjunct to fusion as a pedicle screw fixation system"
+66836,Z-0400-2014,2013-11-04,Process control,OVD,"Lanx, Inc. is recalling various lots of Timberline MPF Straight Split Tip Driver - Short (""Driver"") because the width of the most distal end from the Driver handle (the tip of the hex portion of the Driver) is oversized.","LANX Timberline MPF Lateral Modular Plate Fixation System Straight Split Tip Driver - Short (""Driver""). Model Number 8630-0107.
+
+The Timberline MPF device is an intervertebral body fusion device consisting of a PEEK intervertebral spacer, titanium plate, and screws. The PEEK spacer has a generally rounded shape with various heights and footprints and has a hollowed out central area to accommodate autogenous bone graft. The upper and lower surfaces have a series of transverse grooves formed to improve stability and fixation once the device is inserted. The titanium plate has holes for receiving"
+66538,Z-0455-2014,2013-09-30,Process design,OVE,A potential non conformance was identified with the Zero-P VA plate where the screw could back out if the blocking mechanism is not visually confirmed to properly cover the head of the screw.,"Synthes Zero-P VA Implant 7 MM Height Parallel Sterile
+
+The Synthes Zero-P VA Implant 7 MM Height Parallel Sterile is a stand alone anterior cervical interbody fusion device indicated for use in skeletally mature patients with degenerative disc disease (DDD) with accompanying radicular symptoms at one level from C2-T1."
+66273,Z-0624-2014,2013-09-11,Process change control,HXB,Bone Probes used to create a pathway in pedicle bone were manufactured and marked to incorrect specifications.,PedFuse Bone Probe; Part: SI81008 spinal pedicle fixation.
+67093,Z-0627-2014,2013-10-07,Labeling False and Misleading,ODP,"As the result of a recent internal review of regulatory documents, we have determined that the 10 mm x 12 mm Webless C-Plus implants were incorrectly documented as meeting the requirement for labeling as a partial Vertebral Body Replacement Device (VBR).  While the use of this device as a partial VBR is unlikely due to the size of the device, use of this device as a partial VBR could result in a s","C-Plus"" 10mm x 12mm Webless implants
+
+Pioneer Surgical's C-Plus "" 10mm x 12mm Webless implants are cervical intervertebral fusion devices that are intended to stabilize a cervical spinal segment to promote fusion in order to restrict motion and decrease pain. They are intended for use with supplemental fixation and autograft. These implants are manufactured from PEEK (Polyaryletheretherketone) polymer with tantalum marker pins for radiographic visualization."
+64265,Z-0896-2013,2013-02-01,Device Design,KWP,"There is a possibility that the Set Screw (p/n 90-2923) sub-component of the Parallel Rod Connector Assembly (p/n 52-6800) & Axial Rod Connector (p/n 52-6700) may crack during final tightening.  Orthofix Inc received six (6) customer complaints related to set screw cracking between November 15, 2010 and December 2012.","Firebird Spinal Fixation System, Parallel Rod Connector (52-6800) and Axial Rod Connector (52-6700).  
+
+Product Usage:
+The connector assemblies allow for rod components to be connected side-to-side, or end-to-end and eliminate the need of rebuilding the entire system with a longer rod in order to include the new vertebral levels."
+64421,Z-0921-2013,2013-02-20,Employee error,KWQ,"Manufacturing residue may be present on the cervical
+screws. Use of this product may result in patient infection, delayed fusion or non-fusion (pseudarthrosis), inflammatory response, or revision surgery.","3.75mm x 12mm Fixed Cervical Screws.  Components of the Genesys Spine Anterior Cervical Plate System
+
+Product Usage:  is intended for anterior screw fixation to the cervical spine."
+67017,Z-0967-2014,2013-11-15,Nonconforming Material/Component,HAW,"Brainlab has determined that pins of thee Instrument Star Unit ML (Calibration with ICM4) with specific serial numbers might have been made of an incorrect material that is not suitable for the necessary disinfection and sterilization of the product. If corrosion occurs and is not detected by the user, and the device is used during surgery, corroded particles of the pin could, directly or indirect","BrainLAB's VectorVision spine is intended for use as an intraoperative image-guided localization system for minimally invasive surgery. It links a freehand probe, tracked by a passive marker sensor system to virtual computer image space on a patient's preoperative image data that is processed by a VectorVision workstation.
+The system is indicated for any medical condition in which the use of stereoscopic surgery may be appropriate and where a reference to a rigid anatomical structure, such as the skull, the pelvis, a long bone or vertebra can be identified relative to a CT, x-ray, or MR-based "
+70060,Z-0978-2015,2013-08-22,Component design/selection,OVD,"The inner diameter of the Sleeve shaft is undersized, resulting in interference fit when inserting the Anchored Lateral Straight Retractable Awl or the Anchored Lateral Straight Retractable Drill into the Sleeve shaft.","Timberline Anchored Lateral Variable Retractable Sleeve LITPCR8600-2101-07, Model No. 86300204 
+
+Timberline Anchored Lateral Variable Retractable Sleeves (the Sleeves) are used with the Timberline MPF System to help establish access into the vertebrae for the screws utilized to anchor the plate to the vertebrae."
+66660,Z-1089-2014,2013-10-29,Component design/selection,KWQ,There is a possibility that the locking mechanism of the Azure Anterior Cervical Plate may fracture during or after implantation.,"Azure Anterior Cervical Plate System, 2-Level Plate, 36 mm, Implant Grade Titanium and Nitinol, Orthofix Inc., RX Only
+
+The Azure Anterior Cervical Plate System is a temporary implant, intended for anterior fixation to the cervical spine from C2 to C7 and is indicated for: A. Degenerative disc disease, B. Spondylolisthesis, C. Trauma, D. Spinal Stenosis, E. Deformities, F. Tumor, G. Pseudoarthrosis, and H. Revision of previous surgery. The Azure Anterior Cervical Plate System is comprised of a variety of non-sterile, single use, titanium alloy and nitinol components. The system is attached to "
+64586,Z-1415-2013,2013-02-20,Labeling design,MNI,The recall of the Loaner Bin and Sterilization Trays for implants and instruments was initiated by Spinal Solutions because the directions for use and surgical techniques were not being provided to every physician and for every surgery.,"12mm x 27mm x 8mm	
+12mm x 27mm x 9mm	
+12mm x 27mm x 10mm	
+12mm x 27mm x 11mm	
+12mm x 27mm x 12mm	
+12mm x 27mm x 13mm	
+12mm x 27mm x 14mm
+
+Product Usage:
+Spinal Solutions distributes a variety of spinal fixation devices in loaner bins or on consignment. The company has decided to provide directions for use and surgical techniques electronically on the companys website. The company has created a label intended to inform the user of the existence of the websites and the information it contains. Indications for use: multiple."
+64586,Z-1417-2013,2013-02-20,Labeling design,MAX,The recall of the Loaner Bin and Sterilization Trays for implants and instruments was initiated by Spinal Solutions because the directions for use and surgical techniques were not being provided to every physician and for every surgery.,"Copperhead IBFD, Large Neutral, 6mm	
+Copperhead IBFD, Large Neutral, 7mm	
+Copperhead IBFD, Large Neutral, 8mm	
+Copperhead IBFD, Large Neutral, 9mm	
+Copperhead IBFD, Large Neutral, 10mm	
+Copperhead IBFD, Large Neutral, 11mm
+
+Product Usage:
+Spinal Solutions distributes a variety of spinal fixation devices in loaner bins or on consignment. The company has decided to provide directions for use and surgical techniques electronically on the companys website. The company has created a label intended to inform the user of the existence of the websites and the information it contains. Indications for u"
+64586,Z-1418-2013,2013-02-20,Labeling design,KWQ,The recall of the Loaner Bin and Sterilization Trays for implants and instruments was initiated by Spinal Solutions because the directions for use and surgical techniques were not being provided to every physician and for every surgery.,"Fang Screw 20mm	
+Fang Plate 21mm
+
+Product Usage:
+Spinal Solutions distributes a variety of spinal fixation devices in loaner bins or on consignment. The company has decided to provide directions for use and surgical techniques electronically on the companys website. The company has created a label intended to inform the user of the existence of the websites and the information it contains. Indications for use: multiple."
+65165,Z-1421-2013,2013-05-06,Device Design,NKB,"Alphatec Spine initiated this medical device recall for the following reason: due to tolerancing, the flange of the Phygen Leucadia"" Autolok set screw may interfere with the top of the screw head prior to fully locking the rod. If this condition occurs, the polyaxial
+screw head and rod may fail to provide a rigid construct under loading. To date there have been
+no reports of patient injury, adve","Leucadia Autolok"" Polyaxial Pedicle Screw System.
+
+Intended to help provide correction, immobilization and stabilization of spinal segments."
+73657,Z-1616-2016,2013-07-26,Device Design,MQP,The device was not appropriately set to mitigate the risk of implant fracture upon rotation inside the disc space.,"Atlas Spine Torque Limiting Handle 6N-m, P/N 70089 Model # ITN-001-000
+Used to rotate implant into position"
+65703,Z-1806-2013,2013-06-18,Employee error,MAX,"Aesculap Implant Systems, LLC initiated a recall of the Aesculap Prospace PEEK 5 degree Implant - 8 x 8.5 x 22 mm (SN038P) because the device is incorrectly etched with an 8 degree lordosis instead of a 5 degree lordosis. The device is labeled correctly, only the etching of the implant may be incorrect.","ProSpace Peek Implant 5 degree x 8.5 x 22 mm 
+
+The device is intended for vertebral body replacement or intervertebral body fusion to aid in the surgical correction or stabilization of the spine. The Aesculap PEEK Spinal Implant System is indicated for use in the thoracolumbar spine (T1 to L5) for partial or total replacement of a collapsed, damaged, or unstable vertebral body due to tumor or trauma to achieve anterior decompression of the spinal cord and neural tissues, and to restore the height of a collapsed vertebral body."
+65068,Z-1819-2013,2013-03-28,Process control,NKB,"On March 28, 2013, Custom Spine, Inc. issued a minor removal of a lot of 18 screws that were found to be out of specification.  The screw length was 5 mm shorter in length than the required specification for the screw size. The product is laser marked 8.5mm X 45mm, but its length measured 40mm.","Custom Spine ISSYS LP Inverted Screw System.  8.5MM X 45 MM ISSYS LP Screw Rx Non-Sterile.  Custom Spine, Inc. 9 Campus Dr. Parsippany, NJ  07054 USA.  TEL: 973-808-0019
+
+The ISSYS LP Spinal Fixation System is intended to help provide immobilization and stabilization of spinal segments as an adjunct to fusion of the lumbar and/or sacral spine for pedicular and non-pedicular fixation."
+65653,Z-1933-2013,2013-06-21,Device Design,FSM,Difficulty removing screws from the Invue caddies.,"Indus Invue Screw Caddy, Model: SI70097
+
+The caddy holds, in an organized fashion within the case, a variety of shapes and sizes of plates and screws used during fixation of anterior cervical plates to provide stabilization during the development of spine fusions. There is an array of 108 holes that store 3 types of screws. O4.2mm Self-Drilling, O4.2mm Self-Tapping, and O4.5mm Self-Tapping screws which are separated by type and screw length. The caddy has features to hold the screws in place. 
+
+Recall expanded on 8/21/2013 to include additional lots of this product."
+65777,Z-1976-2013,2013-05-30,Other,KWP,"Stryker has received reports from customers indicating post-operative
+fracture of the pin that connects the tulip head to the plate body.","Stryker Oasys Midline Occiput Plate-1) Small 2) Medium 3) Large 4) Large Long
+5) Mini.
+
+Allows for positioning directly on the midline keel of the occiput."
+65672,Z-2086-2013,2013-06-28,Equipment maintenance,NKB,"The firm initiated this recall of certain lots of Illico Ti Cannulated Polyaxial Screws 7.5mm x 40mm implants, due to an off-center cannulation hole at the proximal end of the bone screw. There is a potential risk that when the screw is mated to a polyaxial screwdriver, the guide wire may not pass through the screwdriver.",Illico Ti Cannulated Polyaxial Screw 7.5mm X 40mm. The Illico MIS Posterior Fixation System is intended to facilitate the surgical correction of noncervical spinal deformities by providing temporary internal fixation and stabilization during bone graft healing and/or fusion mass development.
+65917,Z-2103-2013,2013-02-05,Error in labeling,ODP,The recall decision has been made because because it has recently been determined that the instructions for use (IFU) had certain statements that should have been removed prior to initial product marketing.,"SpineNet Anterior Cervical Cage, Lordotic, Peek (originally submitted as Daytona Anterior Cervical Cage)
+
+Product Usage:  Is indicated for use in skeletally mature patients with degenerative disc disease of the cervical spine with accompanying radicular symptoms at one disc level"
+65968,Z-2187-2013,2013-05-14,Component change control,MAX,A component Superior endplate manufactured from a different polymer than specified,"StaXx IB Convex Expandable Implant (25 x 12 x 9 mm), Intervertebral Fusion Device, Lumbar; Catalog Number 11 -1902.
+
+Indicated for intervertebral body fusion procedures in skeletally mature patients."
+65999,Z-2258-2013,2013-07-31,Process control,MAX,The product has the potential to be laser marked as a Medium when it actually is a Small.,"VisuALIF,System consisting of a 'U' shaped PEEK block in two footprint configurations, four heights and three lordosis angles., part number:  0301-1410.
+
+Intended to be implanted via an open anterior approach."
+65043,Z-2292-2013,2013-04-09,Process control,MAX,Several complaints were recorded regarding one of the three screws driving through the cage of the Solitaire 35 implant.,Solitaire-35 Peek Solitaire Anterior Spinal System. The Solitaire-35 is an intervertebral body fusion device.
+69036,Z-2616-2014,2013-06-14,Device Design,NKB,The affected fixed rod holders did not allow the instrument to lock down on the spinal rod.,"Streamline MIS Spinal Fixation System Fixed Rod Holder 
+NON STERILE, Rx only
+ The Streamline MIS Spinal Fixation System is intended for posterior, noncervical pedicle fixation, T1-S2. Pedicle screw fixation is limited to skeletally mature patients and is intended to be used as an adjunct to fusion. The device is indicated for all the following indications: degenerative disc disease (ODD) (defined as discogenic back pain with degeneration of the disc confirmed by history and radiographic studies); spondylolisthesis; trauma (i.e. fracture or dislocation); spinal stenosis; deformities or curvatur"
+69693,Z-0225-2015,2014-10-21,Employee error,MAX,"The MectaLIF Oblique Handle has the laser marking ""MEDIAL"" on the incorrect side and could result in incorrect insertion of the device during surgery.","The MectaLIF Oblique Handle, model number 03.22.10.0262, is used to insert the MectaLIF oblique spinal cage implants."
+81521,Z-0609-2019,2014-11-26,Device Design,HAW,In some situations the carousel position pin (locker) may cause the carousel upper plate to pop out and the carousel may then inadvertently move.,"Carousel MAS1025-01, part of the Brain Surgical Accessories Intra-operative Kit (KIT0295), accessory used with the Renaissance System (TPL0038).  Indicated for precise positioning of surgical instruments or spinal implants during general spinal and brain surgery. It is intended to be used whenever the clinician and/or patient benefits from generated 3D imaging of, high contrast objects."
+69662,Z-0812-2015,2014-09-29,Labeling mix-ups,MAX,Product is mislabeled.,"ASTS-LG1212: Anterior Lumbar Interbody Fusion Spine Truss System (orthopedic implant) Large, 12 degrees lordosis, 12 mm height and ASTS-LG0612: Anterior Lumbar Interbody Fusion Spine Truss System (orthopedic implant) Large, 6 degrees lordosis, 12 mm height"
+69981,Z-0874-2015,2014-11-11,Device Design,OVE,"A design deficiency was discovered whereby the Drill/Awl Sleeve and Spring-Loaded Drill/Awl Sleeve instruments (the
+Sleeves) allow the mating Drill and Awl instruments to penetrate 1.0 mm beyond their intended depths during screw hole preparation.","Solitaire-C Cervical Spacer System
+
+a) 14-531593 Drill/Awl Sleeve
+b) 14-531594 Spring-Loaded Drill/Awl Sleeve
+
+Intended to stabilize cervical spinal segment to promote fusion in order to restrict motion and decrease pain using bone graft with or without supplemental fixation."
+70044,Z-0907-2015,2014-12-18,Labeling False and Misleading,MAX,Spinal Elements is recalling the Ti-Bond related brochures that includes LT-10000 and MP-14000 (all revisions) the content regarding the Ti-Bond coating within the literature is unsubstantiated in context and/or misleading for the coating's use in spine applications.,"Ti-Bond Marketing Literature/Labeling, Catalog No. LT10000, MP-14000
+This device is intended to be used with autogenous bone graft. Patients must have undergone a regimen of at least six (6) months non-operative treatment prior to being treated with this device."
+67350,Z-0938-2014,2014-01-22,Manufacturing material removal,NKB,"Integra LifeSciences has identified through an investigation of complaints that there may be the potential for the shaft
+of the Malibu Polyaxial Drivers to break during use. None of the complaints reported a patient
+injury. However, some complaints did indicate the surgery was slightly prolonged while the additional driver provided
+in the kit was retrieved and used.","Malibu Polyaxial Screwdriver, 8.0 Plus, Model Number 91-2109;
+Malibu Polyaxial Screwdriver, Standard, Model Number 91-2110.
+
+510(k):
+91-2109  K061342.
+91-2110  K051942.     
+
+The Malibu"" System is intended to be used as a temporary or permanent posterior, non-cervical implant to correct spinal disorders and provide stabilization of the spine to permit the biological process of spinal fusions to occur. The System is comprised of single use pedicle screws of varying reduction height, rods, rod connectors, etc. and an accompanying set of reusable surgical instruments. Some of the surgical instrum"
+67486,Z-1217-2014,2014-01-06,Mixed-up of materials/components,MNI,The products have been identified to contain springs which have been manufactured with type-304 stainless steel rather than the specified titanium alloy.,"Gibralt Spine System Polyaxial Screw
+
+Intended to promote fusion of the cervical spine, and the thoracic spine, (C3-T3), the Gibralt Spinal System is indicated for the following: DDD (neck pain of discogenic origin with degeneration of the disc confirmed by history and radiographic studies), spondylolisthesis, spinal stenosis, fracture, dislocation, failed previous fusion and/or tumors. The hooks and rods are also intended to provide stabilization to promote fusion following reduction of fracture/dislocation or trauma in the cervical/upper thoracic (C3-T3) spine."
+68006,Z-1681-2014,2014-04-08,Process control,MQP,Two lots of the Synthes XRL Medium Trial-Central Body device were incorrectly etched with the incorrect dimensions for height.,"Synthes XRL Medium Trial - Central Body, an instrument used as part of the Synthes XRL System, a vertebral body replacement device.   For spinal surgery. The Synthes XRL device is intended to be used with the Synthes supplemental internal fixation systems (e.g., USS, including MATRIX, Pangea, and TSLP)."
+68781,Z-2067-2014,2014-07-07,Process control,NKB,Innovasis is recalling the Excella II Standard Pedicle Screw due to mislabeling of the size and catalog number.,"Excella II Standard Pedicle Screw, Catalog No. E2S47525 and E2S47535, 4.75 mm x 25 mm. For spinal fixation.   Packaged in heat-sealed plastic bag. Also provided in reusable steam sterilization tray as implant set."
+68667,Z-2092-2014,2014-06-26,Unknown/Undetermined by firm,NKB,Alphatec Spine is recalling the 2.1mm Fixed Depth Drill 10mm because they received a report that the instrument malfunctioned and golden stop slid from its fixed position during use.,"Solanas 2.1mm FIXED DEPTH DRILL, 10mm, Part No. 63928-10.  Component of the SOLANAS III Posterior Stabilization System, a spinal fixation system intended to improve stability of the cervical and thoracolumbar area of the spine (C1-T3)."
+67900,Z-2677-2014,2014-04-02,Nonconforming Material/Component,NKB,The recall is being initiated because MK Precision (the Circular Lock Screw supplier) notified Genesys Spine that a portion (less than 20%) of the Circular Lock Screws in lot 11406 were manufactured using Stainless Steel in the center Post instead of the specified titanium alloy.,"Circular Lock Screws, part # G826, lot # 11406.  The Lock Screws are part of the Genesys Spine TiLock Pedicle Screw System.
+The TiLock Pedicle Screw System is intended to provide immobilization and stabilization of spinal segments in skeletally mature patients as an adjunct to fusion in the treatment of the following acute and chronic instabilities or deformities of thoracic, lumbar, and sacral spine: degenerative disc disease (DDD) (defined as back pain of discogenic origin with degeneration of the disc confirmed by history and radiographic studies); spondylolisthesis; trauma (i.e. fracture o"
+78181,Z-0040-2018,2015-11-05,Component design/selection,LRZ,Unanticipated technique for a cervical screw insertion caused the tip of the threaded inner shaft to break off.,"Genesys spine, Binary Screwdriver, GCP221, component of the Binary Anterior Cervical Plating System
+
+
+The Genesys Spine Binary Anterior Cervical Plate System is intended for anterior screw fixation to the cervical spine. It is to be used in skeletally mature patients as an adjunct to fusion of the cervical spine (C2 to C7). The system is indicated for use in the temporary stabilization of the anterior spine during the development of cervical spinal fusion in patients with degenerative disc disease (as defined by neck pain of discogenic origin with degeneration of the disc confirmed by patient "
+72312,Z-0203-2016,2015-09-29,Labeling mix-ups,KWQ,The packaging of 4.5 mm diameter MaxAn screws identifies/labels the screws as 4.0 mm diameter screws.,"MaxAn 4.0mm and 4.5mm fixed screws, used in the MaxAn Anterior Cervical Plate System. The MaxAn Anterior Cervical Plate System is a decompression-based technique for cervical spine stabilization."
+72962,Z-0622-2016,2015-11-10,Process change control,NKB,"Response Spine UniAxial Pedicle & UniAxial Reduction Pedicle Screws may have been manufactured incorrectly, thus preventing the driver from fully engaging into the hexagonal drive feature of the screw.","UniAxial Pedicle Screw & UniAxial Reduction Pedicle Screw
+
+The Response 5.5/6.0 Spine System is intended for immobilization and stabilization of the posterior, non-cervical spine in skeletally mature patients as an adjunct to fusion for the following indications: degenerative disc disease (defined as back pain of discogenic origin with degeneration of the disc confirmed by history and radiographic studies), spondylolisthesis, trauma (i.e., fracture or dislocation), spinal stenosis, curvatures (i.e., scoliosis, kyphosis, or lordosis), tumor, pseudarthrosis, and/or failed previous fusion."
+72832,Z-0625-2016,2015-11-17,Process control,KWP,"Zimmer Biomet is initiating a recall of the Virage Occipital Eyelet, as it was found through product testing that the staking of the set screw was out of specification and can interfere with the insertion of the occipital rod when the set screw is staked too low.","Zimmer,  Virage OCT Spinal Fixation System, Item Number: 07.01738.001, a posterior system intended to achieve an implant and construct of the Occipital-Cervical-Thoracic spine (Occiput-T3). 
+
+UDI Number 889024328952"
+73057,Z-0809-2016,2015-09-28,Process control,OVE,Incorrect external and internal packaging labels. Exactech has identified nineteen (19) Acapella One Interbody Fusion Device Lordotic (05-090-01-1610) were packaged as Acapella One Interbody Fusion Device Parallel (05-090-02-1610),"Exactech Acapella One Interbody Fusion Device Parallel.  Orthopedic Spinal Surgery Device.  
+
+Product Usage: The Acapella One Cervical Spacer System is indicated for anterior cervical interbody fusion procedures in skeletally mature patients with degenerative disc disease at one disc level from C2-T1. Is to be used with autogenous bone graft and supplemental internal fixation and is implanted via an open anterior approach."
+73179,Z-0852-2016,2015-12-16,Device Design,MAX,There were two potential interference conditions identified with the way the tubing set attaches to the inserter.,"AccuLIF PL Tubing Set and AccuLIF TL Tubing Set
+
+AccuLIF is an interbody device system that uses hydraulic pressure to expand the implant in-situ. The purpose of the AccuLIF PL Tubing Set  (cat#900301) and AccuLIF TL Tubing Set (cat#905103) is to deliver pressurized saline from a syringe to the AccuLIF implant for in-situ expansion. The Tubing Set attaches to the AccuLIF Insertion handle at two district locations: the ""junction block"" and the ""manifold."" The PL and TL Tubing Sets are Class 2 instruments not intended to sustain or support life."
+70576,Z-1324-2015,2015-02-20,Nonconforming Material/Component,OVE,"The TCS Straight Hexlobular #6 Drivers (5210-1004) tip sheared off during use in procedures that involved patients with dense bones.  As a result of this malfunction, Titan Spine, LLC is removing all of the TCS Straight Hex lobular #6 Drivers (5210-1004) Lot# G150101 from the field.","Endo TCS Driver Straight Hexalobe #6 P/N 5210-1004, Non-Sterile, Manufactured by Titan Spine, LLC.
+
+Endo TCS driver is one of the instruments within the surgical tray for use with the Interbody Fusion Device(IBD)."
+70774,Z-1512-2015,2015-03-11,Nonconforming Material/Component,MNH,One lot of instruments have etched on the Yoke of the Pedicle Screw a laser marking size of 7.5 x 55mm instead of 5.5 x 55mm as described on the product label.,"Xpress System Pedicle Screw Assembly, 5.5 x 55mm.   An internal fixation device for spinal surgery consisting of rods, pedicle screw assemblies (screw, cap, yoke) and cross bar connector assemblies."
+71067,Z-1674-2015,2015-04-21,Process design,NKB,Device does not mate as intended.,"EXPEDIUM Spine System/Synapse System; MODEL: EXPEDIUM Offset Conical Lock Nut 8mm, CATALOG NO. : 1754-91-150, UDI NUMBER (if applicable): GTIN: 10705034032467"
+71297,Z-1749-2015,2015-05-18,Unknown/Undetermined by firm,NKB,"The Firebird Spinal Fixation System 6.5 mm x 55 mm Bone Screw, Self-Tapping is currently mislabeled at the distal tip of the bone screw showing a length measurement of 50 mm instead of 55 mm.","ORTHOFIX  Firebird Spinal Fixation System 6.5mm x 55mm Multi-Axial Screw, Standard Implant Grade Titanium Alloy Rx Only Provided Non-Sterile Do Not Reuse"
+71424,Z-1916-2015,2015-05-21,Error in labeling,MAX,"Three lots of the Bullet -Tip VBR 13mm x 32 mm implants are mislabeled with a light green colored label, used for 16 mm trial instead of a lime green label, used for a 13 mm trial.","Bullet-Tip PEEK VBR/IBF System, 32mm(l) 13mm(H) Implant 32-13-32 UDI (01)008464680341 08(17)191218(10)200827; T-Plus PEEK VBR/IBF System, 10mm(W) x 27mm(l) x 13mm(H) Implant, 6degree lordotic 30-T-13-6 UDI (01) 00846468032920(17) 200116(10) 202726; and T-Plus PEEK VBR/IBF System, 10mm(W) x 36 mm(l) x 13mm(H) Implant, 6degree lordotic 30-T-1036-13-6 UDI (01)00846468032760(17)200115(10)202582.                                                                                                                                      These products are part of the lnterbody Fusion Vertebral
+Body Replaceme"
+71457,Z-1989-2015,2015-06-09,Device Design,KWQ,Inadequate interference between the screw and the plate when screw implanted into the plate at angulation greater than 7 degrees can result in the screw advancing through the plate during implantation.,"Nakoma-SL Anterior Cervical Plating System's Variable Single Barrel Drill Guide
+
+Product Usage:
+The Nakoma-SL ACP System is intended for anterior intervertebral screw fixation of the cervical spine at levels C2-T1. The Nakoma ACP System is indicated for temporary stabilization of the anterior spine during the development of cervical spine fusion in patients with the following indications: Degenerative Disk Disease, Trauma, Tumors, Deformities or curvatures, Psuedoarthrosis, Failed previous fusions, Spondylolistesis, and Spinal Stenosis."
+71501,Z-2070-2015,2015-05-21,Release of Material/Component prior to receiving test results,KWQ,Shipped to a single consignee prior to completion of final inspection.,"Exactech Ambassador Cervical Plate System 
+The Exactech Ambassador Cervical Place System is intended for anterior cervical fixation (C2-T1) for the following: degenerative disc disease (DDD) (defined as neck pain of discogenic origin with degeration of the disc confirmed by history and radiographic studies), spondylolisthesis, trauma (i.e. fracture or dislocation), spinal stenosis, deformities or curvatures (i.e., scoliosis, kyphosis, and/or lordosis), tumor, pseudoarthrosis, and failed previous fusion."
+71501,Z-2071-2015,2015-05-21,Release of Material/Component prior to receiving test results,KWQ,Shipped to a single consignee prior to completion of final inspection.,"Exactech Single Barrel Drill Guides
+The Single Barrel Drill Guide is a nonpowered hand-held device intended for medical purposes to manipulate tissue, or for use with other devices in orthopedic surgery."
+71940,Z-2744-2015,2015-08-05,Labeling mix-ups,KWQ,Some of P/N 14-521614B Lot 375440 was mislabeled as P/N 14-521614 Lot 375440.,"Biomet Parsippany, NJ. 4 0 MM X 14 MM Variable Screw C-Tek Maxan Anterior Cervical Plate System.  Lot 375440."
+71877,Z-2759-2015,2015-07-22,Device Design,KWP,Biomet has initiated a recall on  Biomet Spine Lineum OCC Starter Flexible and its inner shaft instrumentsafter identifying that these instruments were distributed prior to completion of all design control activities.,"Biomet Spine Lineum OCC Starter Flexible and Lineum Flexible Inner Shaft, Model Numbers 14-525050 and 14-525057, reusable devices distributed with bubble wrap inside a plastic pouch.
+
+The Lineum system is designed to facilitate reconstruction of the cervical and upper thoracic spine using bone screws, locking plugs, and various types of rods, hooks, and lateral connectors. One of the instruments used with this system is the Lineum Occipital Screw Starter with the inner shaft subassembly. The system comes with a fixed shaft Lineum Occipital Screw Driver, and a 90 driver in order to retain and d"
+72183,Z-2823-2015,2015-09-14,Labeling design,OLO,Specific use conditions can increase the possibility of a screwdriver tip deforming or breaking during surgery.,"P/N: 9735023, DRIVER 9735023 SOLERA 5.5/6.0 MAS; P/N: 9735024, DRIVER 9735024 SOLERA 5.5/6.0 MAS CAN; 
+P/N: 9735025, DRIVER 9735025 SOLERA 5.5/6.0 RMAS; P/N: 9735026, DRIVER 9735026 SOLERA 5.5/6.0 RMAS CAN; P/N: 9735027,DRIVER 9735027 SOLERA 5.5/6.0 FAS/SAS.
+The Medtronic Navigated Solera Screwdrivers are reusable devices that are designed for use in spine surgery to assist in the placement of screws during the surgery, using a Medtronic computer-assisted surgery system."
+75068,Z-0045-2017,2016-08-29,Device Design,LXH,"The ROI-A Anterior Delivery Device T-Handle, part number SI-ROIA-0023 has experienced binding of the rotation of the t-handle.  There have been no reports of patient injury","ROI-A Anterior Delivery Device.  Orthopedic manual surgical instrument. Model number: SI-ROIA-0023
+
+Auxiliary instrument used in the ROI-A-ALIR cage system: Spinal intervertbral body fusion device."
+74397,Z-0124-2017,2016-05-17,Component design/selection,MAX,The trials and rasps used to prepare the surgical site for placement of the implant may become detached from the inserter assembly part and become lodged in the intervertebral space.,"Calix P PEEK Lumbar System, PLIF Rasp"
+75337,Z-0592-2017,2016-10-05,Under Investigation by firm,NKB,Alphatec Spine is recalling the Arsenal Spinal Fixation System Set Screw due to a trend in set screw postoperative disengagement from the screw body.,"Arsenal Spinal Fixation System, Set Screw, Part No. 47127
+Product Usage:  Usage:
+The Arsenal Spinal Fixation System is intended for posterior, non-cervical, spinal fixation as an adjunct to fusion for the treatment of degenerative disease, deformity, and trauma indications. The Arsenal System consists of a variety of shapes and sizes of rods, screws, hooks, connectors, and bridges that provide temporary internal fixation and stabilization during bone graft healing and/or fusion mass development. The screws, hooks, connectors, and bridges are manufactured from surgical grade titanium alloy (Ti-"
+75454,Z-0629-2017,2016-10-12,Under Investigation by firm,KWQ,SKYLINE Variable Ti screws may have contained SKYLINE Constrained Ti screws within the packaging.,"DePuy Spine  SKYLINE ANTERIOR CERVICAL PLATE SYSTEM CONSTRAINED SELF-TAPPING SCREW 4 x 18mm
+Item Code:  186862018
+
+The SKYLINE Anterior Cervical Plate System is indicated for stabilization from C2 to C7 for degenerative disc disease (DDD) (defined as back pain of discogenic origin with degeneration of the disc confirmed by history and radiographic studies), pseudoarthosis , trauma (i.e., fracture or dislocation), deformities (i.e. cervical kyphosis, and/or lordosis), tumor, spinal canal stenosis, and cervical myelopathy."
+73069,Z-0797-2016,2016-01-08,Component design/selection,HXC,"There is a possibility that the device may deliver a torque value less than the required setting after initial sterilization.  In worst case, the unexpected drop in torque value may lead to the spinal construct loosening and requiring corrective surgical intervention.","Firebird Spinal Fixation System Torque Limiting Handle (PN 52-1512)
+
+Intended for posterior, non-cervical pedicle, and non-pedicle fixation (T1-S2/llium)."
+75855,Z-0827-2017,2016-11-22,Error in labeling,MAX,"Labeling error where three boxes in inventory had conflicting patient and primary labels. Evaluation indicated that the primary label and patient label did not match.  The primary label matched the label on the inner pouch, but the patient label was incorrect.",Zeus-P Lumbar Interbody Device
+75858,Z-0883-2017,2016-11-22,Employee error,MNH,"The rods are packaged in packages with unacceptable seals.  In some cases, the integrity of the seal is compromised by channels or voids.","Savannah-T Straight Rod, 200mm, Part Number 10704-200; Savannah-T Straight Rod, 250mm, Part Number 10704-250; Savannah T-Straight Rod 300mm, Part Number 10704-300; Savannah-T Straight Rod, 400mm, Part Number 10704-400; Savannah-T Straight Rod, 500mm; Savannah-T High Top Straight Rod, 200mm; Savannah-T High Top Straight Rod, 220mm, Part Number 1705-220; Savannah-T High Top Straight Rod, 240mm, Product Code 10705-240; Savannah-T Straight Rod, 260mm, Part Number 10705-260; Savannah-T Straight Rod, 280mm, Part Number 10705-280; Savannah-T Straight Rod, 300mm, Part Number 10705-300; Savannah-T Notc"
+75869,Z-0886-2017,2016-11-22,Process change control,KWQ,There is a problem with the mating feature between the plate and screw which could cause the plate opening not to interfere enough with the plate and head of the screw.,"Black Widow Plate 19mm Plate, Part Number TBP119; Black Widow Plate 23mm Plate, Part Number TBP123 
+The Black Widow Buttress Plates and Screws are designed for preventing migration or expulsion of allograft or autograft in the thoracolumbar to S1 Spinal region"
+75856,Z-0891-2017,2016-11-22,Device Design,OVD,Complaints that the tip of the awl broke after impaction during surgery.,Optimus Fixed Awl
+75882,Z-0941-2017,2016-11-22,Device Design,MAX,"During implantation, the proximal end of the device could separate if the angle between the device and insertion instrument is too steep.  This separation will prevent the device from expanding.","G3 Opticage Expandable Interbody Fusion Device, Model No. 9180-00, 9180-01, 9180-06, 9180-07, 9180-17, 9101-00, 9101-06
+The Opticage Expandable Interbody Fusion Device is a posterior lumbar intervertebral body fusion device and is indicated for use with autogenous bone graft in patients with degenerative disc disease (DDD) at one or two contiguous levels from L2-S1. These DDD patients may also have up to Grade I spondylolisthesis or retrolisthesis at the involved level(s). The Opticage Interbody Fusion Device can be implanted via posterior, transforaminal or lateral approach. DDD is defined as"
+75857,Z-0966-2017,2016-11-22,Process control,OVE,Absent tantalum market pin.,"Ceres-C Standalone Cervical Interbody
+
+The product is a stand-alone anterior cervical interbody fusion device indicated for use in skeletally mature patients with degenerative disc disease (DDD) with accompanying radicular symptoms at the one level from C2-T1."
+76034,Z-1023-2017,2016-12-07,Packaging,KWP,"Damaged packaging, lack of sterility assurance","Medacta International SA, M.U.S.T. Rod, REF 03.50.433, Size 5.5mm, Length 480mm, Type Straight, Mat Co-Cr-Mo  
+
+The rods act as a connector between the different pedicle screws to create a stable construct for the stabilization and fusion of the lumbar and thoracic spine. Indications for Use: The M.U.S.T. pedicle screw system is intended for posterior non-cervical pedicle fixation (T1-S2/ilium) or anterolateral fixation (T8-L5). The pedicle screws are connected by 5.5mm Titanium alloy or CoCrMo rods to create a stable construct. The construct is secured using a set screw made of CoCrMo."
+73363,Z-1190-2016,2016-02-12,Process control,NKB,Zimmer Biomet is initiating a Medical Device Correction Notice to provide updated cleaning and disinfecting instructions for use of the Instinct Java System (IFU reference: 046WAN0000T) and Universal Clamp System (IFU reference: SNA027-N-90001).,"Instinct Java System (IFU reference: 046WAN0000T) .
+
+Stabilizes one or more vertebral segments from the thoracic spine to the sacrum during the development of bone tissue."
+73402,Z-1253-2016,2016-02-12,Mixed-up of materials/components,OVD,Zimmer Biomet Spine initiated a recall of certain Solitaire Ti Spacers because they may have a mislabeled lordotic angle of 12degrees when the angle is actually 6 degrees.,"10mm X 12o Solitaire Ti Medium Spacer  Solitaire Anterior Spinal System, Model Number 1400-1230.
+
+Product Usage:
+The SOLITAIRETM SPINAL SYSTEM is designed for use with autograft and is indicated for stand-alone intervertebral body fusion at one level or two contiguous levels in the lumbar spine from L2 to S1 in patients with degenerative disc disease (DDD) with up to Grade 1 spondylolisthesis at the involved level(s). DDD is defined as back pain of discogenic origin with degeneration of the disc confirmed by patient history and radiographic studies. These patients should be skeletally mature a"
+73552,Z-1392-2016,2016-02-18,Labeling mix-ups,MAX,The label on the outer packaging does not match the product inside and intended use of the device.,"Oblique Posterior Atraumatic Lumbar (OPAL) System, Polymeric spinal fusion cage, non-sterile, OPAL Spacer 10 mm x 24 mm, 11 mm Height - Revolve
+
+Product Usage - The OPAL Spacer is indicated for use in patients with degenerative disc disease (DDD) at one or two contiguous levels from L2 to S1 whose condition requires the use of interbody fusion combined with supplemental fixation. The interior of the OPAL Spacer should be packed with autogenous bone graft (i.e. autograft). DDD is defined as back pain of discogenic origin with degeneration of the disc confirmed by history and radiographic studie"
+73659,Z-1393-2016,2016-03-18,Process design,KWP,"Multiple lots of the 26-FNLDRIVER, may have reduced mechanical strength, resulting in driver tip fracturing during use.","RTI Surgical Streamline Occipito-Cervico-Thoracic (OCT) Final Driver, Common Name: Screw Driver"
+74038,Z-1826-2016,2016-04-01,Equipment maintenance,KWP,"Insufficient seal strength on sterile barrier packaging.
+The seal could be jeopardized causing the sterile barrier to be compromised and the product could become nonsterile.
+If the product becomes non-sterile and is used or implanted, it may lead to an infection.","Various trauma and sports medicine instruments and implants.
+Spinal interlaminal fixation orthosis."
+73978,Z-1881-2016,2016-04-27,Device Design,HXX,There is a possibility that the subject set screw driver could disengage from the torque limiting handle when the counter torque wrench is allowed to contact the counter torque handle.,Firebird NXG Spinal Fixation System Set Screw Driver used to insert a set screw into a spinal fixation construct.  Rx Only Provided non Sterile.
+74715,Z-2316-2016,2016-07-18,Software design,OLO,"Medtronic Navigation, Inc. announces a voluntary field action for the Medtronic Navigation StealthStation Software applications affected by Neurologica BodyTom/CereTom floor-based scanners.","Synergy Spine. The software application is sent in CD format with an IFU, wrapped in plastic with a label for shipping purposes. 
+
+Product Usage:
+The StealthStation System is intended as an aid for precisely locating anatomical structures in either open or percutaneous procedures. The StealthStation System is indicated for any medical condition in which the use of stereotactic surgery may be appropriate, and where reference to a rigid anatomical structure such as the skull, a long bod, or vertebra can be identified relative to a CT or MR based model, fluoroscopy images, or digitized landmarks "
+74687,Z-2397-2016,2016-06-30,Under Investigation by firm,MAX,"Zimmer Bioment Spine, Inc. announces a voluntary field action for the Zyston Transform Instrument Case and Zyston Transform Implant Kit because the locking mechanism on the implant is not functioning as intended.",Zyston Transform Instrument Case. Model Number PCR8200-2101. Device labeled sterile.
+74931,Z-2786-2016,2016-07-26,Unknown/Undetermined by firm,MAX,"Since Stryker acquired the AccuLIF product in March of 2014, there have been Product Inquires (PIs) related to the PL implant confirming to have a reduction of height > 1 mm. The current occurrence rate for reported post-operative reduction of cage height (> 1mm) of AccuLIF PL Expandable Cages is approximately 0.47% and has demonstrated a slight upward trend since September 2015.","AccuLIF PL 6-9mm x 11mm x 27mm x 8 Cage, Rx only, Sterile R, Legal The AccuLIF PL Cages are indicated for intervertebral body fusion with autograft and/or allogeneic bone graft comprised of cancellous and/or corticocancellous bone graft when the subject device is used as an adjunct to fusion in patients with degenerative disc disease (DDD) at one level or two contiguous levels from L2 to S1. DDD is defined as back pain of discogenic origin with degeneration of the disc confirmed by history and radiographic studies. Additionally, the AccuLIF PL Cages can be used as in adjunct to fusion in patie"
+78592,Z-0239-2018,2017-11-13,Labeling mix-ups,KWQ,Potential incorrect marking and color identification of Piranha screw.  Some screws marked as 12 mm actually measure 14 mm.,"Piranha Screw 4.0 x 12mm, used in Piranha Surgical Plate System
+
+The Piranha Surgical Plate System is intended to provide stabilization of the cervical vertebrae for various indications as part of the Omni Spine Anterior Cervical Plate System. The Omni Spine Anterior Cervical Plate System is intended for anterior screw fixation to the cervical spine (C2-C7) as an adjustment to fusion in the treatment of degenerative disc disease (DDD), sponylolisthesis, spinal stenosis, tumors, trauma (i.e. fracture)."
+78640,Z-0342-2018,2017-11-27,Error in labeling,KWQ,"Product labeling for TRYPTIK 2-C-PLATE Self Tapping screw, REF TRY-PS 40, Lot 3-5934 contains the sketch/drawing of a self-drilling screw.","TRYPTIK(R) 2 C-PLATE SELF-TAPPING POLYAXIAL SCREW 4.5 MM, LENGTH 18 MM, REF TRY-PS-45 18-S, Qty 2 
+
+TRYPTIK(R) 2C-Plate Anterior Cervical Plate System is intended to be used for temporary stabilization of the cervical spine (C2-C7) during the development of solid spinal fusion in patients with instability caused by the following degenerative disc disease (as defined by neck pain of discogenic origin with degeneration of the disc confirmed by patient history and radiographic studies), trauma (including fractures), tumor, spondylolisthesis, spinal stenosis, deformity (i.e., scoliosis, kyphosis, "
+79072,Z-0848-2018,2017-07-26,Under Investigation by firm,MAX,Potential for Intra-operative breakage of driver tips,"Concorde Lift Driver Shaft AO.
+
+Used with supplemental internal spinal fixation systems that have been cleared for use in the lumbar spine."
+76820,Z-1755-2017,2017-02-27,Component change control,OLO,Unapproved change made by the supplier.,"MEDTECH ROSA Spine 1.0.2
+The device is intended for the spatial positioning and orientation of instrument holders or tool guides to be used by neurosurgeons to guide standard neurosurgical instruments during spine surgery. Guidance is based on an intra-operative plan developed with three dimensional imaging software provided that the required fiducial markers and rigid patient anatomy can be identified on 3D CT scans. The device is indicated for the placement of pedicle screws in lumbar vertebrae with a posterior approach."
+76740,Z-1878-2017,2017-03-07,Use error,KWQ,Surgical technique was revised to prevent static plate screws blocking mechanisms from disassociating.,"uNion Cervical Plate System
+
+Product Usage:
+The uNion Cervical Plate System is intended for anterior fixation of the cervical spine (C2 to Ti). The system is to be used to provide stabilization of the anterior cervical spine as an adjunct to fusion for the treatment of degenerative disc disease (defined as neck pain of discogenic origin with the degeneration of the disc confirmed by history and radiographic studies), spondylolisthesis, trauma (i.e., fractures or dislocations), tumors, spinal stenosis, deformity (i.e., kyphosis, lordosis or scoliosis), pseudarthrosis or failed previous fusion."
+76852,Z-2072-2017,2017-03-17,Labeling design,MQP,Complaints that implants have been disassembled by surgeons because of unscrewing completely the locking screw.,GIZA Vertebral Body Replacement
+77206,Z-2153-2017,2017-05-05,Error in labeling,KWQ,Opteryx Variable Rescue Screws are engraved with incorrect (larger) size (16 instead of 14).,"Opteryx Variable Rescue Screw, Part #CP2214, UDI: *+M711CP22140/$$801716012*.  Packaged in heat-sealed plastic bag.
+
+Product Usage:
+4.5mm x 14mm Anterior Cervical Plate System Variable Rescue Screw. The Opteryx Cervical Plate System is intended as a temporary fixation device used for correction and stabilization of the cervical spine. Variable angle screws are included to allow the physician greater flexibility when placing the plates and securing it to the vertebrae."
+80499,Z-2604-2018,2017-02-13,Device Design,MNI,This is a retrospective recall of an instrument used in spine fusion procedures with Modera Modular Pedicle Screw system implants. The firm received a customer complaint in which excessive forces were applied to the shank insertion instrument and the laser weld failed.,"Modera Modular Pedicle Screw System   Shank Insertion Instrument, 3-107-07"
+77500,Z-2959-2017,2017-06-21,Device Design,MNI,Devices are not consistent with Quality System Requirements.,"PALLAS M/MAXIMIS 400mm Straight Rod. Part of MAXIMIS Pedicle Screw Spinal Fixation System.  Valorem Surgical, Chicago, IL.  Product labeled as Pallas M Spinal Fixation System through 2015.
+Intended for posterior pedicle screw fixation of the non-cervical spine."
+77882,Z-3127-2017,2017-08-02,Nonconforming Material/Component,NKB,"The plastic core of the Decorticating Planer was found to be missing, which could result in scoring of the bone screw neck if used at or beyond a 23 degree angle.","Firebird NXG Spinal Fixation System Decorticating Planer, Catalog #36-1334, non-sterile, Rx.  
+ .A Decorticating Planer is used to decorticate bone surrounding the spherical head of an implanted bone screw in order to provide clearance to allow for proper seating of the modular body, as well as to provide full range of modular body angulation. It is placed axially over the spherical head of the bone screw and rotated clockwise and counterclockwise to achieve the needed decortication"
+80971,Z-0092-2019,2018-08-13,Error in labeling,MAX,The anterior and posterior markers on the cage were on the incorrect/opposite sides of the cage.,"AVS Aria Cage, Catalog Number 48753212
+
+Product Usage:
+The Stryker Spine AVS ARIA 1M PEEK Spacers are intervertebral body fusion devices indicated for use with autogenous bone graft in patients with degenerative disc disease (DDD) at one level or two contiguous levels from L2 to S1 . The AVS ARIA TM PEEK Spacers are intended to be used with supplemental fixation systems that have been cleared for use in the lumbosacral spine."
+81247,Z-0405-2019,2018-02-27,Under Investigation by firm,MAX,Recently Integrity Implants uncovered a discrepancy in the cleaning parameters in several of their labeling material. The firm is initiating the field correction to ensure that updated information is provided to all accounts.,FlareHawk Interbody Fusion System (previously XCage Interbody Fusion System) Instructions for Use (IFU's) only. Product Usage: Indicated for spinal intervertebral body fusion with autogenous bone graft in skeletally mature individuals with degenerative disc disease.
+81587,Z-0605-2019,2018-11-28,Under Investigation by firm,MAX,The surgical technique is being updated to caution against misuse due to reports of cage fractures occurring intra-operatively and post-operatively.,"Tritanium Posterior Lumbar (PL) cage intervertebral body fusion implant.  Intended for an open, less invasive, and minimally invasive PLIF or TLIF surgical procedure."
+81899,Z-0790-2019,2018-12-19,Labeling Change Control,MAX,This recall has been initiated due to a change in packaging and sterilization method to address potential risks of compromised sterilization presented by the existing configuration.,"Calix Lumbar Spinal Implant System:
+22mm x 10mm x 7mm PLIF ASSY PC, REF X034-0172PC
+22mm x 10mm x 8mm PLIF ASSY PC, REF X034-0173PC
+26mm x 10mm x 6mm PLIF ASSY PC, REF X034-0240PC
+26mm x 10mm x 8mm PLIF ASSY PC, REF X034-0241PC
+26mm x 10mm x 10mm PLIF ASSY PC, REF X034-0242PC
+26mm x 10mm x 12mm PLIF ASSY PC, REF X034-0243PC
+26mm x 10mm x 6mm TLIF ASSY PC, REF X034-0280PC
+28mm x 10mm x 7mm TLIF ASSY PC, REF X034-0281PC
+28mm x 10mm x 8mm TLIF ASSY PC, REF X034-0282PC
+28mm x 10mm x 9mm TLIF ASSY PC, REF X034-0283PC
+28mm x 10mm x 10mm TLIF ASSY PC, REF X034-0284PC
+28mm x 10mm x 11mm TLIF ASSY PC, "
+82076,Z-0866-2019,2018-07-30,Nonconforming Material/Component,NKB,"The Vitality Shear-off Set Screw is not threading properly with the mating tulip head of the Vitality screws, hooks and connectors due to a manufacturing issue.These devices are indicated as an adjunct to fusion for various indications","Vitality Spinal Fixation System. Thoracolumbosacral pedicle screw system (non-sterile). Pedicle screw fixation is indicated for skeletally mature patients and for adolescent patients. For use in Orthopedic medical specialty area. Product Usage: The Vitality Shear-off Set Screw is not threading properly with the mating tulip head of the Vitality screws, hooks and connectors due to a manufacturing issue. These devices are indicated as an adjunct to fusion for various indications"
+82076,Z-0867-2019,2018-07-30,Nonconforming Material/Component,KWP,"The Vitality Shear-off Set Screw is not threading properly with the mating tulip head of the Vitality screws, hooks and connectors due to a manufacturing issue.These devices are indicated as an adjunct to fusion for various indications","Vitality Spinal Fixation System. Spinal Interlaminal, Appliance, Fixation, (non-sterile). Pedicle screw fixation is indicated for skeletally mature patients and for adolescent patients. For use in Orthopedic medical specialty area. Product Usage:  The Vitality Shear-off Set Screw is not threading properly with the mating tulip head of the Vitality screws, hooks and connectors due to a manufacturing issue. These devices are indicated as an adjunct to fusion for various indications."
+82201,Z-1031-2019,2018-07-05,Nonconforming Material/Component,NKB,"the anti-toggle ring of the hex driver may separate from the driver shaft. If this occurs during surgery, the anti-toggle ring can be pressed into the pedicle screw head and cause separation of the screw from the housing upon tightening.  if the anti-toggle ring remains in the pedicle crew head and can interfere with final tightening of the pedicle screw construct.  this can lead to failure of the set crew and relies of the rod from the construct.","CTL Medical Hex Driver MIS, 1/4"" Square QC, 4.0 Ratcheting  Ref 019.7050"
+79559,Z-1350-2018,2018-01-18,Labeling Change Control,MAX,The implant size is incorrectly etched on the implant. The size listed on the box is correct.,"Spinal Jaxx Interbody Fusion Device, Model: 100001-511, Size: 9 H x 10 W x 25 L
+
+Product Usage:
+The Spinal Jaxx interbody fusion device is indicated for spinal fusion for patients with degenerative disc disease (DDD) at one or two contiguous levels of the lumbosacral spine (L2-S1). DDD is defined as discogenic back pain with degeneration of the disc confirmed by history and radiographic studies. Patients may also have up to Grade 1 spondylolisthesis or retrolisthesis at the involved level(s). The indicated patient population is skeletally mature patients who have had six (6) months of non-oper"
+79792,Z-1750-2018,2018-03-23,Process control,KWQ,"Slot screw had an overall length of 15mm, but per the specification, the screw should have an overall length of approximately 17mm.","Medtronic ZEVO(TM) Anterior Cervical Plate System SLOT SCREW, REF 7710015, Size 4.5mm x 15mm
+
+Product Appliance, fixation, spinal intervertebral body"
+79889,Z-1912-2018,2018-04-16,Labeling mix-ups,MAX,Omega LIF interbody implants labeled as having 11 degrees of lordosis was assembled using components manufactured with 4 degrees of lordosis.,"AMENDIA Omega Lumbar Interbody Fusion Device, Part Number 72-00-2-092812-11
+
+The OmegaLIF(TM) (LIF(TM)) Expandable Lumbar Interbody Device is designed for use in intervertebral body spinal fusion procedures in skeletally mature patients with degenerative disc disease (DDD) at one or two contiguous levels from L2-S1. The LIF  features a self-locking expansion mechanism that is infinitely adjustable, along with a bullet nose design for minimal impaction and ease of insertion. The LIF  is streamlined and available in various implant sizes to fit a variety of patient anatomies and surgical prefere"
+80012,Z-2100-2018,2018-04-09,Process design,OVD,IFU contained an automated cleaning process for the VerteLP Instrument Tray that was not validated,VGI MEDICAL VerteLP LATERAL INTERBODY FUSION instrument kit
+80541,Z-2603-2018,2018-07-09,Employee error,NKB,This lot has incorrectly been laser marked both on the screw head itself as well as the data carrier tag attached to the screw.  The description on face two of the screw head and on the data carrier tag both incorrectly indicate a 5.5 mm diameter screw when the actual screw diameter aligns with 5.0 diameter screw size requirements.,"Medtronic CD HORIZON Spinal System is intended to help provide immobilization and stabilization of spinal segments as an adjunct to fusion of the thoracic, lumbar, or sacral spine.MULTI-AXIAL SCREW FOR 5.5/6.0MM RODS, REF 55840005045"
+80639,Z-2881-2018,2018-06-29,Labeling mix-ups,NKB,Packages labeled as containing 110mm rods may contain 100mm rods.,"Dymaxeon 5.5 Curved Rod Size 5.5 x 110mm (Yellow), Model Number 06.6441B
+
+Product Usage:
+The Dymaxeon Spine System is intended to provide immobilization and stabilization of spinal segments in skeletally mature patients as an adjunct to fusion in the treatment of the following acute and chronic instabilities or deformities of thoracic, lumbar, and sacral/iliac spine (T1 S1/Ileum): degenerative disc disease (defined as discogenic back pain with degeneration of disc confirmed by history and radiographic studies), degenerative spondylolisthesis with objective evidence of neurological impairment, "
+84219,Z-0546-2020,2019-02-05,Employee error,MAX,Inner blister pack label is incorrect and does not match the correct external box label.,Intersomatic JULIET Ti OL cage. For use in orthopedic spinal procedures
+84328,Z-0721-2020,2019-07-02,Other,OLO,"The firm  has become aware that the Snapshot Trackers were not manufactured in accordance with specifications and could potentially lead to navigational inaccuracies, which may result in patient injury, e.g. nerve damage or neurological deficit/dysfunction","Snapshot Tracker Kit, Mas2659-01, KIT0898, Rx Only, Non Sterile, UDI: 07290109181868"
+84273,Z-0753-2020,2019-06-27,Employee error,NKB,"It has been determined that some Pedicle system screw  identified as 45mm long have an actual length of 50mm. Pedicle screws with a diameter of 7.5 mm or more are reserved for the sacrum area. As a result, a screw that is too long could come into contact with the nerves and cause postoperative pain.","Medicrea Pass LP, REF B02217545, Non Sterile, Material: Ti-6Al-4V ELI, VIS PEDICULAIRE POLYAXIALE 7.5MM x 45MM, POLYAXIAL PEDICLE SCREW 7.5MM x 45 MM, POLYAXIAL PEDIKELSCHRAUBE 7.5MM X 45MM, TORNILLO PEDICULAR POLIAXIAL 7.5MM x 45MM
+VITE POLIASSIALE PEDUNCOLARE 7.5MM x 45MM, PARAFUSO PEDICULAR POLIAXIAL 7.5MM x 45MM, POLYAXIALE PEDICULAIRE SCHROEF 7.5MM x 45MM, POLYAXIALE PEDICULAIRE SCHROEF 7.5MM x 45MM, WIELOOSIOWA SRUBA TRANSPEDIKULARNA 7.5MM x 45MM, (01)03613720177906(10)19A0630(17)290103, RX only"
+84595,Z-0827-2020,2019-09-16,Process control,KWP,"Conical Cannulated Screws may not accept 1.6mm K-Wire, it cannot enter the minimum tolerance axis threaded","Medicrea Pass LP Trocar K-wire 01.6mm x 500mm-Nitinol
+Product reference : A06010130"
+82497,Z-1126-2019,2019-03-08,Storage,LXL,Certain Torque Limiting Handles in the field are beyond their 3 year calibration life.,ULRICH Torque Limiting Handle for use with a Set Screw Driver to perform the final tightening of set screws in a spinal implant construct.
+84770,Z-1156-2020,2019-10-02,Process control,MAX,"Inner draw rod, which threads into the cage may potentially be separated from the proximal knob of the inserter","Medicrea TLIF-B Holder, short intended for Intervertebral body fusion device
+Catalog: Number A24200010"
+85318,Z-1693-2020,2019-08-28,Employee error,OLO,Product was incorrectly assembled which could affect navigation accuracy of the device.,NavLock Tracker *** Rx Only
+84989,Z-1823-2020,2019-01-30,Employee error,OVE,"The vertical dimensions of screw-hole position in some standalone cages might be out of range in engineering drawings. A possibility exists of screw pullout, lossening, instability, or less bone-screw engagement than intended by physicians.","Velofix SA cervical cage, REF: TSA161207, TSA161208, TSA161209, TSA161210, TSA161407, TSA161408, TSA161409, TSA161410 - Product Usage:The device is indicated for anterior cervical interbody fusion procedures in skeletally mature patients with cervical disk disease at one level from C2-C3 disc to the C7-T1 disc. Each product is composed of four components: PEEK cage, titanium plate, and two titanium markers."
+83166,Z-1973-2019,2019-06-13,Process control,OVE,There is a potential for the driver to bind up when attempting to advance the intervertebral body fixation screw.,"A-CIFT SoloFuse Fixed Angle Driver, Model Number 13-32101-01 (Component Part Numbers 14-32107-01 and 14-32106)"
+83218,Z-1986-2019,2019-07-01,Use error,NKB,Potential for the polyaxial screw to become disassembled during implant.,"Erisma- LP posterior fixation system with the below specifically affected products:  
+
+1. Erisma-LP polyaxial screws - 4.5, 5.5, 6.5, 7.5, 8.5, 9.5, 105 mm (all lengths);  
+
+2. Erisma-LP Screwdriver;  
+
+3. Erisma-LP T20 Wrench;  
+
+4. Erisma-LPT20 Snap Fit Tightening Wrench"
+83345,Z-2160-2019,2019-06-18,Labeling mix-ups,NKB,Discrepant length; Lot B88751 90mm screws were manufactured with a 100mm length instead of the required 90mm length; lot B90243 100mm screws were manufactured with a 90mm length instead of the required 100mm length.,"Serrato 9.5mm X 90mm Polyaxial Screw
+Catalog Number 482619590
+Serrato 9.5mm X 100mm Polyaxial Screw
+Catalog Number 4826195100"
+85642,Z-2355-2020,2019-01-07,Process control,OVD,"Due to a manufacturing process issue, it allowed vertebral body bone screws to not seat properly within the spinal device/cage.","A LINK Z INTERVERTEBRAL BODY FUSION DEVICE
+
+Product Description:
+A Link Z Ti Unitary Open Interbody 32x24x12 7
+A Link Z Ti Unitary Open Interbody 32x24x12 12
+A Link Z Ti Unitary Open Interbody 32x24x16 7
+A Link Z Ti Unitary Open Interbody 32x24x16 12
+
+Product Usage: is a spinal device that is implanted in the intervertebral body space via an anterior approach to improve stability of the spine while supporting fusion."
+85218,Z-2504-2020,2019-08-21,Device Design,MAX,Reports received of the device fracturing during insertion.,"CEZANNE II TLIF Bullet-Tip Cage, 8Deg, W11 x L30, H8mm, Part #018.1908."
+86602,Z-0429-2021,2020-09-30,Labeling mix-ups,ODP,Cervical Implants contain a label that incorrectly identifies the grade of titanium used.,"XTANT Medical,  ## mm x ## mm x # mm x # ,Lordotic/Packaged InTice - C, Sterile R, Single Use Only, for the following Reference numbers/ Primary DI Number/Material Grade on Label:
+Ref: X098-0106-STR 	DI Number: M697X0980106STR1 	Mat.: CP Ti Grade 3, 
+Ref: X098-0107-STR 	DI Number: M697X0980107STR1 	Mat.: CP Ti Grade 4, 
+Ref: X098-0108-STR 	DI Number: M697X0980108STR1 	Mat.: CP Ti Grade 5, 
+Ref: X098-0109-STR 	DI Number: M697X0980109STR1 	Mat.: CP Ti Grade 6, 
+Ref: X098-0110-STR 	DI Number: M697X0980110STR1 	Mat.: CP Ti Grade 7, 
+Ref: X098-0111-STR 	DI Number: M697X0980111STR1 	Mat.: CP Ti Grad"
+86762,Z-0570-2021,2020-11-17,Use error,NKB,"Zimmer Biomet is conducting a medical device correction to update the Instructions
+for Use (IFU) and the Surgical Techniques for the Polaris Spinal System Translation
+Screw and Cypher MIS Screw System. Users should be aware that changes were
+made to the contraindications section indicating that the Translation Screws should
+not be used with a direct current stimulation, as a high probability of construct failure
+exists when using Translation Screws containing CoCr with direct current simulation
+system.","Polaris 5.5 Spinal System and Polaris 5.5/Cypher Spinal System, Thoracolumbosacral pedicle screw system"
+90502,Z-1447-2022,2020-09-08,Device Design,NKB,Insufficient clamping force of the cross connectors in the spinal surgical system which may lead to movement of the connectors on the rods and/or microparticle abrasion.,"AESCULAP S4 Cervical Cross Connector L 33-42mm, S4C CROSS CONNECTOR VARIABLE 33-42MM, product code SW116T.  Used in spinal fusion surgery."
+85414,Z-1941-2020,2020-03-26,Nonconforming Material/Component,KWP,Nonconforming product;  length of the product measured shorter than the labeled length.,VERTEX SELECT MULTI AXIAL SCREW. 4.0 X 38MM MULTI AXIAL SCREW. Lot H5517628
+85575,Z-2062-2020,2020-04-07,Process control,KWQ,"Cervical screw caddies have incorrect text markings for the 4.5mm Fixed and Variable rescue screws. The caddy location labeled as ""Fixed"" should be labeled as ""Variable"" and the caddy location labeled as ""Variable"" should be labeled as ""Fixed. If user installs a fixed rescue screw instead of variable, the screw head may not be flush, it could back out, which could interfere with the cover screw.","Oryx Cervical Screw Caddy, Model Number BTA-172, as part of the Oryx Cervical Plate System - Product Usage: The Cervical Plate System is intended for use in anterior cervical fixation."
+85841,Z-2672-2020,2020-05-26,Process control,NKB,6.0x50mm poly-reduction screws were laser etched 6.0x45,"ANAX 5.5 Poly-Reduction Screw 6.0X50MM, REF: SFNA6050R, part of ANAX 5.5 SPINAL SYSTEM"
+85901,Z-2707-2020,2020-06-05,Nonconforming Material/Component,HAW,"There is a potential for specific camera units to be affected by a characterization issue during manufacturing that results in inaccurate navigation while utilizing both the active and passive trackers simultaneously. While no injuries or illnesses have been reported,  If impacted cameras were to be used with both active and passive trackers simultaneously, it would result in system navigation inaccuracy of 6mm.","StealthStation"" S7 System with Polaris Spectra Camera part number PSU 9733437 - Product Usage: are intended as an aid for precisely locating anatomical structures in either open or percutaneous procedures."
+86046,Z-2793-2020,2020-07-16,Process control,OLO,Incorrect manufacturer calibration,"BRAINLAB Kick 2;
+Model/catalogue (article) numbers for Kick: 18170; 18070
+UDI (GTIN) for Kick: 04056481006655"
+86164,Z-2859-2020,2020-07-22,Nonconforming Material/Component,MAX,Specific lots of ALTERA implants have internal components that may have been manufactured using stainless steel rather than the specified cobalt chromium molybdenum alloy.,"ALTERA Spacer
+ALTERA Spacer, 10x31, 9-13mm, 8"
+88684,Z-0086-2022,2021-09-02,Packaging change control,OVE,Engraving on implants may not match what is listed on the pouch labels.,"Endoskeleton"" TCS Interbody System with Titan nanoLOCK"" Surface Technology, NanoLock, 6 Deg, Interbody, Medium, 10mm"
+88630,Z-0104-2022,2021-09-08,Process control,OVE,"Units may arrive with missing pins and/or in a state in disassembly. Pins dislodging from the instrument during a procedure may enter the surgical cavity, requiring intraoperative removal or revision surgery.",Chesapeake Anterior Lumbar (AL) Removal Tool; Cat. no. 2008-90068
+88586,Z-0157-2022,2021-08-31,Process control,HAW,There was an increase in complaints related to tip breaks and wobble/vibration.,"Medtronic sterile single-use blades that are components of the StraightShot M Series Handpiece and Fusion ENT Navigation Software, and the Midas Rex Microsaw and Triton System with the following product numbers:
+
+(1) REF 1883080EM, Rotatable Fusion Blade, Quadcut 3.0 mm x 13 cm;
+(2) REF 1883480EM, Rotatable Fusion Blade, Quadcut, 3.4 mm x 13 cm;
+(3) REF 1884006EM, Rotatable Fusion Blade, RAD 40;
+(4) REF 1884012EM, Rotatable Fusion Blade, RAD 12;
+(5) REF 1884080EM, Rotatable Fusion Blade, Tricut, 13 cm;
+(6) REF 1884380EM, Rotatable Fusion Blade, Quadcut, 4.3 mm x 13 cm."
+89074,Z-0417-2022,2021-11-09,Process control,HAW,"A tracker that holds and guides neurosurgical surgical instruments may be subject to separation/weld failure, where the tracker connects to the instrument tube. If a weld separation occurs and a navigation inaccuracy is experienced, it may result in prolonged procedure and tissue injury.
+
+Per 11/24/21 firm email: The Bundle Autoguide Reg Kit does not have a model number. The Bundle Autoguide Reg Kit is internal terminology and not visible to the customer and are used as sales and shipping configuration only. When this sales bundle is chosen by an internal Medtronic Sales Representative the devices included in the bundle are individually packaged and labeled and sent to the customer in a single shipment. The devices included in the bundle are ordered, packed, and shipped as individual medical devices with unique model numbers, which is the reason that the Autoguide Tracker (28248) and the Stealth Autoguide Basic Instrument Kit (9736188) are the only part numbers subject to this FCA.","Stealth Autoguide Tracker, Model: 28248, which is an instrument in the Stealth Autoguide Basic Instrument Kit, Mode: 9736188, and the Bundle Autoguide Reg Kit."
+87251,Z-1218-2021,2021-01-15,Under Investigation by firm,KWQ,Locking mechanism has been observed to disassociate either intraoperatively or postoperatively resulting in replacement/revision,"CervAlign Anterior Cervical Plate System-Cervalign, 2Level, 40mm Material Number: 66-240 - Product Usage: intended for anterior cervical fixation (C2-C7) for the following conditions: degenerative disc disease (DDD) defined as neck pain of discogenic origin with degeneration of the disc confirmed by history and radiographic studies, spondylolisthesis, trauma (i.e. fracture or dislocation), spinal stenosis, deformities or curvatures (i.e. scoliosis, kyphosis, and/or lordosis), tumor, pseudathrosis, and failed previous fusion)."
+87565,Z-1410-2021,2021-03-16,Under Investigation by firm,HRS,"Interference condition between the 10mm Drill Guide Inserter and the inner shaft that mates with the inserters. As a result, inner shafts do not mate flush with the collet inserters, and splaying of the collet. If implant falls into the spinal cord may cause a spinal cord injury or Incomplete seating of the inserter to the implant could result in misalignment of the screws with the inserter screw guide, potentially causing malposition of the screws into the adjacent vertebral bodies","Chesapeake Cervical-Ti 10mm Drill Guide Inserter- a multi-screw construct providing stability to the anterior column (cervical spine)
+Catalog number: 3608-90033"
+87626,Z-1440-2021,2021-03-17,Packaging process control,MAX,"The shelf box identifies a small device actually contains a large device, and the shelf box identifying a large device actually contains a small device.","Endoskeleton TC Interbody System with Titan nanoLOCK Surface Technology, 6 Degree, Large, 8 mm, Product Number 5146-1608-N - Product Usage: indicated to be used with supplemental fixation cleared by the FDA for use in the cervical spine and autograft bone, allograft bone comprised of cancellous and/or corticocancellous bone, demineralized allograft with bone marrow aspirate, or a combination thereof."
+87905,Z-1697-2021,2021-05-07,Labeling Change Control,MAX,"Mislabeled product labeling references incorrect length or height, or length and height for specific Lots, Sizes 10x22x14mm, 10x28x14mm, 10x22x15mm","Cascadia AN Interbody Convex   10x28x14mm
+Catalog Number: 6101-2102814NC-G2
+
+Lumbar implants are intervertebral body fusion devices indicated for use with autograft and/or allogenic bone graft comprised of cancellous and/or corticocancellous bone graft when used as anadjunct to fusion in patients with degenerative disc disease."
+87887,Z-1811-2021,2021-04-26,Under Investigation by firm,KWQ,There is a potential for the screw blocking mechanism on the  anterior cervical plate system  to disassociate intraoperatively/postoperatively or unlock postoperatively.,"Atec Insignia Anterior Cervical Plate System, REF 136-0240 Insignia, ACP, 2-Level, 40 mm, Rx Only, Non-Sterile, UDI: (01)00190376268408"
+87971,Z-1975-2021,2021-04-09,Process control,NKB,Due to external labelling error/mix-up.  Affected product external labels list the incorrect rod size.,"PERLA TL Lateral Connector Open - Product Usage: intended to be used with autograft and/or allograft. Pediatric pedicle screw fixation is limited to a posterior approach.
+
+Models:
+PERLA TL Lateral Connector Open, 15mm
+PERLA TL Lateral Connector Open, 30mm"
+91016,Z-0246-2023,2022-10-12,Nonconforming Material/Component,OVD,The torque limiting adapter may not stay locked inside of the ratcheting handle once fully engaged.,"OneLIF Torque Limiting Adapter, AO to 1/4 SQ, 2.25Nm Limit, Catalog #015-010-0000, a component of NovApproach Spine OneLIF Interbody System instrument kit, Catalog #OneLIF INS."
+91070,Z-0420-2023,2022-01-27,Device Design,NKB,"Potential for weld separation of the Upper Tulip Head component from the Lower Tulip Head component, which would result in the separation of the Tulip Head from the Screw Shank.","LineSider Spinal System 5.5/6.0mm, Non-mod MIS 7.1mm - Dual Lead, Cannulated.  Thoracolumbosacral pedicle screw system; Spinal interlaminal fixation orthosis.  Product sold as non-sterile and shipped in protective sterilization trays.  Screws can also be shipped individually, as tray replenishments.  Labeled as the following sizes:  
+
+a. 5.5mm x 35mm;  
+
+b. 5.5mm x 40mm;  
+
+c. 5.5mm x 45mm;  
+
+d. 5.5mm x 50mm;  
+
+e. 6.5mm x 35mm;  
+
+f. 6.5mm x 40mm;  
+
+g. 6.5mm x 45mm;  
+
+h. 6.5mm x 50mm;  
+
+i. 6.5mm x 55mm;  
+
+j. 7.5mm x 35mm;  
+
+k. 7.5mm x 40mm;  
+
+l. 7.5mm x 45mm;  
+
+m. 7.5mm x 50mm;  
+
+n. "
+91174,Z-0728-2023,2022-11-03,Nonconforming Material/Component,NKB,"During internal testing (at manufacturer site) of two torque wrench devices, it was detected that the torque limiting function was out of specification. The specified torque limiting value is 12 Nm. The measuring results for both instruments were 4 Nm.","VADER Pedicle System Torque Wrench, Hudson Coupling, 12 Nm, REF 42-702"
+91196,Z-0738-2023,2022-11-10,Device Design,MQP,Potential that insert will be unable to disengage from the vertebral body replacement device/implant,"X-CORE 2 Ti Core, Static.  Part of the NuVasive X-Core Expandable VBR System used with spinal fixation."
+91109,Z-0954-2023,2022-10-20,Process control,MAX,Specific lots of FLXfit implants have internal components that may have been manufactured using stainless steel rather than the specified titanium alloy.,"CoreLink LLC, FLXFIT 15, 32MM X 8MM, CAGE, REF:  AT3208"
+91294,Z-1052-2023,2022-07-19,Software design,OLO,"Due to an incorrect security key, customers were unable to connect to remote monitoring during spinal surgery, neck dissections, thoracic surgeries, and upper and lower extremity procedures.","NuVasive MD Pulse III Multimodality System REF 1881500
+
+Pulse Software version 369-BL.US and 369-BLN.US"
+90390,Z-1324-2022,2022-05-20,Labeling Change Control,MAX,"Label on the Outer Carton does not match the labels on the Outer Blister package, Inner Blister package and Patient Labels. The only label that may not be correct is on the Outer Carton","EIT CIF cage, H 7mm, 8degree, S- an intervertebral body fusion devices indicated for use with autograft when used as an adjunct to fusion in patients with cervical disc disease (DDD)
+
+Part Number: CUI8070S"
+90542,Z-1572-2022,2022-06-03,Labeling Change Control,NKB,"The type of screw printed on the traceability record for the patient label is incorrect, but the type of screw printed on the other labeling is correct.","SteriSpine PS kit of 2 Multi-Axial Fenestrated Screws, model numbers/REF numbers 
+KITM640, KITM645, and KITM740."
+90678,Z-1638-2022,2022-07-15,Under Investigation by firm,NKB,Potential for the incorrect screw to be included in the package.,"Aesculap ENNOVATE SET SCREW STERILE-implants are used for dorsal monosegmental and multisegmental stabilization of the lumbar, thoracic and sacral spine.
+Article Number:	52758014"
+93070,Z-0101-2024,2023-09-05,Software design,OLO,Software update,"MAZOR X robotic guidance system, Model TPL0059, with software versions 4.2.2 or 5.0.1"
+93647,Z-0642-2024,2023-12-07,Device Design,OLO,"A calibration error associated with the Flat Panel Fluoroscopy Fixture when used with ExcelsiusGPS for fluoroscopy workflow may lead to inaccurate navigation, which may result in device misplacement.","ExcelsiusGPS Flat Panel Fluoroscopy Fixture Kit, Part number 6203.2100"
+93738,Z-0846-2024,2023-11-28,Process control,NKB,"Spinal fixation screws labeled as 8.5 mm diameter, 50 mm length were manufactured using an incorrect screw shank component, and so the labeling is incorrect because the affected screws are in fact 5.5 diameter, 45 mm length screws, which if used may lead to the screw not engaging.","Cortera Spinal Fixation System, REF: 150100-85050. Spinal fixation screws labeled as 8.5 mm diameter, 50 mm length."
+93804,Z-1007-2024,2023-12-15,Device Design,OLO,"Devices may not be rendered sterile due to an internal gap that may be present on some devices causing increased difficulty cleaning prior to steam sterilization. There is an increased risk for infection, inflammation, local toxicity, systemic toxicity, sensitivity, and cross-contamination.","ExcelsiusGPS Cannula A, 9mm x 250mm, Cannula used with ball tip probes, Model No. 6143.2844"
+91781,Z-1292-2023,2023-03-02,Nonconforming Material/Component,OLO,Risk of mechanical instability due to potential manufacturing error of the device,Cirq Arm System 2.0
+91947,Z-1403-2023,2023-03-08,Under Investigation by firm,OVD,There is a potential for breakage of the small screw used to affix the anti-backout plate.,"MectaLIF ANTERIOR - Lag Plate Flush H16, REF 03.30.303, interbody fusion device"
+91973,Z-1426-2023,2023-03-16,Process change control,OVD,"JULIET Lateral Lumbar Ti-Life Plate, a component of the JULIET Ti Lateral Lumbar
+Cage, may disassemble during the preparation stage before implantation, or during surgery when removing the implant holder, which could cause surgical delay.","JULIET Ti LL, LATERAL LUMBAR TI-LIFE PLATE SMALL, REF: JLT-PL 02 08-S, JLT-PL 02 10-S, JLT-PL 02 12-S, JLT-PL 02 14-S, JLT-PL 02 16-S; 
+
+JULIET Ti LL, LATERAL LUMBAR TI-LIFE PLATE LARGE, REF: JLT-PL 04 08-S, JLT-PL 04 10-S, JLT-PL 04 12-S, JLT-PL 04 14-S, JLT-PL 04 16-S, JLT-PL 04 18-S"
+94279,Z-1698-2024,2023-03-14,Device Design,MAX,Potential shearing of the disposable blade may occur and be contained within the of Flexible Curette Shaft Assembly during surgery.,"ADVANCED RESEARCH MEDICAL Lumbar Interbody Fusion System (OLLIF), Flexible Curette Loop Blade, Part # 01-06-4; treatment of degenerative disc disease"
+92567,Z-2118-2023,2023-06-06,Under Investigation by firm,OVD,"There is the potential for out of specification device geometries.  widths, lengths, heights, and lordotic angles to accommodate patient anatomy. These devices can be inserted between two lumbar or lumbosacral vertebral bodies to give support and correction during lumbar interbody fusion surgeries. Implants have a central cavity that allows them to be packed with autogenous bone graft and/or allograft bone graft comprised of cancellous and/or Corticocancellous bone, and/or demineralized allograft bone with bone marrow aspirate.","Medtronic Catalyft LS Expandable Interbody System, Anterior Standalone Cage, REF 981023325, spinal implant"
+92749,Z-2363-2023,2023-07-12,Under Investigation by firm,OLO,Incorrect Laser Marking - Solera Awl Tip Tap,"CD HORIZON Spinal System Solera Awl Tip Tap, REF NAV2006K"
+92738,Z-2454-2023,2023-07-12,Under Investigation by firm,OVD,There is a potential for a product packaging non-conformity issue which presents as a pinhole in either the inner or outer pouch.,"IMPIX ALIF S/A, REF number B15241415;   intervertebral fusion device - lumbar"
+92738,Z-2455-2023,2023-07-12,Under Investigation by firm,MAX,There is a potential for a product packaging non-conformity issue which presents as a pinhole in either the inner or outer pouch.,"IMPIX DLIF, REF numbers:  
+a) B16123509,  
+b) B16123511, 
+c) B16124009, 
+d) B16124013, 
+e) B16124509, 
+f) B16124511, 
+g) B16124513, 
+h) B16164009, 
+i) B16164013, 
+j) B16165009, 
+k) B16165013; intervertebral fusion device - lumbar"
+92738,Z-2457-2023,2023-07-12,Under Investigation by firm,MAX,There is a potential for a product packaging non-conformity issue which presents as a pinhole in either the inner or outer pouch.,"IMPIX TLIF, REF numbers:  
+a) B15130607S, 
+b) B15130609S, 
+c) B15130611S, 
+d) B15130613S, 
+e) B15130615S, 
+f) B15900806, 
+g) B15900906, 
+h) B15901006, 
+i) B15901106, 
+j) B15901206, 
+k) B15901306; intervertebral fusion device - lumbar"
+92738,Z-2458-2023,2023-07-12,Under Investigation by firm,MNI,There is a potential for a product packaging non-conformity issue which presents as a pinhole in either the inner or outer pouch.,"PASS LP, REF numbers:  
+a) B02315535Z, 
+b) B02315540Z, 
+c) B02315545Z, 
+d) B02315550Z, 
+e) B02316535Z, 
+f) B02316540Z, 
+g) B02316545Z, 
+h) B02316550Z, 
+i) B02317540Z, 
+j) B02317545Z, 
+k) B02317550Z; intervertebral fusion device - cervical"
+95283,Z-0050-2025,2024-08-22,Software design,OLO,"Due to two software anomalies that can occur within a spine procedure.  Two issues are:
+1. Navigation Orientation - when lateral orientation radiographic images are taken, information may appear flipped when utilizing the system (180 degree flipped).
+2. Pop-up Message - when using CT+Fluouroscopy images with a slice spacing thickness greater than 2mm, the system does not display a pop-up message indicating the slice spacing is not optimal.","StealthStation S8 App versions 1.3.0 and 1.3.2, (Model # 9735762)
+
+The StealthStation System, with StealthStation Spine software, is intended as an aid for precisely locating anatomical structures in either open or percutaneous neurosurgical and orthopedic procedures."
+95760,Z-0752-2025,2024-10-29,Nonconforming Material/Component,NKB,Due to manufacturing defects observed on Locking Caps that affect the ability for components to mate.,"Brand Name: Daytona Small Stature
+Product Name: Ti Locking Cap 4.5mm, Small Stature, T25
+Model/Catalog Number: 79-0001
+Software Version: N/A
+Product Description: Locking Cap
+Component: No"
+96009,Z-1065-2025,2024-12-15,Under Investigation by firm,MAX,Complaints have been received regarding post-operative implant collapse.,"Calibrate CCX Interbody System for spinal fusion procedures:   
+
+Implants:  
+
+(1) Calibrate CCX-O, 7 x 10 x 25mm 5 degrees, Part #325-07102505, nonsterile;
+(2) Calibrate CCX-O, 7 x 10 x 25mm 10 degrees, Part #325-07102510, nonsterile;
+(3) Calibrate CCX-O, 7 x 10 x 25mm 15 degrees, Part #325-07102515, nonsterile;
+(4) Calibrate CCX-O, 7 X 10 X 30mm 5 degrees, Part #325-07103005, nonsterile;
+(5) Calibrate CCX-O, 7 x 10 x 30mm 10 degrees, Part #325-07103010, nonsterile;
+(6) Calibrate CCX-O, 7 x 10 x 30mm 15 degrees, Part #325-07103015, nonsterile;
+(7) Calibrate CCX-O, 7 x 10 x 35mm 10 de"
+93898,Z-1182-2024,2024-01-26,Device Design,OVD,Due to reports of intraoperative graft bolt implantation breakages.,"IdentiTi ALIF Standalone Interbody System:
+Part Number/Description
+132-10-85-250 / IdentiTi ALIF SA Graft Bolt, 08.5 x 25 mm
+132-10-85-300 / IdentiTi ALIF SA Graft Bolt, 08.5 x 30 mm
+132-10-85-350 / IdentiTi ALIF SA Graft Bolt, 08.5 x 35 mm
+132-10-90-250 / IdentiTi ALIF SA Graft Bolt, 09 x 25 mm
+132-10-90-300 / IdentiTi ALIF SA Graft Bolt, 09 x 30 mm
+132-10-90-350 / IdentiTi ALIF SA Graft Bolt, 09 x 35 mm
+232-10-85-250 / IdentiTi ALIF SA Graft Bolt, 08.5 x 25 mm
+232-10-85-300 / IdentiTi ALIF SA Graft Bolt, 08.5 x 30 mm
+232-10-85-350 / IdentiTi ALIF SA Graft Bolt, 08.5 x 35 mm
+232-11-90-250 / I"
+94164,Z-1605-2024,2024-02-15,Nonconforming Material/Component,NKB,"Screw heads, of pedicle screw systems, have thin lead-in thread that pose a risk of intraoperative cross-threading within the locking cap/screw head interface.","Mariner RDX Polyaxial Head, REF: MX1-000020;
+Mariner RDX Extended Polyaxial Head, REF: MX1-000030;
+Mariner RDX Deformity Head, REF: MX1-000040;
+Mariner RDX Extended Deformity Head, REF: MX1-000050;
+Mariner RDX Trauma Head, REF: MX1-000060;
+Mariner RDX Extended Trauma Head. REF: MX1-000070,
+part of Mariner RDX Alpha Instruments and Implants, REF: AMRDX and
+Mariner RDX TD Alpha Implants, REF: AMRDXTD, which are pedicle screw systems."
+97402,Z-2557-2025,2024-07-15,Device Design,OVD,Failure of fusion system instruments in the field.,"TiBrid Stand Alone Intervertebral Body Fusion Device, TiBrid SA Angled Screwdrivers, Sizes 30 degree, 45 degree, and 60 degree angles."
+95189,Z-3156-2024,2024-07-17,Device Design,OLO,Software anomalies which can result in two separate issues: A lagging screen display during a navigated procedure; or the potential for a mismatch between the navigated screw and the screw information presented on the screen.,Mazor X. Model Number REF TPL0059; stereotaxic orthopedic instrument
+95185,Z-3163-2024,2024-08-14,Device Design,MAX,Due to interfacing issues between the implant trial and inserter of the lumbar intervertebral fusion device.,"TxHA PEEK IBF/TxTiHA IBF System REF BTA-151
+
+i. TxHA   The Innovasis TxHA PEEK IBF System is an intervertebral body fusion device intended to stabilize a spinal segment to promote fusion using bone graft, in order to restrict motion and decrease pain. Users of these products are limited to physicians trained in orthopedic surgery. Clinical locations include hospitals and surgery sites equipped to perform spinal surgery.
+ii. TxTiHA   The Innovasis TxTiHA IBF System is an intervertebral body fusion device intended to stabilize a spinal segment to promote fusion using bone graft, in order to r"
+95274,Z-3210-2024,2024-08-23,Labeling Change Control,OVE,"Labeling Correction: Instructions For Use (IFU)-Updated electronic  Rev 5, specific language for indications for use for the United States and Canada was inadvertently removed.",AVS Anchor-C Cervical Cage System Instructions For Use (IFU)- eIFU (revision 5)-Indicated for anterior cervical interbody fusion procedures in skeletally mature patients with cervical disc disease at one level from the C2-C3 disc to the C7-T1 disc.
+97689,Z-0478-2026,2025-09-19,Process change control,NKB,Polyaxial screws do not meet performance standards.,"Virata Preassembled Polyaxial Screw, utilized in the Virata Spinal Fixation System. The following sizes are affected: 
+
+1. POLYAXIAL SCREW, CC, 5.5mm X 30mm; Item Number: TL1-10755030.
+
+2. POLYAXIAL SCREW, CC, 5.5mm X 35mm; Item Number: TL1-10755035.
+
+3. POLYAXIAL SCREW, CC, 5.5mm X 40mm; Item Number: TL1-10755040.
+
+4. POLYAXIAL SCREW, CC, 5.5mm X 45mm; Item Number: TL1-10755045.
+
+5. POLYAXIAL SCREW, CC, 5.5mm X 50mm; Item Number: TL1-10755050.
+
+6. POLYAXIAL SCREW, CC, 6.5mm X 30mm; Item Number: TL1-10765030.
+
+7. POLYAXIAL SCREW, CC, 6.5mm X 35mm; Item Number: TL1-10765035.
+
+8. POLYAXIAL SCREW"
+97714,Z-0580-2026,2025-09-16,Labeling design,MAX,"Expandable interbody system cage may loose height or collapse (loss of lordosis), which could result in migration, subsidence and/or neurological injury. Therefore, surgical technique and instructions for use will be updated to mitigate risk of loss of lordosis to occur.","Catalyft PL & PL40 Expandable Interbody System labeled as follows with corresponding model numbers:
+
+1. SPACER 6068073 CATALYFT PL SHORT 7MM. Model Number: 6068073.
+
+2. SPACER 6068076 CATALYFT PL LONG 7MM, Model Number: 6068076. 
+
+3. SPACER 6068093 CATALYFT PL SHORT 9MM, Model Number: 6068093. 
+
+4. SPACER 6068096 CATALYFT PL LONG 9MM, Model Number: 6068096. 
+
+5. SPACER 6068113 CATALYFT PL SHORT 11MM, Model Number: 6068113. 
+
+6. SPACER 6068116 CATALYFT PL LONG 11MM, Model Number: 6068116. 
+
+7. SPACER 6069073 CATALYFT PL40 SHORT 7MM, Model Number: 6069073. 
+
+8. SPACER 6069076 CATALYFT PL40 LONG "
+97862,Z-0893-2026,2025-11-03,Device Design,OVD,Labeling contains claims that are not consistently  present.,"Brand Name: Pillar"" SA PTC Spacer System
+Product Name: Pillar"" SA PTC Spacer System
+Model/Catalog Number: 39-9012SP	33W X 28L X 12.5H, 7DEG PTC IMPLANT;
+39-9014SP	33W X 28L X 14H, 7DEG PTC IMPLANT;
+39-9016SP	33W X 28L X 16H, 7DEG PTC IMPLANT;
+39-9018SP	33W X 28L X 18H, 7DEG PTC IMPLANT;
+39-9212SP	33W X 28L X 12.5H, 12DEG PTC IMPLANT;
+39-9214SP	33W X 28L X 14H, 12DEG PTC IMPLANT;
+39-9216SP	33W X 28L X 16H, 12DEG PTC IMPLANT;
+39-9218SP	33W X 28L X 18H, 12DEG PTC IMPLANT;
+39-2012SP	37W X 28L X 12.5H, 7DEG PTC IMPLANT;
+39-2014SP	37W X 28L X 14H, 7DEG PTC IMPLANT;
+39-2016SP	37W X 28L X 16H, 7DEG PT"
+97862,Z-0895-2026,2025-11-03,Device Design,MAX,Labeling contains claims that are not consistently  present.,"Brand Name: Forza"" Ti Spacer System
+Product Name: Forza"" Ti Spacer System
+Model/Catalog Number: 38-2006SP	FORZA Ti Spacer, Straight, 0, 9W x 23L x 6H;
+38-2007SP	FORZA Ti Spacer, Straight, 0, 9W x 23L x 7H;
+38-2008SP	FORZA Ti Spacer, Straight, 0, 9W x 23L x 8H;
+38-2009SP	FORZA Ti Spacer, Straight, 0, 9W x 23L x 9H;
+38-2010SP	FORZA Ti Spacer, Straight, 0, 9W x 23L x 10H;
+38-2011SP	FORZA Ti Spacer, Straight, 0, 9W x 23L x 11H;
+38-2012SP	FORZA Ti Spacer, Straight, 0, 9W x 23L x 12H;
+38-2013SP	FORZA Ti Spacer, Straight, 0, 9W x 23L x 13H;
+38-2014SP	FORZA Ti Spacer, Straight, 0, 9W x 23L x 14H;
+38-2"
+97862,Z-0896-2026,2025-11-03,Device Design,ODP,Labeling contains claims that are not consistently  present.,"Brand Name: CONSTRUX"" Mini Ti Spacer System
+Product Name: CONSTRUX"" Mini Ti Spacer System
+Model/Catalog Number: 37-6005SP	12mm W  X 12mm L, 5mm H, 5 Lordotic
+37-6005SP	12mm W  X 12mm L, 5mm H, 5 Lordotic
+37-6005SP	12mm W  X 12mm L, 5mm H, 5 Lordotic
+37-6006SP	12mm W  X 12mm L, 6mm H, 5 Lordotic
+37-6006SP	12mm W  X 12mm L, 6mm H, 5 Lordotic
+37-6006SP	12mm W  X 12mm L, 6mm H, 5 Lordotic
+37-6007SP	12mm W  X 12mm L, 7mm H, 5 Lordotic
+37-6007SP	12mm W  X 12mm L, 7mm H, 5 Lordotic
+37-6007SP	12mm W  X 12mm L, 7mm H, 5 Lordotic
+37-6008SP	12mm W  X 12mm L, 8mm H, 5 Lordotic
+37-6008SP	12mm W  X 12mm L, "
+97973,Z-0937-2026,2025-11-17,Labeling design,OLO,"The NorthStar OCT Navigation Surgical Technique Guide (STG) incorrectly identified both Medtronic s Solera and Medtronic s Infinity system toolcards as compatible with the NorthStar OCT Navigation Instruments. However, the NorthStar OCT Navigation Instruments are compatible for use with Medtronic s Solera toolcards only.","Orthofix NorthStar OCT Navigation Surgical Technique Guide, and instruments:
+Navigation Driver, REF: PC2-400012; Navigation Straight Bone Probe, REF: PC2-400013; Navigation, 3.5mm Drill, REF: PC2-400135; Navigation, 4.0mm Drill, REF: PC2-400140; Navigation, 4.5mm Drill, PC2-400145; Navigation, 5.5mm Drill, REF: PC2-400155; Navigation, 3.5mm Tap, REF: PC2-400235; Navigation, 4.0mm Tap, REF: PC2-400240; Navigation, 4.5mm Tap, REF: PC2-400245; Navigation, 4.5mm Dual Lead Tap, REF: PC2-400345; Navigation, 5.5mm Dual Lead Tap, REF: PC2-400355"
+97996,Z-1038-2026,2025-10-29,Under Investigation by firm,MAX,"Due to complaints, orthopedic  rotation tool handle may untread from the shaft resulting in the inability to rotate implant.","Medicrea, IB3D Universal Implant Inserter, Rx Only
+REF: A24000000"
+96179,Z-1177-2025,2025-01-03,Labeling Change Control,OVD,Certain implants in the Irix-A Lumbar Fusion System were distributed while labeled with an incorrect expiration date.,"Irix-A Integrated Lumbar Fusion System, Model Number X080-423011-08PC (Spacer Assy, 42 X 30 X 8, 11mm, PC (STERILE)) and Model Number X080-382819-08PC (Spacer ASSY, 38 X 28 X 8, 19mm, PC, (STERILE))"
+96351,Z-1432-2025,2025-02-20,Labeling Change Control,MAX,"The product is mislabeled with the incorrect anterior height of 10mm, but the laser marking on the implant and corresponding trial both show the correct anterior height of 10.5mm.","Orthofix Pillar SA Ti Spacer System Intervertebral Body Fusion Spinal Device, sterile, implant grade titanium alloy:
+
+(1) REF 82-3300SP, 33mm W x 24mm D x 10mm H, 7 degrees;
+(2) REF 82-3700SP, 37mm W x 28mm D x 10mm H, 7 degrees; and
+(3) REF 82-4000SP, 40mm W x 32mm D x 10mm H, 7 degrees."
+96349,Z-1491-2025,2025-02-28,Device Design,OVD,Potential for the gold unlock button to separate from the inserter.,Monterey AL Implant Inserter; 22mm; Catalog 48019140.
+97248,Z-2279-2025,2025-06-30,Labeling Change Control,NKB,Cannulated fenestrated polyaxial screws may be incorrectly labeled,"Brand Name: PERLA  TL MIS
+Product Name: CANNULATED FENESTRATED POLYAXIAL SCREW
+Model/Catalog Number: MPF-PS 65 40-S
+Software Version: Not Applicable
+Product Description: CANNULATED FENESTRATED POLYAXIAL SCREW
+Component: No"
+97190,Z-2554-2025,2025-08-06,Device Design,MAX,"Inserter, used as part of a system with an intervertebral body fusion device, may contribute to difficulty disengaging the implant or improper implant positioning, which may may lead to prolonged surgery,  intraoperative revision, and may require the use of alternate instrumentation. Devices may also have incorrect UDI-DI marking.","Reef TA Inserter, Part Number: TA2-001003, part of the Reef Interbody System"
+98251,Z-1342-2026,2026-01-02,Device Design,OLO,Due a design issue where the navigated array connection geometry is incorrect.,"ATEC Lateral Navigation Disc Prep Instruments
+LIF NAV, OSTEOTOME 10mm REF 266-01-000-10-N
+UDI-DI code: 00190376476179; GMDN 12844
+
+The ATEC Navigation Disc Prep Instruments are intended for use in surgical procedures. These instruments are non-sterile or sterile packaged, re-usable or single-use instruments designed to function with the Medtronic StealthStation System and NavLock Tracker."
+98541,Z-1773-2026,2026-02-18,Under Investigation by firm,MNI,"Units from one lot were mislabeled with an incorrect part number, identifying the device as a shorter screw length than it physically is.","XTANT MEDICAL Xpress Pedicle Screw System Dual Lead 6.5 x 50 mm, Part Number X073-6555-DL."
+98442,Z-1821-2026,2026-02-20,Process change control,KWQ,Due to a quality issue regarding the presence of burr on the finished cervical plate product.,"Brand Name: Elegance Anterior Cervical Plate
+Product Name: ELEGANCE 1 LEVEL CERVICAL PLATE, ELEGANCE 2 LEVEL CERVICAL PLATE, ELEGANCE 3 LEVEL CERVICAL PLATE, ELEGANCE 4 LEVEL CERVICAL PLATE
+Model/Catalog Number: See Excel sheet attached named ""FDA 5072 Product Information""
+Software Version: Not applicable Product Description: The EleganceAnterior Cervical plate is designed for use as a cervical plate system. It has a shape which restores the intervertebral height and lordosis. The Elegance Anterior Cervical plate consists in a 
+variety of shapes and sizes of cervical plates with rounded corner"
+99221,Z-2762-2026,2026-05-28,Process change control,NKB,"Due to manufacturing error, polyaxial  head may popoff  from the screw intraoperatively following insertion.","SeaSpine Polyaxial Head
+REF Number: 41-3010"
+99188,Z-2859-2026,2026-05-22,Process design,NKB,"Pedicle screw system intended to provide immobilization/stabilization of spinal segments as adjunct to thoracic/lumbar/sacral spine fusion may have anti-torque instrument with undersized condition which could prevent mating tip from engaging with the pedicle screw tulip and rod during tightening, which may lead to surgical delay, intervention/alternative methods to perform final tightening step.","Anti-Torque, Vector, Part: LS-749 part of Vector Pedicle Screw System"
+99467,Z-3088-2026,2026-07-23,Under Investigation by firm,OLO,Software issue within robotic controller which may cause unintended movement of the robotic arm during bone preparation or instrument positioning.,"Velys Enabling Tech Robotic-Assist Station 
+REF: 451611001"
+99691,Z-3226-2026,2026-08-19,Process design,NKB,The proximal thread depth of the spinal device is out of design specification.,"SeaSpine  Mariner Deformity
+Product Name: Extended Polyaxial Head, Attached Gimbal, 12mm
+REF: MD1-300010-12"

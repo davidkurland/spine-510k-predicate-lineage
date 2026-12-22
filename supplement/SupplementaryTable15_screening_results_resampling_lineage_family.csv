@@ -1,0 +1,12 @@
+Rule,Measure,Point,95% interval
+FDA draft rule (design recall),flag pct,6.61,4.39-8.57
+FDA draft rule (design recall),risk flagged pct,15.05,10.85-19.36
+FDA draft rule (design recall),risk unflagged pct,6.42,5.18-8.1
+FDA draft rule (design recall),risk ratio,2.34,1.5-3.36
+FDA draft rule (design recall),sensitivity pct,14.22,9.33-17.68
+Any prior predicate recall,flag pct,22.3,18.08-26.72
+Any prior predicate recall,risk flagged pct,8.78,6.35-10.53
+Any prior predicate recall,risk unflagged pct,6.48,5.28-8.46
+Any prior predicate recall,risk ratio,1.35,0.91-1.65
+Any prior predicate recall,sensitivity pct,27.98,18.18-33.85
+"Crude rate ratio, design recall before vs never recalled",rate ratio,3.32,2.05-4.6

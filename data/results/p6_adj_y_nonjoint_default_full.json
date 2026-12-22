@@ -1,0 +1,177 @@
+{
+ "variant": "adj",
+ "outcome": "y_nonjoint",
+ "prior": "default",
+ "split": "full",
+ "covariates": [
+  "rec_before_design",
+  "rec_before_other",
+  "rec_after_only",
+  "log_n_pred",
+  "log_pred_age",
+  "cross_strict",
+  "split_proxy",
+  "root_pma",
+  "clinical_any",
+  "additive_any",
+  "porous_any",
+  "special",
+  "log_firm_exp",
+  "log_pred_indeg",
+  "log_n_di",
+  "no_gudid",
+  "log_co_recall"
+ ],
+ "n_rows": 39711,
+ "clearances": 3673,
+ "events": 241,
+ "diagnostics": {
+  "max_rhat": 1.0027985233982781,
+  "min_ess_bulk": 1684.3174734038762,
+  "divergences": 0,
+  "pass": true
+ },
+ "sigma_family": [
+  0.036,
+  0.218,
+  0.457
+ ],
+ "hazard_ratios": {
+  "rec_before_design": {
+   "hr_unit_median": 1.265,
+   "hr_unit_90": [
+    0.973,
+    1.914
+   ],
+   "p_gt1": 0.893
+  },
+  "rec_before_other": {
+   "hr_unit_median": 1.011,
+   "hr_unit_90": [
+    0.886,
+    1.254
+   ],
+   "p_gt1": 0.602
+  },
+  "rec_after_only": {
+   "hr_unit_median": 1.027,
+   "hr_unit_90": [
+    0.914,
+    1.31
+   ],
+   "p_gt1": 0.67
+  },
+  "log_n_pred": {
+   "hr_unit_median": 0.998,
+   "hr_unit_90": [
+    0.887,
+    1.086
+   ],
+   "p_gt1": 0.456
+  },
+  "log_pred_age": {
+   "hr_unit_median": 1.031,
+   "hr_unit_90": [
+    0.955,
+    1.252
+   ],
+   "p_gt1": 0.745
+  },
+  "cross_strict": {
+   "hr_unit_median": 1.072,
+   "hr_unit_90": [
+    0.96,
+    1.424
+   ],
+   "p_gt1": 0.809
+  },
+  "split_proxy": {
+   "hr_unit_median": 1.011,
+   "hr_unit_90": [
+    0.926,
+    1.213
+   ],
+   "p_gt1": 0.628
+  },
+  "root_pma": {
+   "hr_unit_median": 1.0,
+   "hr_unit_90": [
+    0.849,
+    1.172
+   ],
+   "p_gt1": 0.502
+  },
+  "clinical_any": {
+   "hr_unit_median": 0.927,
+   "hr_unit_90": [
+    0.472,
+    1.179
+   ],
+   "p_gt1": 0.287
+  },
+  "additive_any": {
+   "hr_unit_median": 1.008,
+   "hr_unit_90": [
+    0.81,
+    1.358
+   ],
+   "p_gt1": 0.564
+  },
+  "porous_any": {
+   "hr_unit_median": 1.007,
+   "hr_unit_90": [
+    0.814,
+    1.333
+   ],
+   "p_gt1": 0.557
+  },
+  "special": {
+   "hr_unit_median": 0.673,
+   "hr_unit_90": [
+    0.491,
+    0.96
+   ],
+   "p_gt1": 0.018
+  },
+  "log_firm_exp": {
+   "hr_unit_median": 0.992,
+   "hr_unit_90": [
+    0.904,
+    1.028
+   ],
+   "p_gt1": 0.316
+  },
+  "log_pred_indeg": {
+   "hr_unit_median": 1.02,
+   "hr_unit_90": [
+    0.976,
+    1.15
+   ],
+   "p_gt1": 0.755
+  },
+  "log_n_di": {
+   "hr_unit_median": 1.044,
+   "hr_unit_90": [
+    0.998,
+    1.123
+   ],
+   "p_gt1": 0.917
+  },
+  "no_gudid": {
+   "hr_unit_median": 0.994,
+   "hr_unit_90": [
+    0.807,
+    1.144
+   ],
+   "p_gt1": 0.42
+  },
+  "log_co_recall": {
+   "hr_unit_median": 1.003,
+   "hr_unit_90": [
+    0.958,
+    1.094
+   ],
+   "p_gt1": 0.6
+  }
+ }
+}

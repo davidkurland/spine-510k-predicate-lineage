@@ -1,0 +1,200 @@
+{
+ "model": "lineage",
+ "outcome": "y_label",
+ "prior": "normal",
+ "split": "train",
+ "n_rows": 18954,
+ "events": 38,
+ "diagnostics": {
+  "max_rhat": 1.002613359155593,
+  "min_ess_bulk": 2374.895343145593,
+  "divergences": 0,
+  "pass": true
+ },
+ "hazard_ratios": {
+  "pred_recalled_before": {
+   "hr_unit_median": 1.143,
+   "hr_unit_90": [
+    0.584,
+    2.102
+   ],
+   "hr_per_sd_median": 1.055,
+   "p_harmful": 0.644
+  },
+  "pred_recalled_since": {
+   "hr_unit_median": 1.32,
+   "hr_unit_90": [
+    0.558,
+    2.741
+   ],
+   "hr_per_sd_median": 1.089,
+   "p_harmful": 0.715
+  },
+  "log_n_pred": {
+   "hr_unit_median": 0.835,
+   "hr_unit_90": [
+    0.516,
+    1.349
+   ],
+   "hr_per_sd_median": 0.88,
+   "p_harmful": 0.275
+  },
+  "log_pred_age": {
+   "hr_unit_median": 1.35,
+   "hr_unit_90": [
+    0.859,
+    2.118
+   ],
+   "hr_per_sd_median": 1.181,
+   "p_harmful": 0.863
+  },
+  "cross_strict": {
+   "hr_unit_median": 1.492,
+   "hr_unit_90": [
+    0.795,
+    2.9
+   ],
+   "hr_per_sd_median": 1.22,
+   "p_harmful": 0.843
+  },
+  "split_proxy": {
+   "hr_unit_median": 1.289,
+   "hr_unit_90": [
+    0.702,
+    2.407
+   ],
+   "hr_per_sd_median": 1.134,
+   "p_harmful": 0.754
+  },
+  "root_pma": {
+   "hr_unit_median": 1.9,
+   "hr_unit_90": [
+    0.931,
+    3.701
+   ],
+   "hr_per_sd_median": 1.337,
+   "p_harmful": 0.931
+  },
+  "clinical_any": {
+   "hr_unit_median": 0.101,
+   "hr_unit_90": [
+    0.002,
+    1.317
+   ],
+   "hr_per_sd_median": 0.713,
+   "p_harmful": 0.079
+  },
+  "additive_any": {
+   "hr_unit_median": 0.099,
+   "hr_unit_90": [
+    0.001,
+    1.736
+   ],
+   "hr_per_sd_median": 0.722,
+   "p_harmful": 0.105
+  },
+  "porous_any": {
+   "hr_unit_median": 0.596,
+   "hr_unit_90": [
+    0.075,
+    2.576
+   ],
+   "hr_per_sd_median": 0.909,
+   "p_harmful": 0.299
+  },
+  "special": {
+   "hr_unit_median": 0.708,
+   "hr_unit_90": [
+    0.362,
+    1.341
+   ],
+   "hr_per_sd_median": 0.845,
+   "p_harmful": 0.19
+  },
+  "log_firm_exp": {
+   "hr_unit_median": 0.672,
+   "hr_unit_90": [
+    0.522,
+    0.858
+   ],
+   "hr_per_sd_median": 0.583,
+   "p_harmful": 0.004
+  }
+ },
+ "sigma_company": [
+  0.428,
+  0.824,
+  1.429
+ ],
+ "test": {
+  "auc": 0.61,
+  "observed": 11,
+  "expected": 22.5,
+  "expected_90": [
+   10,
+   40
+  ],
+  "deciles": [
+   {
+    "dec": 0,
+    "expected": 0.19,
+    "observed": 0,
+    "n": 2076
+   },
+   {
+    "dec": 1,
+    "expected": 0.47,
+    "observed": 0,
+    "n": 2076
+   },
+   {
+    "dec": 2,
+    "expected": 0.73,
+    "observed": 1,
+    "n": 2075
+   },
+   {
+    "dec": 3,
+    "expected": 1.0,
+    "observed": 2,
+    "n": 2076
+   },
+   {
+    "dec": 4,
+    "expected": 1.32,
+    "observed": 1,
+    "n": 2076
+   },
+   {
+    "dec": 5,
+    "expected": 1.69,
+    "observed": 1,
+    "n": 2075
+   },
+   {
+    "dec": 6,
+    "expected": 2.15,
+    "observed": 3,
+    "n": 2076
+   },
+   {
+    "dec": 7,
+    "expected": 2.81,
+    "observed": 0,
+    "n": 2075
+   },
+   {
+    "dec": 8,
+    "expected": 4.01,
+    "observed": 0,
+    "n": 2076
+   },
+   {
+    "dec": 9,
+    "expected": 8.1,
+    "observed": 3,
+    "n": 2076
+   }
+  ]
+ }
+}

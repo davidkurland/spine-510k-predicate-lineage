@@ -1,0 +1,81 @@
+term,weight,direction
+synthes,0.9913279834763297,risk
+vectra,0.8372902924811386,risk
+fixed,0.824744953959295,risk
+solitaire,0.7681992704211353,risk
+dynesys,0.7617484758305312,risk
+spine indications,0.7341619827390318,risk
+zimmer spine,0.6878957865355942,risk
+instinct,0.6818955083351546,risk
+known device,0.6135526960522976,risk
+needed,0.6132299778078543,risk
+java,0.5927230360202983,risk
+instinct java,0.5918375409373062,risk
+stryker spine,0.5902456061780895,risk
+known,0.5729098241081915,risk
+polyaxial,0.5719443587540256,risk
+anterior plate,0.5645381230043043,risk
+sep,0.5523127284891448,risk
+stryker,0.5499655009583595,risk
+number known,0.5480448909647454,risk
+development solid,0.5473475389412357,risk
+used pedicle,0.5460889873793531,risk
+concurrence,0.5454184052654086,risk
+atlantis anterior,0.5341934566252408,risk
+grade titanium,0.533314665314693,risk
+corrects substantially,0.526902594729316,risk
+support index,0.5252465814778298,risk
+corrects,0.5240084996768894,risk
+lisa peterson,0.5201551818190688,risk
+hybrid,0.5195195985680824,risk
+plate,0.5179474622563393,risk
+index,0.5171582870406171,risk
+peterson,0.5121101886688809,risk
+replacement device,0.5106325993092542,risk
+lewandowski,0.5104117977322052,risk
+atlantis,0.4962744637391447,risk
+device synthes,0.4953428599062781,risk
+anterior spinal,0.4941683109726147,risk
+submission prepared,0.4915863663855719,risk
+blackstone,0.4879887057843014,risk
+spinal intervertebral,0.48332591316247364,risk
+corticocancellous,-0.9052015821651433,protective
+corticocancellous bone,-0.9032275908185998,protective
+cancellous,-0.8890246842047592,protective
+cancellous corticocancellous,-0.8738896083701783,protective
+primary predicate,-0.8637815847843967,protective
+comprised cancellous,-0.7432800928237897,protective
+additional predicate,-0.6065012197626293,protective
+tlif,-0.5675771790707516,protective
+supplemental fixation,-0.5471882425678086,protective
+lumbar interbody,-0.5396733752480135,protective
+mis,-0.5231818933377314,protective
+technology,-0.5183618253427381,protective
+allogenic,-0.5165600641455345,protective
+allogenic bone,-0.5156857466001795,protective
+bending,-0.5129182570723837,protective
+cervical interbody,-0.4972842826383535,protective
+patients adjunct,-0.4844546117056597,protective
+instruments,-0.4768538997825966,protective
+equivalent legally,-0.4759745853978381,protective
+graft comprised,-0.47483735402609356,protective
+predicate subject,-0.4736823519710936,protective
+open,-0.4728168399765013,protective
+plif,-0.47061965528719457,protective
+endotoxin,-0.4664303076358127,protective
+clinical testing,-0.4587682915544142,protective
+used supplemental,-0.4452703530854903,protective
+including,-0.44476688818064086,protective
+interbody,-0.4411776158506202,protective
+use cervical,-0.4350797801838338,protective
+worst,-0.4343075839844596,protective
+worst case,-0.4281037999145763,protective
+thoracolumbosacral,-0.4211968949219531,protective
+compared predicate,-0.41337278857669146,protective
+according astm,-0.41318965318909157,protective
+purpose submission,-0.41204571143254437,protective
+predicates,-0.4098006418951482,protective
+according,-0.40950425647225824,protective
+adjunct fusion,-0.4091529297090403,protective
+purpose,-0.4086733084587701,protective
+case,-0.40670065854817233,protective

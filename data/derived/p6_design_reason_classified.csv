@@ -1,0 +1,83 @@
+product_res_number,root_cause,true_cause,fda_design_agrees,confidence,rationale
+Z-0982-2015,Component design/selection,design,yes,medium,Drill shaft outer diameter oversized causing interference fit; dimensional specification mismatch between mating parts.
+Z-0034-2012,Component design/selection,design,yes,high,"Torque output was speed-dependent, an inherent mechanism design flaw rather than a manufacturing defect."
+Z-1089-2014,Component design/selection,unclear,no,low,"Bare statement that locking mechanism may fracture, no explanation of cause given."
+Z-1042-2011,Component design/selection,manufacturing,no,high,Explicitly described as an incorrectly manufactured drill tube causing wrong screw placement.
+Z-0124-2017,Component design/selection,unclear,no,low,States trial or rasp may detach and lodge in disc space without explaining why.
+Z-2274-2012,Component design/selection,unclear,no,low,Bare complaint of screwdriver tip breaking with no stated mechanism or manufacturing detail.
+Z-0715-2011,Component design/selection,design,yes,low,Vague hardware control unit malfunction described generically as losing tracking or stopping.
+Z-2925-2020,Component design/selection,design,yes,medium,"Holding force degrades after prolonged non-use, an inherent mechanical design characteristic."
+Z-0040-2018,Component design/selection,design,yes,medium,"Screwdriver tip broke under an atypical but foreseeable technique, suggesting insufficient design robustness."
+Z-0978-2015,Component design/selection,design,yes,medium,Sleeve inner diameter undersized causing interference fit; dimensional specification mismatch between parts.
+Z-0797-2016,Component design/selection,design,yes,medium,"Torque-limiting mechanism output drops after sterilization, suggesting inadequate design tolerance for that process."
+Z-1611-2009,Device Design,design,yes,high,"Internal testing showed material deformation under high force, indicating inadequate strength design."
+Z-0659-2013,Device Design,labeling,no,medium,"Correction was revised technique instructions rather than a device change, suggesting a labeling fix."
+Z-0941-2017,Device Design,design,yes,high,Explicit geometric angle tolerance issue causes device separation from inserter during implantation.
+Z-0075-2011,Device Design,unclear,no,low,Bare statement of tip fracture during use without any explanation of cause.
+Z-1421-2013,Device Design,design,yes,high,"Explicitly attributed to tolerancing between flange and screw head, a specification design issue."
+Z-0553-2014,Device Design,design,yes,medium,Geometric mismatch between inserter and screw hex interface indicates a specification design issue.
+Z-0986-2009,Device Design,design,yes,medium,Specific mechanism failure described under a defined locking scenario indicates a design issue.
+Z-2722-2011,Device Design,design,yes,medium,Hex tip rounding from repeated use suggests inadequate material hardness or design choice.
+Z-0609-2019,Device Design,design,yes,medium,"Locking pin mechanism inadequate, allowing carousel plate to dislodge and move unexpectedly."
+Z-1881-2016,Device Design,design,yes,high,Specific mechanism interaction described causing driver disengagement indicates an inherent design issue.
+Z-3163-2024,Device Design,design,yes,medium,Interfacing or mating issue between implant trial and inserter suggests a design incompatibility.
+Z-1488-2025,Device Design,unclear,no,low,"Bare statement that a button may separate from the inserter, no cause given."
+Z-2059-2015,Device Design,manufacturing,no,medium,Single lot and catalog number cited; incorrect thread form suggests a lot-specific production deviation.
+Z-2029-2010,Device Design,manufacturing,no,medium,Explicitly cites incorrect assembly of the power plug as a cause of the fault.
+Z-1701-2015,Device Design,design,yes,medium,Spikes bending or breaking during normal insertion and extraction suggests inadequate strength design.
+Z-0932-2012,Device Design,manufacturing,no,medium,"Explicitly states affected lots were not manufactured correctly, reducing durability and causing breakage."
+Z-3162-2011,Device Design,design,yes,medium,"Mechanism jams or reverses direction predictably at torque limit, indicating a design flaw."
+Z-0357-2014,Device Design,sterility_packaging,no,medium,Tray bracketing geometry prevents adequate steam penetration into the cannulated handle during sterilization.
+Z-0896-2013,Device Design,design,yes,medium,Set screw cracking during expected final tightening suggests inadequate design strength for that load.
+Z-1616-2016,Device Design,manufacturing,no,medium,"Torque-limiting handle setting was not appropriately configured, suggesting a calibration or process deviation."
+Z-0160-2018,Device Design,design,yes,medium,Force feedback sensor failure causing unintended arm movement suggests inadequate safety design or component choice.
+Z-0220-2015,Device Design,design,yes,medium,"Set screw retention within plate assembly inadequate, allowing the component to dislodge."
+Z-1926-2013,Device Design,design,yes,high,"Detailed mechanism shows retention features inadequate, letting collar and sleeve slide off inserter."
+Z-0100-2018,Device Design,design,yes,low,"Cable disconnection caused sensor failure, suggesting inadequate connector or cable retention design."
+Z-1234-2020,Device Design,design,yes,high,Explicit incompatibility between two components indicates a specification or interface design error.
+Z-0552-2019,Device Design,software,yes,high,Explicit software display error in cranial navigation software gave incorrect biopsy depth information.
+Z-1796-2009,Device Design,design,yes,low,Cover plate detachment reported in patients with poor bone quality suggests inadequate design margin.
+Z-0096-2018,Device Design,unclear,no,low,Bare statement of connector breakage in force sensor with no explanation of cause.
+Z-2616-2014,Device Design,design,yes,medium,"Rod holder locking mechanism fails to secure the spinal rod, a functional design defect."
+Z-0594-2013,Device Design,design,yes,medium,"Implant breaks under lateral force applied during normal insertion, suggesting inadequate material or design strength."
+Z-1676-2012,Device Design,design,yes,medium,Repeated bending and shearing failures across multiple complaints during normal use indicate a design issue.
+Z-1784-2008,Device Design,design,yes,medium,Fatigue failure at a weld joint after years of repeated use suggests inadequate design durability.
+Z-0983-2015,Device Design,design,yes,medium,Sleeve inner diameter undersized causing interference fit; dimensional specification mismatch between mating parts.
+Z-0359-2014,Device Design,design,yes,medium,Screw head separating from shaft suggests inadequate joint strength in the screw design.
+Z-0008-2012,Device Design,unclear,no,low,Only two isolated reports of tip breakage during surgery with no stated cause.
+Z-0909-2015,Device Design,design,yes,medium,"Fracture attributed to rod positioning within the screw head geometry, a design interaction issue."
+Z-1958-2009,Device Design,design,yes,high,Firm explicitly calls this a design flaw for not preventing screw over-angulation.
+Z-1989-2015,Device Design,design,yes,high,Explicit angulation threshold and interference specification issue described between screw and plate.
+Z-0418-2023,Device Design,unclear,no,low,Weld separation reported without detail distinguishing a design or manufacturing quality cause.
+Z-0004-2008,Device Design,unclear,no,low,Bare statement that instrument tip broke during procedure with no further detail.
+Z-1933-2013,Device Design,unclear,no,low,Functional complaint about difficulty removing screws from caddy with no stated cause.
+Z-1007-2024,Device Design,sterility_packaging,no,high,"Internal gap impairs cleaning before sterilization, directly implicating sterile processing effectiveness."
+Z-2273-2012,Device Design,design,yes,medium,"Alignment tool tip does not properly fit the screw's hexalobe interface, a design mismatch."
+Z-0891-2017,Device Design,unclear,no,low,Bare complaint of awl tip breaking after impaction with no further explanation.
+Z-2330-2020,Device Design,design,yes,medium,"Table attachment mechanism inadequate, allowing the surgical system to unexpectedly detach."
+Z-2778-2020,Device Design,design,yes,medium,High rate of thread galling suggests inadequate material selection for the threaded interface.
+Z-0074-2008,Device Design,design,yes,medium,"Component may detach under extreme but foreseeable rod manipulation, indicating inadequate retention design."
+Z-1957-2013,Device Design,unclear,no,low,Bare statement that driver nipple broke off during screw insertion with no cause.
+Z-0698-2024,Device Design,design,yes,medium,"Cross-pin geometry causes fit problems with tap cap, a dimensional tolerance design issue."
+Z-2501-2020,Device Design,unclear,no,low,Bare statement of device fracturing during insertion with no further explanation.
+Z-1980-2012,Device Design,design,yes,medium,Rod holder tip cracking during expected surgical manipulation suggests inadequate design strength.
+Z-2060-2008,Device Design,design,yes,high,Internal engineering testing identified a design-related screw shank displacement with the conical seat.
+Z-0707-2020,Device Design,design,yes,medium,"Adapter rotates under certain circumstances despite secure connections, indicating inadequate locking design."
+Z-0716-06,Device Design,unclear,no,low,Bare statement of post-operative screw disengagement with no cause described.
+Z-2868-2017,Process design,design,yes,medium,"Connector locks up mechanically during tightening, suggesting a mechanism or geometry design issue."
+Z-1674-2015,Process design,design,yes,medium,"Device fails to mate with its counterpart as intended, indicating a specification mismatch."
+Z-0952-2015,Process design,design,yes,high,"Oversized retaining tabs prevent proper mating with the set screw, a dimensional design issue."
+Z-1758-2024,Process design,design,yes,medium,"Setscrew ends up askew despite correct torque, suggesting inadequate tolerance in the driver interface."
+Z-0161-2018,Software Design Change,software,yes,high,Explicit software correction addressing reactivation of the cooperative endoscopy mode.
+Z-3117-2017,Software design,software,yes,medium,System freeze in a specific operating mode is consistent with a software or firmware fault.
+Z-0177-2018,Software design,software,yes,high,Explicit software update issued to resolve bugs in the ROSA Spine software.
+Z-0167-2018,Software design,software,yes,high,Explicit communication errors described between system software modules and the robot controller.
+Z-0178-2018,Software design,software,yes,medium,Module issue found during internal testing is consistent with a software-controlled optional feature.
+Z-0383-2022,Software design,software,yes,high,Explicit software synchronization fault in the cranial biopsy depth gauge display.
+Z-2781-2011,Software design,software,yes,high,Explicit software fault allowing incorrect patient data to be displayed.
+Z-1469-2014,Software design,software,yes,high,Explicit fault in the navigation software's fluoroscopic registration matching function.
+Z-1029-2022,Software design,software,yes,high,Explicit software bug tied to a Daylight Savings Time date change causing system errors.
+Z-1666-2023,Software design,software,yes,high,Explicit software anomaly desynchronizes the navigation distance-to-target display during procedures.
+Z-0115-2018,Software design,software,yes,high,Explicit software fault causing unintended change in commanded tool orientation.
+Z-1052-2023,Software design,software,yes,medium,Incorrect security key blocking remote monitoring reflects a software or configuration fault.
+Z-0544-2014,Software design (manufacturing process),manufacturing,no,high,Wrong-sized 9mm screw assembled into an 8mm tulip head instead of the correct part.

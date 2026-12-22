@@ -1,0 +1,55 @@
+pma_number,trade_name,generic_name,applicant,product_code,date_received,decision_date,decision_code,expedited_review_flag,n_supplements,n_panel_track,last_supplement_date
+P790002,Biomet(R) EBI BONE Healing System,"Stimulator, bone growth, non-invasive","Ahp Eos Buyer, Inc.",LOF,1979-01-15,1979-11-06,APRL,N,35.0,0.0,2023-10-26
+P790005,OsteoGenTM Implantable Bone Growth Stimulators,"Stimulator, invasive bone growth","Ahp Eos Buyer, Inc.",LOE,1979-01-31,1980-01-25,APPR,N,58.0,0.0,2022-11-23
+P800040,"CORDIS PROGRAMMABLE NEURAL STIMULATOR MODELS 900A,","Stimulator, spinal-cord, totally implanted for pain relief",Cordis Corp.,LGW,1980-07-07,1981-04-14,APWD,N,9.0,0.0,1988-03-22
+P840001,ITREL(R) TOTALLY IMPLANTABLE SPINAL CORD STIM. SYS,"Stimulator, spinal-cord, totally implanted for pain relief",Medtronic Neuromodulation,LGW,1984-01-13,1984-11-30,APPR,N,610.0,1.0,2026-08-21
+P850022,Biomet® OrthoPak® Non-invasive Bone Growth Stimulator System; Biomet® SpinalPak® Non-invasive Spine Fusion Stimulator Sy,"Stimulator, bone growth, non-invasive","Ahp Eos Buyer, Inc.",LOF,1985-04-11,1986-02-18,APRL,N,31.0,1.0,2024-02-29
+P850007,PHYSIO-STIM(TM) I & II MODEL 6000 & 7000,"Stimulator, bone growth, non-invasive","Orthofix, Inc.",LOF,1985-02-12,1986-02-21,APRL,N,43.0,1.0,2022-06-14
+P850035,SpF® Implantable Spinal Fusion Stimulator,"Stimulator, invasive bone growth","Ahp Eos Buyer, Inc.",LOE,1985-05-31,1987-04-30,APPR,N,51.0,0.0,2024-09-20
+P910066,ORTHOLOGIC (TM)1000 BONE GROWTH STIMULATOR,"Stimulator, bone growth, non-invasive","Djo, LLC",LOF,1991-11-18,1994-03-04,APRL,N,26.0,1.0,2020-01-23
+P900009,SONIC ACCELERATED FRACTURE HEALING SYSTEM MODEL 2A,"Stimulator, bone growth, non-invasive","Bioventus, LLC",LOF,1990-02-01,1994-10-05,APRL,N,9.0,0.0,2026-03-06
+P950002,BAK INTERBODY FUSION SYSTEM,"Intervertebral fusion device with bone graft, lumbar","Zimmer Spine, Inc.",MAX,1995-01-17,1996-09-20,APRL,Y,13.0,0.0,2004-07-01
+P950019,RAY THREADED FUSION CAGE (TFC)(TM) WITH INSTRUMENTATION,"Intervertebral fusion device with bone graft, lumbar",Stryker Spine,MAX,1995-06-14,1996-10-29,APRL,Y,16.0,1.0,2004-03-25
+P960025,BRANTIGEN I/F CAGE(R) USED WITH VSP(R) SPINE PLATES AND PEDICLE SCREWS,"Intervertebral fusion device with bone graft, lumbar","Depuy Spine, Inc.",MAX,1996-07-25,1999-02-02,APRL,Y,0.0,0.0,
+P970015,INTER FIX THREADED FUSION DEVICE,"Intervertebral fusion device with bone graft, lumbar",Sofamor Danek,MAX,1997-03-25,1999-05-14,APRL,N,13.0,0.0,2005-07-27
+P980048,BAK/CERVICAL (BAK/C) INTERBODY FUSION SYSTEM,"Intervertebral fusion device with bone graft, lumbar",Sulzer Spine-Tech,MAX,1998-12-15,2001-04-20,APRL,Y,3.0,0.0,2004-10-06
+P010032,GENESIS AND EON FAMILY NEUROSTIMULATION (IPG) SYSTEMS,"Stimulator, spinal-cord, totally implanted for pain relief",ABBOTT MEDICAL,LGW,2001-05-29,2001-11-21,APPR,N,242.0,2.0,2026-09-11
+P000028,AFFINITY (TM) CAGE SYSTEM,"Intervertebral fusion device with bone graft, lumbar","Medtronic Sofamor Danek USA, Inc.",MAX,2000-07-11,2002-06-13,APRL,Y,7.0,0.0,2006-07-25
+P000058,INFUSE BONE GRAFT/LT-CAGE LUMBAR TAPERED FUSION DEVICE,"Filler, recombinant human bone morphogenetic protein, collagen scaffold with metal prosthesis, osteoinduction","Medtronic Sofamor Danek USA, Inc.",NEK,2000-12-22,2002-07-02,APPR,Y,90.0,1.0,2026-08-26
+P030017,PRECISION SPINAL CORD STIMULATION(SCS) SYSTEM,"Stimulator, spinal-cord, totally implanted for pain relief",Boston Scientific Corp,LGW,2003-05-14,2004-04-27,APPR,N,358.0,3.0,2026-09-09
+P000054,INFUSE BONE GRAFT,"Filler, recombinant human bone morphogenetic protein, collagen scaffold, osteoinduction","Medtronic Sofamor Danek USA, Inc.",MPW,2000-12-20,2004-04-30,APPR,N,72.0,0.0,2026-08-26
+P040006,CHARITE ARTIFICIAL DISC,"Prosthesis, intervertebral disc","Depuy Spine, Inc.",MJO,2004-02-13,2004-10-26,APWD,Y,5.0,0.0,2011-02-08
+P030034,CERVICAL-STIM MODEL 505L CERVICAL FUSION SYSTEM,"Stimulator, bone growth, non-invasive","Orthofix, Inc.",LOF,2003-08-22,2004-12-23,APRL,N,16.0,0.0,2022-06-14
+P040001,X STOP INTERSPINOUS PROCESS DECOMPRESSION SYSTEM,"Prosthesis, spinous process spacer/plate","Medtronic Sofamor Danek, Inc.",NQO,2004-01-06,2005-11-21,APWD,Y,19.0,0.0,2014-12-12
+P050010,PRODISC -L TOTAL DISC REPLACEMENT DEVICE,"Prosthesis, intervertebral disc","Centinel Spine, LLC",MJO,2005-03-15,2006-08-14,APPR,N,25.0,1.0,2025-09-02
+P060018,PRESTIGE CERVICAL DISC SYSTEM,"Prosthesis, intervertebral disc","Medtronic Sofamor Danek, Inc.",MJO,2006-05-19,2007-07-16,APWD,Y,5.0,0.0,2016-08-11
+P070001,PRODISC TM-C TOTAL DISC REPLACEMENT,"Prosthesis, intervertebral disc","Centinel Spine, LLC",MJO,2007-01-03,2007-12-17,APPR,N,27.0,1.0,2026-09-09
+P060023,BRYAN CERVICAL DISC PROSTHESIS,"Prosthesis, intervertebral disc",Companion Spine France Sas,MJO,2006-06-29,2009-05-12,APPR,N,7.0,0.0,2020-03-18
+P100003,SECURE-C ARTIFICIAL CERVICAL DISC,"Prosthesis, intervertebral disc","Globus Medical, Inc.",MJO,2010-01-29,2012-09-28,APPR,N,8.0,0.0,2023-06-12
+P110008,COFLEX® INTERLAMINAR TECHNOLOGY,"Prosthesis, spinous process spacer/plate",Companion Spine France,NQO,2011-03-03,2012-10-17,APPR,N,14.0,0.0,2026-05-22
+P100012,NUVASIVE PCM CERVICAL DISC SYSTEM,"Prosthesis, intervertebral disc","Nuvasive, Inc.",MJO,2010-04-01,2012-10-26,APWD,N,7.0,0.0,2019-04-03
+P110002,MOBI-C CERVICAL DISC PROSTHESIS (ONE-LEVEL INDICATION),"Prosthesis, intervertebral disc","Highridge Medical, LLC",MJO,2011-01-14,2013-08-07,APPR,N,33.0,0.0,2026-03-23
+P110009,MOBI-C CERVICAL DISC PROSTHESIS (TWO-LEVEL INDICATION),"Prosthesis, intervertebral disc","Highridge Medical, LLC",MJO,2011-03-11,2013-08-23,APPR,N,33.0,0.0,2026-03-23
+P090029,PRESTIGE LP CERVICAL DISC,"Prosthesis, intervertebral disc","Medtronic Sofamor Danek USA, Inc.",MJO,2009-12-22,2014-07-24,APPR,N,20.0,1.0,2024-08-09
+P130022,NEVRO SENZA SPINAL CORD STIMULATION (SCS) SYSTEM,"Stimulator, spinal-cord, totally implanted for pain relief",Nevro Corporation,LGW,2013-10-02,2015-05-08,APPR,N,63.0,2.0,2026-08-18
+P140004,SUPERION INTERSPINOUS SPACER,"Prosthesis, spinous process spacer/plate",Boston Scientific Neuromodulation,NQO,2014-03-31,2015-05-20,APPR,N,33.0,0.0,2024-11-07
+P120024,ACTIVL ARTIFICIAL DISC,"Prosthesis, intervertebral disc","Highridge Medical, LLC",MJO,2012-12-18,2015-06-11,APPR,N,12.0,0.0,2026-01-29
+P100006,AUGMENT BONE GRAFT,"Filler, bone void, synthetic peptide","Biomimetic Therapeutics, LLC",NOX,2010-02-04,2015-09-01,APPR,N,12.0,1.0,2022-06-13
+P140019,I-FACTOR PEPTIDE ENHANCED BONE GRAFT,"Filler, bone void, synthetic peptide","Cerapedics, LLC",NOX,2014-08-27,2015-11-03,APPR,N,13.0,0.0,2026-04-07
+P130028,ALGOVITA SPINAL CORD STIMULATION SYSTEM,"Stimulator, spinal-cord, totally implanted for pain relief",Nuvectra Corporation,LGW,2013-12-16,2015-11-20,APPR,N,30.0,0.0,2020-05-05
+P170036,M6-C Artificial Cervical Disc,"Prosthesis, intervertebral disc","Spinal Kinetics, LLC",MJO,2017-10-31,2019-02-06,APPR,N,16.0,0.0,2024-08-19
+P160050,BARRICAID ANULAR CLOSURE DEVICE (ACD),Reherniation reduction device,Intrinsic Therapeutics,QES,2016-11-10,2019-02-08,APPR,N,11.0,0.0,2026-03-24
+P190021,ReActiv8 Implantable Neurostimulation System,"Stimulator, neuromuscular, lower back muscles, totally implanted for pain relief",Mainstay Medical Limited,QLK,2019-08-29,2020-06-16,APPR,N,7.0,0.0,2025-06-20
+P200022,Simplify® Cervical Artificial Disc,"Prosthesis, intervertebral disc","Globus Medical, Inc.",MJO,2020-03-25,2020-09-18,APPR,N,17.0,1.0,2025-06-05
+P190030,ActaStim-S Spine Fusion Stimulator,"Stimulator, bone growth, non-invasive","Theragen, Inc.",LOF,2019-11-18,2020-12-09,APRL,N,4.0,0.0,2026-05-13
+P190002,Saluda Medical Evoke SCS System,"Stimulator, spinal-cord, totally implanted for pain relief","Saluda Medical Pty, Ltd.",LGW,2019-01-22,2022-02-28,APPR,N,42.0,1.0,2026-06-29
+P210035,AccelStimTM Bone Growth Stimulator,"Stimulator, bone growth, non-invasive","Orthofix US, LLC",LOF,2021-10-13,2022-05-03,APRL,N,2.0,0.0,2025-03-21
+P210037,"Prospera Spinal Cord Stimulation (SCS) System, Resilience Percutaneous Lead, HomeStream Remote Management","Stimulator, spinal-cord, totally implanted for pain relief","Biotronik Nro, Inc.",LGW,2021-12-02,2023-03-31,APPR,N,14.0,0.0,2026-06-05
+P220002,TOPS System,"Prosthesis, posterior spinal elements","Premia Spine, Ltd.",QWK,2022-02-16,2023-06-15,APPR,N,11.0,0.0,2026-09-09
+P230025,Xstim Spine Fusion Stimulator,"Stimulator, bone growth, non-invasive","Xstim, Inc.",LOF,2023-08-15,2024-02-09,APPR,N,1.0,0.0,2024-11-12
+P210016,ManaFuse,"Stimulator, bone growth, non-invasive",Enovis,LOF,2021-04-26,2025-01-17,APRL,N,0.0,0.0,
+P240001,PearlMatrix Bone Graft,"Filler, bone void, synthetic peptide","Cerapedics, Inc.",NOX,2024-01-02,2025-06-18,APPR,N,2.0,0.0,2026-04-07
+P240043,DIAM­ Spinal Stabilization System,"Prosthesis, spinous process spacer/plate",Companion Spine France Sas,NQO,2024-12-06,2025-12-10,APPR,N,1.0,0.0,2026-04-01
+P220031,LimiFlex Dynamic Sagittal Tether,"Prosthesis, spinous process tension band implant","Empirical Spine, Inc.",SGK,2022-12-19,2026-02-12,APPR,N,1.0,0.0,2026-04-08
+P250028,Synergy Disc,"Prosthesis, intervertebral disc","Synergy Spine Solutions, Inc.",MJO,2025-07-31,2026-02-26,APPR,N,2.0,0.0,2026-07-06
+P250042,BAGUERA®C Cervical Disc Prosthesis,"Prosthesis, intervertebral disc","Spineart USA, Inc.",MJO,2025-10-31,2026-08-10,APPR,N,1.0,0.0,2026-08-27

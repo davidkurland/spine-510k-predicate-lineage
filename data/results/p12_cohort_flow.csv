@@ -1,0 +1,11 @@
+step,n,excluded
+"Spine 510(k) clearances on the list, 1990-2026",4708,
+Summary available online,4517,191 had no summary online
+Summary names at least one predicate (lineage atlas),4281,236 named no predicate we could identify
+"Decided January 1, 2005 to August 24, 2025 (hazard cohort)",3673,"463 decided before 2005, when recall records are incomplete; 145 decided after August 24, 2025, with under 1 year of follow-up"
+Hazard cohort: device-years of follow-up,37866,
+Hazard cohort: first recalls,289,
+"Decided 2005-2021 (screens at clearance, five years of follow-up)",3117,556 decided after 2021
+Still unrecalled at year 5 (landmark analysis),2850,823 recalled or followed for under 5 years
+With a calendar year after clearance in 2019-2025 (MAUDE model),3602,71 with no full calendar year after clearance in 2019-2025
+With follow-up from 2015 (hazard model with the maker's record and complaints),3541,132 recalled before 2015

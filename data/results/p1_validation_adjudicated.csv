@@ -1,0 +1,27 @@
+k_number,number,side,our_role,reader_role,verdict
+K001255,K993810,ours_only,own_prior,,"inferred link, plausible at family level (name or own prior)"
+K013829,K003928,ours_only,own_prior,,"inferred link, plausible at family level (name or own prior)"
+K014090,K010535,ours_only,predicate,,"inferred link, plausible at family level (name or own prior)"
+K020155,K001532,ours_only,own_prior,,"inferred link, plausible at family level (name or own prior)"
+K030866,K000742,ours_only,own_prior,,"inferred link, plausible at family level (name or own prior)"
+K030866,K945700,reader_only,,history,our miss (formerly-known-as prior clearance)
+K040583,K040072,ours_only,own_prior,,"inferred link, plausible at family level (name or own prior)"
+K060442,K920390,ours_only,predicate,,"inferred link, plausible at family level (name or own prior)"
+K060442,K051531,ours_only,predicate,,"inferred link, plausible at family level (name or own prior)"
+K061576,K052641,ours_only,own_prior,,"inferred link, plausible at family level (name or own prior)"
+K103049,K010720,reader_only,,predicate,"our miss (OCR ""K(010720"")"
+K113149,K100952,reader_only,,predicate,our miss (number printed without K)
+K113149,K082572,reader_only,,predicate,our miss (number printed without K)
+K122592,K052566,reader_only,,history,reader over-inclusion (compatible component)
+K122592,K060634,reader_only,,history,reader over-inclusion (compatible component)
+K122592,K062505,reader_only,,history,reader over-inclusion (compatible component)
+K122592,K031985,reader_only,,history,reader over-inclusion (compatible component)
+K122592,K052247,reader_only,,history,reader over-inclusion (compatible component)
+K141494,K140276,ours_only,predicate,,debatable (indications identical to own earlier clearance)
+K162194,K132012,reader_only,,additional,"our miss (comparison table, no cue nearby)"
+K170347,K113164,ours_only,predicate,,debatable (possible typo for K113174)
+K191012,K022074,reader_only,,history,reader over-inclusion (compatible component)
+K222004,K191581,ours_only,predicate,,debatable (reference predicate in table)
+K930657,K850039,ours_only,predicate,,"inferred link, plausible at family level (name or own prior)"
+K964304,K950596,ours_only,predicate,,"inferred link, plausible at family level (name or own prior)"
+K964304,K932029,ours_only,predicate,,"inferred link, plausible at family level (name or own prior)"

@@ -1,0 +1,67 @@
+product_res_number,true_cause,patient_impact,confidence,rationale
+Z-0937-2026,labeling,administrative,high,Technique guide misstates which toolcards fit the navigation instruments; documentation error only.
+Z-1638-2022,manufacturing,implant_failure,medium,Wrong screw may be packed in sterile implant package; wrong component implanted.
+Z-1410-2021,design,surgical_hazard,high,"Inserter and shaft interfere, so implant may drop or screws misalign in cervical spine."
+Z-0941-2017,design,implant_failure,high,"Cage end can separate at steep insertion angle, preventing expansion."
+Z-0705-2013,design,implant_failure,high,Large long polyaxial screws may separate shank from head under high torque.
+Z-2881-2018,manufacturing,implant_failure,medium,Rods labeled longer than actual length; wrong-length rod could be implanted.
+Z-0225-2015,manufacturing,surgical_hazard,medium,Handle marking placed on wrong side may cause incorrect cage insertion.
+Z-0508-2009,manufacturing,implant_failure,high,Two lots mixed in production and laser marked with wrong part numbers and sizes.
+Z-1350-2018,manufacturing,administrative,medium,Etched size wrong while box size correct; marking error with limited direct harm.
+Z-1572-2022,labeling,administrative,high,Screw type on traceability patient label wrong; other labels correct.
+Z-0086-2022,labeling,administrative,medium,Implant engraving may disagree with pouch label; identification discrepancy.
+Z-0896-2026,labeling,administrative,high,Labeling claims inconsistently present across spacer system documents.
+Z-1975-2021,labeling,administrative,medium,External labels list wrong rod size after packaging mix-up.
+Z-0921-2013,manufacturing,sterility,high,Manufacturing residue on cervical screws risks infection and inflammatory response.
+Z-0622-2016,manufacturing,surgical_hazard,medium,Screws made incorrectly so driver cannot fully engage the drive feature.
+Z-0246-2023,design,surgical_hazard,medium,Adapter may not stay locked in handle; instrument function fault delaying surgery.
+Z-2363-2023,manufacturing,surgical_hazard,medium,Wrong laser marking on navigated tap; instrument identification error.
+Z-1737-2013,design,implant_failure,high,"Rods failed fatigue standard in dynamic compression testing, so may break in patient."
+Z-0370-2010,design,surgical_hazard,medium,"Spacer cutter may jam intraoperatively, delaying surgery."
+Z-2292-2013,design,implant_failure,high,Screws exiting through cage per complaints indicate a fixation geometry problem.
+Z-1418-2013,labeling,administrative,high,Directions for use not supplied with loaner bins to every surgeon.
+Z-1447-2022,design,implant_failure,high,"Cross connectors lack clamping force, may slip and shed abrasion particles."
+Z-0883-2017,sterility_packaging,sterility,high,Rod package seals have channels or voids compromising the sterile barrier.
+Z-1823-2020,manufacturing,implant_failure,high,Screw-hole dimensions out of range versus drawings; risk of screw pullout.
+Z-1886-2009,design,surgical_hazard,medium,Hex socket breaks under high stress during final tightening.
+Z-0605-2019,design,implant_failure,medium,"Cage fractures reported, prompting technique update to caution against misuse."
+Z-0417-2022,manufacturing,surgical_hazard,high,Weld separation on tracker may cause navigation inaccuracy and tissue injury.
+Z-0040-2018,design,surgical_hazard,medium,Screwdriver shaft tip broke under unanticipated technique; fragment risk in cervical surgery.
+Z-0896-2013,design,implant_failure,medium,Set screw in connector may crack at final tightening per complaints.
+Z-1052-2023,software,surgical_hazard,high,Wrong security key blocked remote monitoring connection during surgery.
+Z-1479-2008,design,implant_failure,high,Polyaxial head may dissociate from shaft; drivers also bend and jam.
+Z-1989-2015,design,implant_failure,high,Insufficient screw-plate interference lets screw advance through plate at angulation.
+Z-1693-2020,manufacturing,surgical_hazard,high,"Tracker incorrectly assembled, which could degrade navigation accuracy."
+Z-1038-2026,design,surgical_hazard,medium,"Rotation handle unthreads from shaft on complaints, preventing implant rotation."
+Z-2258-2013,manufacturing,administrative,medium,Laser marking may show Medium for a Small implant; marking error.
+Z-1941-2020,manufacturing,implant_failure,high,Screw measured shorter than labeled length; nonconforming product.
+Z-2786-2016,design,implant_failure,high,Expandable cages lose height after surgery at a small but rising rate.
+Z-1819-2013,manufacturing,implant_failure,high,Lot of screws five millimeters shorter than marked and specified.
+Z-0827-2017,labeling,administrative,high,Patient label mismatched with primary label on boxes in inventory.
+Z-0931-2009,design,surgical_hazard,medium,Driver tip may break and lodge in screw head during surgery.
+Z-1017-2009,manufacturing,implant_failure,high,"Connector thinner than specification, which could cause breakage in the patient."
+Z-2160-2019,manufacturing,implant_failure,high,Screws made with swapped lengths in two lots versus required dimension.
+Z-1415-2013,labeling,administrative,high,Directions for use not supplied with loaner bins to every surgeon.
+Z-0852-2016,design,surgical_hazard,medium,"Tubing set interferes with inserter attachment points, affecting cage expansion during surgery."
+Z-2744-2015,labeling,administrative,medium,Part number mislabeled on part of a lot; identification error.
+Z-0907-2015,labeling,administrative,high,Brochure claims about coating are unsubstantiated or misleading.
+Z-1218-2021,design,implant_failure,high,"Plate locking mechanism can disassociate, requiring revision."
+Z-1881-2016,design,surgical_hazard,medium,Set screw driver may disengage from torque handle when counter torque wrench contacts.
+Z-0886-2017,design,implant_failure,medium,"Plate and screw mating feature gives too little interference, risking screw backout."
+Z-0782-2013,design,surgical_hazard,medium,"Drill stop may slip on bit, with a low reported incidence of adverse events."
+Z-1821-2026,manufacturing,implant_failure,medium,Burr on finished cervical plate indicates a finishing quality defect in an implant.
+Z-0624-2014,manufacturing,surgical_hazard,medium,Bone probes made and marked to wrong specifications.
+Z-1421-2013,design,implant_failure,high,"Tolerancing lets set screw flange interfere, so construct may not lock rigidly."
+Z-0478-2026,unclear,implant_failure,low,Polyaxial screws fail performance standards; cause not stated.
+Z-1475-2011,labeling,administrative,high,Instructions for use wrongly describe stand-alone indication.
+Z-1422-2008,design,implant_failure,high,"Cable component of dynamic stabilization device shears, a design failure in the patient."
+Z-0938-2014,design,surgical_hazard,medium,"Driver shaft may break in use, prolonging surgery slightly with no injury."
+Z-1565-2014,design,surgical_hazard,high,"Inserter impact cap or pin can break, sending fragments into the sterile field."
+Z-0546-2020,labeling,administrative,high,Inner blister label does not match outer box label.
+Z-1593-2008,design,surgical_hazard,high,"Driver components disassemble during surgery, dropping closure top into the wound."
+Z-1674-2015,unclear,implant_failure,low,Offset lock nut does not mate as intended; no cause stated.
+Z-0008-2012,design,surgical_hazard,medium,Driver tips broke during surgery in two reports.
+Z-2071-2015,manufacturing,surgical_hazard,medium,Drill guides shipped before final inspection was completed; process deviation.
+Z-0239-2013,labeling,administrative,high,Patient labels differ from product labels in reference and lot numbers.
+Z-1706-2012,design,surgical_hazard,medium,Welded handle separates from shaft during surgery per four reports.
+Z-0413-2013,design,surgical_hazard,medium,Final torque driver prematurely breaks in use.

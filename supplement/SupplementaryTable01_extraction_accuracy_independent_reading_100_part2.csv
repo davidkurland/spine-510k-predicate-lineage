@@ -1,0 +1,5 @@
+Reader,Definition,Files,Our links,Reader links,Agree,Precision,Recall,Files identical
+G.K.,Strict,40,121,112,112,92.6%,100.0%,33
+G.K.,Lineage,40,122,114,113,92.6%,99.1%,32
+N.B.,Strict,40,121,105,105,86.8%,100.0%,30
+N.B.,Lineage,40,122,109,108,88.5%,99.1%,29

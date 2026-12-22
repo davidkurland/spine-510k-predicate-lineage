@@ -1,0 +1,28 @@
+pair,measure,records,agree,agree_pct,kappa,kappa_lo,kappa_hi,a_yes,a_pct,b_yes,b_pct,both_yes,a_only,b_only,neither
+DBK vs first model reading,"confirmed design (design or software, high or medium confidence)",110,80,72.7,0.27,0.06,0.45,85.0,77.3,81.0,73.6,68.0,17.0,13.0,12.0
+DBK vs first model reading,"design or software, any confidence",110,83,75.5,0.22,0.01,0.45,91.0,82.7,86.0,78.2,75.0,16.0,11.0,8.0
+DBK vs first model reading,"cause, seven categories",110,78,70.9,0.47,0.32,0.61,,,,,,,,
+DBK vs second model reading,"confirmed design (design or software, high or medium confidence)",110,71,64.5,0.28,0.13,0.45,85.0,77.3,56.0,50.9,51.0,34.0,5.0,20.0
+DBK vs second model reading,"design or software, any confidence",110,80,72.7,0.33,0.15,0.5,91.0,82.7,71.0,64.5,66.0,25.0,5.0,14.0
+DBK vs second model reading,"cause, seven categories",110,75,68.2,0.49,0.35,0.62,,,,,,,,
+GK vs first model reading,"confirmed design (design or software, high or medium confidence)",110,70,63.6,0.16,-0.04,0.34,71.0,64.5,81.0,73.6,56.0,15.0,25.0,14.0
+GK vs first model reading,"design or software, any confidence",110,71,64.5,0.15,-0.02,0.34,71.0,64.5,86.0,78.2,59.0,12.0,27.0,12.0
+GK vs first model reading,"cause, seven categories",110,66,60.0,0.38,0.23,0.52,,,,,,,,
+GK vs second model reading,"confirmed design (design or software, high or medium confidence)",110,63,57.3,0.14,-0.04,0.32,71.0,64.5,56.0,50.9,40.0,31.0,16.0,23.0
+GK vs second model reading,"design or software, any confidence",110,62,56.4,0.05,-0.14,0.24,71.0,64.5,71.0,64.5,47.0,24.0,24.0,15.0
+GK vs second model reading,"cause, seven categories",110,54,49.1,0.27,0.12,0.39,,,,,,,,
+NB vs first model reading,"confirmed design (design or software, high or medium confidence)",110,76,69.1,0.17,-0.03,0.37,85.0,77.3,81.0,73.6,66.0,19.0,15.0,10.0
+NB vs first model reading,"design or software, any confidence",110,81,73.6,0.19,-0.01,0.4,89.0,80.9,86.0,78.2,73.0,16.0,13.0,8.0
+NB vs first model reading,"cause, seven categories",110,79,71.8,0.49,0.34,0.63,,,,,,,,
+NB vs second model reading,"confirmed design (design or software, high or medium confidence)",110,71,64.5,0.28,0.13,0.44,85.0,77.3,56.0,50.9,51.0,34.0,5.0,20.0
+NB vs second model reading,"design or software, any confidence",110,82,74.5,0.38,0.19,0.55,89.0,80.9,71.0,64.5,66.0,23.0,5.0,16.0
+NB vs second model reading,"cause, seven categories",110,79,71.8,0.55,0.42,0.67,,,,,,,,
+DBK vs GK,"confirmed design (design or software, high or medium confidence)",110,72,65.5,0.18,-0.01,0.36,85.0,77.3,71.0,64.5,59.0,26.0,12.0,13.0
+DBK vs GK,"design or software, any confidence",110,74,67.3,0.19,0.01,0.36,91.0,82.7,71.0,64.5,63.0,28.0,8.0,11.0
+DBK vs GK,"cause, seven categories",110,67,60.9,0.39,0.27,0.51,,,,,,,,
+DBK vs NB,"confirmed design (design or software, high or medium confidence)",110,82,74.5,0.28,0.06,0.47,85.0,77.3,85.0,77.3,71.0,14.0,14.0,11.0
+DBK vs NB,"design or software, any confidence",110,86,78.2,0.27,0.05,0.47,91.0,82.7,89.0,80.9,78.0,13.0,11.0,8.0
+DBK vs NB,"cause, seven categories",110,82,74.5,0.51,0.36,0.65,,,,,,,,
+GK vs NB,"confirmed design (design or software, high or medium confidence)",110,68,61.8,0.09,-0.08,0.27,71.0,64.5,85.0,77.3,57.0,14.0,28.0,11.0
+GK vs NB,"design or software, any confidence",110,70,63.6,0.11,-0.07,0.29,71.0,64.5,89.0,80.9,60.0,11.0,29.0,10.0
+GK vs NB,"cause, seven categories",110,65,59.1,0.36,0.23,0.49,,,,,,,,

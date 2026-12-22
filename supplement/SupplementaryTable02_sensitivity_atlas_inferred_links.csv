@@ -1,0 +1,5 @@
+Measure,Main graph,Strict graph (no inferred or unlabelled links)
+Clearances with a predicate,"4,281","3,825"
+Median predicates,3,3
+"Median generations, longest path",12,9
+"Cites a recalled predicate, 2005 on",21.5%,21.7%
